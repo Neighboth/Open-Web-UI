@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/Open-Web-UI/Open-Web-UI/security-research/staging-audit/scanner/staging_audit.py", line 704, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/runner/work/Open-Web-UI/Open-Web-UI/security-research/staging-audit/scanner/staging_audit.py", line 613, in main
+    fetch_ct_hostnames(root, ua, args.ct_timeout), root, prefixes
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Open-Web-UI/Open-Web-UI/security-research/staging-audit/scanner/staging_audit.py", line 381, in fetch_ct_hostnames
+    url = f"https://crt.sh/?q={quote('%' + '.' + root)}&output=json"
+                               ^^^^^
+NameError: name 'quote' is not defined. Did you mean: 'quit'?

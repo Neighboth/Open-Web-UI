@@ -1,0 +1,6 @@
+total 16
+drwxr-xr-x  2 runner runner 4096 Dec 30 14:14 .
+drwxr-xr-x 13 runner runner 4096 Dec 30 14:14 ..
+-rw-r--r--  1 runner runner  775 Dec 30 14:14 ct-check.log
+-rw-r--r--  1 runner runner  775 Dec 30 14:14 ct-list.log
+-rw-r--r--  1 runner runner    0 Dec 30 14:14 listing.txt
