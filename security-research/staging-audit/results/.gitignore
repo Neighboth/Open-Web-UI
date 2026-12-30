@@ -1,0 +1,4 @@
+# Scan output (JSONL/CSV/markdown summaries) is generated locally by the
+# researcher and must not be committed by accident.
+*
+!.gitignore

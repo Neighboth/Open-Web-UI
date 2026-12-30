@@ -1,0 +1,75 @@
+# Staging/test subdomain wordlist
+# First block: the exact list requested by the researcher (unchanged).
+# Second block: conservative staging-like expansions (marked below).
+# NOTE: "prod" was requested explicitly, so it is kept in the list, but the
+# scanner always classifies *.prod.* as prod-excluded — it is never reported
+# as a staging finding.
+dev
+dev1
+dev2
+test
+testing
+test1
+test2
+qa
+qa1
+qa2
+staging
+stage
+stg
+preprod
+pre
+prod
+preproduction
+preview
+prerelease
+sandbox
+demo
+app-dev
+web-dev
+app-test
+web-test
+app-staging
+web-staging
+beta
+alpha
+uat
+next
+staging-app
+poc
+# --- expansions (staging-like only) ---
+dev3
+test3
+qa3
+staging1
+staging2
+stage1
+stage2
+stg1
+stg2
+preprod1
+preview1
+beta1
+alpha1
+uat1
+sandbox1
+demo1
+poc1
+new
+app-stage
+web-stage
+api-dev
+api-staging
+api-test
+api-stage
+dev-app
+test-app
+qa-app
+stage-app
+staging-web
+staging-api
+pre-prod
+preproduction1
+try-out
+internal-dev
+internal-staging

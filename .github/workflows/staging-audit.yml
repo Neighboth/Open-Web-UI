@@ -1,0 +1,148 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Staging Audit — MANUAL ONLY.
+#
+# Modes:
+#   dry-run-list     Print wordlist candidates. No network traffic at all.
+#   passive-ct-list  Query crt.sh (Certificate Transparency) for each root
+#                    and list staging-like hostnames that CT logs prove
+#                    existed. Targets are NOT contacted. No probing.
+#   passive-ct-check CT discovery, then ONE polite GET / per discovered
+#                    host. Requires confirm_authorized. This is the
+#                    GitHub-Actions web scan: single homepage GET, no
+#                    login, no payment attempt, delay between requests.
+#   wordlist-check   Guess <prefix>.<root> from the wordlist (noisy,
+#                    thousands of requests — prefer passive-ct-check).
+#                    Requires confirm_authorized.
+#
+# Only run check modes against domains you own or that are in scope of a
+# bug-bounty / responsible-disclosure program. Default targets file is the
+# Tier-A small-AI list; trim it to your in-scope roots before checking.
+# Scanner: security-research/staging-audit/scanner/staging_audit.py
+# ─────────────────────────────────────────────────────────────────────────────
+name: Staging Audit (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode"
+        type: choice
+        required: true
+        default: dry-run-list
+        options:
+          - dry-run-list
+          - passive-ct-list
+          - passive-ct-check
+          - wordlist-check
+      confirm_authorized:
+        description: "Required for *-check modes: I own these domains or they are in scope of a disclosure program"
+        type: boolean
+        required: true
+        default: false
+      targets_file:
+        description: "Targets file (csv with domain column, or txt, one domain per line)"
+        type: string
+        required: true
+        default: "security-research/staging-audit/targets/tier-a.txt"
+      wordlist_file:
+        description: "Subdomain wordlist (staging-like prefixes)"
+        type: string
+        required: true
+        default: "security-research/staging-audit/wordlist/subdomains.txt"
+      max_requests:
+        description: "Hard cap on candidate hosts checked in one *-check run"
+        type: string
+        required: true
+        default: "400"
+      delay_seconds:
+        description: "Delay between requests in *-check modes"
+        type: string
+        required: true
+        default: "2"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: staging-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    name: Staging audit (${{ inputs.mode }})
+    # dry-run and passive CT listing need no authorization tick;
+    # check modes are refused by the scanner itself without the flag,
+    # and the steps below additionally require the tick.
+    if: >-
+      inputs.mode == 'dry-run-list' ||
+      inputs.mode == 'passive-ct-list' ||
+      inputs.confirm_authorized == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Dry run — list wordlist candidates (no network)
+        if: inputs.mode == 'dry-run-list'
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --wordlist "${{ inputs.wordlist_file }}" \
+            --targets "${{ inputs.targets_file }}" \
+            --dry-run-list
+
+      - name: Unit tests
+        if: inputs.mode != 'dry-run-list'
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Passive CT discovery — list only (targets not contacted)
+        if: inputs.mode == 'passive-ct-list'
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-list \
+            --wordlist "${{ inputs.wordlist_file }}" \
+            --targets "${{ inputs.targets_file }}" \
+            --out-dir security-research/staging-audit/results \
+            --delay 1
+
+      - name: Passive CT check — one polite GET / per CT-discovered host
+        if: inputs.mode == 'passive-ct-check'
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist "${{ inputs.wordlist_file }}" \
+            --targets "${{ inputs.targets_file }}" \
+            --out-dir security-research/staging-audit/results \
+            --delay "${{ inputs.delay_seconds }}" \
+            --max-requests "${{ inputs.max_requests }}" \
+            --confirm-authorized-scope
+
+      - name: Wordlist check — guessed prefixes (noisy; prefer passive-ct-check)
+        if: inputs.mode == 'wordlist-check'
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist "${{ inputs.wordlist_file }}" \
+            --targets "${{ inputs.targets_file }}" \
+            --out-dir security-research/staging-audit/results \
+            --delay "${{ inputs.delay_seconds }}" \
+            --max-requests "${{ inputs.max_requests }}" \
+            --confirm-authorized-scope
+
+      - name: Upload results artifact
+        if: inputs.mode != 'dry-run-list' && !cancelled()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-audit-${{ inputs.mode }}
+          path: security-research/staging-audit/results/
+          if-no-files-found: ignore
