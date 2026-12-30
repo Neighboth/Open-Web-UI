@@ -1,8 +1,9 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# ONE-SHOT branch workflow (round 11, wave 3 of the 50-root campaign):
-# wordlist scan of 37 NEW roots, commit results back. Delete BEFORE merging.
+# ONE-SHOT branch workflow (round 12 CT-a): passive CT discovery + one GET /
+# per discovered host for 94 wave-1/2 roots that wordlist scan found nothing
+# on. Delete BEFORE merging to main. Push-triggered via paths filter.
 # ─────────────────────────────────────────────────────────────────────────────
-name: Staging Audit Auto (round11 one-shot)
+name: Staging Audit Auto (round12 CT-a one-shot)
 
 on:
   push:
@@ -19,10 +20,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  wordlist-check:
-    name: Round-11 wordlist scan (37 new roots)
+  ct-check:
+    name: CT check half A (94 roots)
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v5
 
@@ -34,7 +35,7 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Wordlist scan — wave 3 roots
+      - name: Passive CT check — half A roots
         shell: bash
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
@@ -42,15 +43,16 @@ jobs:
           mkdir -p audit-results
           set +e
           python3 security-research/staging-audit/scanner/staging_audit.py \
-            --mode wordlist \
+            --mode passive-ct-check \
             --wordlist security-research/staging-audit/wordlist/subdomains-wave2.txt \
-            --targets security-research/staging-audit/targets/round11.txt \
-            --out-dir audit-results/round11 \
-            --workers 24 \
+            --targets security-research/staging-audit/targets/ct-wave3a.txt \
+            --out-dir audit-results/ct3a \
+            --ct-timeout 25 \
             --timeout 6 \
+            --workers 8 \
             --delay 0 \
-            --max-requests 20000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/round11-scan.log
+            --max-requests 4000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/ct3a-scan.log
           echo "scanner exit: ${PIPESTATUS[0]}"
 
       - name: Commit results back to branch
@@ -58,11 +60,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f audit-results/round11 audit-results/round11-scan.log || true
+          git add -f audit-results/ct3a audit-results/ct3a-scan.log || true
           git status --short
           if git diff --cached --quiet; then
             echo "no results to commit"
             exit 0
           fi
-          git commit -m "round11: wordlist scan results wave 3 (automated)"
+          git commit -m "round12: CT check half A results (automated)"
           git push
