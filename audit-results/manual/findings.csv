@@ -1,0 +1,13 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+staging.abacus.ai,abacus.ai,staging,candidate-open-app-manual-stripe-check,false,200,staging.abacus.ai,Abacus.AI — The AI super assistant for professionals and enterprises,,true,,Stripe present but mode cannot be proven from page source
+preprod.abacus.ai,abacus.ai,preprod,candidate-open-app-manual-stripe-check,false,200,preprod.abacus.ai,Abacus.AI — The AI super assistant for professionals and enterprises,,true,,Stripe present but mode cannot be proven from page source
+demo.abacus.ai,abacus.ai,demo,candidate-open-app-manual-stripe-check,false,200,demo.abacus.ai,,,true,,Stripe present but mode cannot be proven from page source
+next.abacus.ai,abacus.ai,next,candidate-open-app-manual-stripe-check,false,200,next.abacus.ai,Abacus.AI — The AI super assistant for professionals and enterprises,,true,,Stripe present but mode cannot be proven from page source
+stg.abacus.ai,abacus.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+www.abacus.ai,abacus.ai,www,prod-excluded,false,200,abacus.ai,Abacus.AI — The AI super assistant for professionals and enterprises,,true,,"prefix is a production name, not staging"
+staging.altrouter.ai,altrouter.ai,staging,no-dns,false,0,,,,false,,host did not resolve
+preprod.altrouter.ai,altrouter.ai,preprod,no-dns,false,0,,,,false,,host did not resolve
+demo.altrouter.ai,altrouter.ai,demo,no-dns,false,0,,,,false,,host did not resolve
+next.altrouter.ai,altrouter.ai,next,no-dns,false,0,,,,false,,host did not resolve
+stg.altrouter.ai,altrouter.ai,stg,candidate-open-app-no-test-signal,false,200,stg.altrouter.ai,"AltRouter AI - агрегатор нейросетей: GPT-6, Claude, Gemini по API из России",,false,,"open app, but no test-environment signal in page source"
+www.altrouter.ai,altrouter.ai,www,prod-excluded,false,200,altrouter.ai,"AltRouter AI - агрегатор нейросетей: GPT-6, Claude, Gemini по API из России",,false,,"prefix is a production name, not staging"

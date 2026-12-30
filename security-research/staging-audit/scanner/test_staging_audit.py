@@ -9,6 +9,7 @@ import unittest
 
 from staging_audit import (
     classify_response,
+    extract_asset_urls,
     extract_signals,
     filter_ct_candidates,
     is_staging_like,
@@ -161,6 +162,25 @@ class TestPassiveCT(unittest.TestCase):
         self.assertEqual(
             prefix_of("api.dev.example.ai", "example.ai", {"dev", "staging"}), "dev"
         )
+
+    def test_extract_asset_urls_same_host_js_only(self):
+        html = (
+            '<script src="/_next/static/a.js"></script>'
+            "<script src='https://staging.example.ai/b.js'></script>"
+            '<script src="https://cdn.other.com/c.js"></script>'
+            '<script src="/style.css"></script>'
+            '<script src="/_next/static/a.js"></script>'
+        )
+        got = extract_asset_urls(html, "staging.example.ai", 10)
+        self.assertEqual(
+            got,
+            [
+                "https://staging.example.ai/_next/static/a.js",
+                "https://staging.example.ai/b.js",
+            ],
+        )
+        self.assertEqual(extract_asset_urls(html, "staging.example.ai", 1),
+                         ["https://staging.example.ai/_next/static/a.js"])
 
     def test_fetch_ct_hostnames_builds_encoded_query(self):
         # Regression test: quote must be imported and the crt.sh query must

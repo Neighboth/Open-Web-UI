@@ -1,0 +1,4 @@
+# Roots whose crt.sh lookup failed (502) in the final Tier-A check run
+bearly.ai
+nano-gpt.com
+neurohelper.ai

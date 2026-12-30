@@ -1,0 +1,7 @@
+# Prefixes for the manual candidates (www = apex comparison)
+staging
+preprod
+demo
+next
+stg
+www

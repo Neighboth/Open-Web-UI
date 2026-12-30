@@ -1,0 +1,7 @@
+# Tier B roots from ai-aggregators.csv
+endless.app
+llmgateway.io
+higgsfield.ai
+typingmind.com
+requesty.ai
+wavespeed.ai
