@@ -1,0 +1,11 @@
+console
+dev
+dev.whitelabel
+internal
+platform.stage
+portal
+pre
+staging.creator
+staging.space
+staging.vision-platform
+try

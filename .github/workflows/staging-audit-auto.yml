@@ -1,8 +1,8 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# ONE-SHOT branch workflow (round 12 CT-b): passive CT discovery + one GET /
-# per discovered host for the second 94 unhit roots. Delete BEFORE merging.
+# ONE-SHOT branch workflow (round 14): asset-scan re-check of remaining
+# working hosts (wave3 + composite + CT finds). Delete BEFORE merging.
 # ─────────────────────────────────────────────────────────────────────────────
-name: Staging Audit Auto (round12 CT-b one-shot)
+name: Staging Audit Auto (round14 asset-scan one-shot)
 
 on:
   push:
@@ -19,10 +19,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  ct-check:
-    name: CT check half B (94 roots)
+  asset-check:
+    name: Round-14 asset scan (13 hosts)
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
 
@@ -34,7 +34,7 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Passive CT check — half B roots
+      - name: Asset scan — homepage + JS bundles of candidate hosts
         shell: bash
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
@@ -42,16 +42,16 @@ jobs:
           mkdir -p audit-results
           set +e
           python3 security-research/staging-audit/scanner/staging_audit.py \
-            --mode passive-ct-check \
-            --wordlist security-research/staging-audit/wordlist/subdomains-wave2.txt \
-            --targets security-research/staging-audit/targets/ct-wave3b.txt \
-            --out-dir audit-results/ct3b \
-            --ct-timeout 25 \
-            --timeout 6 \
-            --workers 8 \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/manual7-candidates.txt \
+            --targets security-research/staging-audit/targets/manual7-candidates.txt \
+            --out-dir audit-results/manual7 \
+            --workers 5 \
+            --timeout 10 \
             --delay 0 \
-            --max-requests 4000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/ct3b-scan.log
+            --asset-scan 15 \
+            --max-requests 5000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/manual7-scan.log
           echo "scanner exit: ${PIPESTATUS[0]}"
 
       - name: Commit results back to branch
@@ -59,11 +59,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f audit-results/ct3b audit-results/ct3b-scan.log || true
+          git add -f audit-results/manual7 audit-results/manual7-scan.log || true
           git status --short
           if git diff --cached --quiet; then
             echo "no results to commit"
             exit 0
           fi
-          git commit -m "round12: CT check half B results (automated)"
+          git commit -m "round14: asset-scan results for wave3/CT hosts (automated)"
           git push
