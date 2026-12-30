@@ -376,19 +376,34 @@ def filter_ct_candidates(hosts: set[str], root: str, prefixes: list[str]) -> lis
     return sorted(h for h in hosts if is_staging_like(h, root, wanted))
 
 
-def fetch_ct_hostnames(root: str, user_agent: str, timeout: float) -> set[str]:
-    """Query crt.sh for %.root — the only network call in passive modes."""
+def fetch_ct_hostnames(
+    root: str, user_agent: str, timeout: float, attempts: int = 3
+) -> set[str]:
+    """Query crt.sh for %.root — the only network call in passive modes.
+
+    crt.sh frequently answers 502 / times out under load, so retry with
+    backoff before giving up on a root.
+    """
     url = f"https://crt.sh/?q={quote('%' + '.' + root)}&output=json"
     req = urllib.request.Request(
         url, headers={"User-Agent": user_agent, "Accept": "application/json"}
     )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = resp.read(32 * 1024 * 1024)
-    except Exception as e:  # crt.sh is slow/flaky; keep going with other roots
-        print(f"# crt.sh lookup failed for {root}: {type(e).__name__}: {e}", file=sys.stderr)
-        return set()
-    return parse_ct_hostnames(body.decode("utf-8", errors="ignore"), root)
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                body = resp.read(32 * 1024 * 1024)
+            return parse_ct_hostnames(body.decode("utf-8", errors="ignore"), root)
+        except Exception as e:  # crt.sh is slow/flaky; retry, then move on
+            last_error = e
+            if attempt < attempts:
+                time.sleep(min(30.0, 5.0 * 2 ** (attempt - 1)))
+    print(
+        f"# crt.sh lookup failed for {root} after {attempts} attempts: "
+        f"{type(last_error).__name__}: {last_error}",
+        file=sys.stderr,
+    )
+    return set()
 
 
 # --------------------------------------------------------------------------

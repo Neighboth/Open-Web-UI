@@ -157,6 +157,10 @@ class TestPassiveCT(unittest.TestCase):
     def test_prefix_of(self):
         self.assertEqual(prefix_of("staging.example.ai", "example.ai"), "staging")
         self.assertEqual(prefix_of("api.staging.example.ai", "example.ai"), "api")
+        # With a wordlist, the staging-like label wins over "api"
+        self.assertEqual(
+            prefix_of("api.dev.example.ai", "example.ai", {"dev", "staging"}), "dev"
+        )
 
     def test_fetch_ct_hostnames_builds_encoded_query(self):
         # Regression test: quote must be imported and the crt.sh query must
