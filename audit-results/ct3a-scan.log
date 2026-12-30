@@ -1,0 +1,485 @@
+# 1pkapi.com: 0 staging-like host(s) in CT logs
+# 247kan.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for a2e.ai after 3 attempts: TimeoutError: The read operation timed out
+# a2e.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for adept.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# adept.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for aidungeon.com after 3 attempts: TimeoutError: The read operation timed out
+# aidungeon.com: 0 staging-like host(s) in CT logs
+# aixcoder.com: 1 staging-like host(s) in CT logs
+# akool.com: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for anam.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# anam.ai: 0 staging-like host(s) in CT logs
+# api.video: 18 staging-like host(s) in CT logs
+# crt.sh lookup failed for api2cn.com after 3 attempts: TimeoutError: The read operation timed out
+# api2cn.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for api4ai.cloud after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# api4ai.cloud: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for apiyi.com after 3 attempts: TimeoutError: The read operation timed out
+# apiyi.com: 0 staging-like host(s) in CT logs
+# arcade.software: 96 staging-like host(s) in CT logs
+# artbreeder.com: 0 staging-like host(s) in CT logs
+# astria.ai: 0 staging-like host(s) in CT logs
+# avatarify.ai: 0 staging-like host(s) in CT logs
+# banana.dev: 2 staging-like host(s) in CT logs
+# beam.cloud: 16 staging-like host(s) in CT logs
+# botsonic.com: 1 staging-like host(s) in CT logs
+# brandmark.io: 0 staging-like host(s) in CT logs
+# captions.ai: 2 staging-like host(s) in CT logs
+# chai.ml: 1 staging-like host(s) in CT logs
+# chateverywhere.com: 2 staging-like host(s) in CT logs
+# chutes.ai: 0 staging-like host(s) in CT logs
+# cici.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for clarifai.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# clarifai.com: 0 staging-like host(s) in CT logs
+# cleanup.pictures: 0 staging-like host(s) in CT logs
+# clipchamp.com: 33 staging-like host(s) in CT logs
+# crt.sh lookup failed for clipnova.io after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# clipnova.io: 0 staging-like host(s) in CT logs
+# closeai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for cloudinary.com after 3 attempts: TimeoutError: The read operation timed out
+# cloudinary.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for codestory.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# codestory.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for craiyon.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# craiyon.com: 0 staging-like host(s) in CT logs
+# dddai.dev: 0 staging-like host(s) in CT logs
+# deapi.ai: 2 staging-like host(s) in CT logs
+# deepart.io: 0 staging-like host(s) in CT logs
+# deepbrain.io: 0 staging-like host(s) in CT logs
+# deepdreamgenerator.com: 0 staging-like host(s) in CT logs
+# deepmotion.com: 3 staging-like host(s) in CT logs
+# deepreel.ai: 0 staging-like host(s) in CT logs
+# domoai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for doodly.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# doodly.com: 0 staging-like host(s) in CT logs
+# dreamfaceapp.com: 0 staging-like host(s) in CT logs
+# dreamstudio.ai: 6 staging-like host(s) in CT logs
+# dubverse.ai: 8 staging-like host(s) in CT logs
+# crt.sh lookup failed for easyrouter.io after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# easyrouter.io: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for elai.io after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# elai.io: 0 staging-like host(s) in CT logs
+# essential.ai: 5 staging-like host(s) in CT logs
+# flexclip.com: 1 staging-like host(s) in CT logs
+# florafauna.ai: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for flowbar.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# flowbar.com: 0 staging-like host(s) in CT logs
+# fotor.com: 2 staging-like host(s) in CT logs
+# crt.sh lookup failed for friendli.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# friendli.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for genmo.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# genmo.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for getimg.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# getimg.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for gling.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# gling.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for haiper.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# haiper.ai: 0 staging-like host(s) in CT logs
+# headshotpro.com: 1 staging-like host(s) in CT logs
+# highwayapi.ai: 0 staging-like host(s) in CT logs
+# hitpaw.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for hourone.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# hourone.ai: 0 staging-like host(s) in CT logs
+# icons8.com: 19 staging-like host(s) in CT logs
+# iflytek.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for ifoto.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# ifoto.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for ikuncode.cc after 3 attempts: TimeoutError: The read operation timed out
+# ikuncode.cc: 0 staging-like host(s) in CT logs
+# iloveimg.com: 0 staging-like host(s) in CT logs
+# imagga.com: 1 staging-like host(s) in CT logs
+# imbue.com: 3 staging-like host(s) in CT logs
+# crt.sh lookup failed for immersity.ai after 3 attempts: TimeoutError: The read operation timed out
+# immersity.ai: 0 staging-like host(s) in CT logs
+# inference.net: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for infermatic.ai after 3 attempts: TimeoutError: The read operation timed out
+# infermatic.ai: 0 staging-like host(s) in CT logs
+# inworld.ai: 75 staging-like host(s) in CT logs
+# jianying.com: 2 staging-like host(s) in CT logs
+# crt.sh lookup failed for jiekou.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# jiekou.ai: 0 staging-like host(s) in CT logs
+# jina.ai: 34 staging-like host(s) in CT logs
+# crt.sh lookup failed for kaiber.ai after 3 attempts: TimeoutError: The read operation timed out
+# kaiber.ai: 0 staging-like host(s) in CT logs
+# kie.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for kilo.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# kilo.ai: 0 staging-like host(s) in CT logs
+# kindroid.ai: 0 staging-like host(s) in CT logs
+# kits.ai: 1 staging-like host(s) in CT logs
+# kittl.com: 2 staging-like host(s) in CT logs
+# klap.app: 2 staging-like host(s) in CT logs
+# koalaapi.com: 2 staging-like host(s) in CT logs
+# kreadoai.com: 0 staging-like host(s) in CT logs
+# laozhang.ai: 0 staging-like host(s) in CT logs
+# lensa.ai: 8 staging-like host(s) in CT logs
+# lensgo.ai: 2 staging-like host(s) in CT logs
+# lexica.art: 0 staging-like host(s) in CT logs
+# lingyaai.cn: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for linksapi.cn after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# linksapi.cn: 0 staging-like host(s) in CT logs
+# linky.ai: 0 staging-like host(s) in CT logs
+# litellm.ai: 3 staging-like host(s) in CT logs
+# crt.sh lookup failed for livekit.io after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# livekit.io: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for lmarena.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# lmarena.ai: 0 staging-like host(s) in CT logs
+no-dns                                     https://airflow.staging.api.video/
+redirect-to-prod                           https://console.akool.com/
+no-dns                                     https://admin-ovh.staging.api.video/
+no-dns                                     https://dev.aixcoder.com/
+no-dns                                     https://clickhouse-ovh.staging.api.video/
+no-dns                                     https://live-poc.staging.api.video/
+no-dns                                     https://foo.staging.api.video/
+no-dns                                     https://api-staging.api.video/
+not-an-app                                 https://admin.staging.api.video/
+no-dns                                     https://manage.staging.api.video/
+access-protected                           https://chat.staging.api.video/
+no-dns                                     https://staging.api.video/
+access-protected                           https://grafana.staging.api.video/
+access-protected                           https://clickhouse.staging.api.video/
+no-dns                                     https://test3-gael.staging.api.video/
+access-protected                           https://arc-1215.preview.arcade.software/
+access-protected                           https://arc-1008.preview.arcade.software/
+no-dns                                     https://vod-poc.staging.api.video/
+redirect-to-prod                           https://sandbox.api.video/
+access-protected                           https://arc-1281.preview.arcade.software/
+access-protected                           https://arc-1348.preview.arcade.software/
+json-api-only                              https://arc-1084-fix-revalidate-staging.preview.arcade.software/
+access-protected                           https://arc-1452.preview.arcade.software/
+access-protected                           https://arc-1662.preview.arcade.software/
+access-protected                           https://arc-1346.preview.arcade.software/
+access-protected                           https://arc-1502.preview.arcade.software/
+access-protected                           https://arc-1823.preview.arcade.software/
+access-protected                           https://arc-1826.preview.arcade.software/
+access-protected                           https://arc-1732.preview.arcade.software/
+access-protected                           https://arc-1796.preview.arcade.software/
+access-protected                           https://arc-1827-image-editor.preview.arcade.software/
+access-protected                           https://arc-1895-instrument-upload-flow.preview.arcade.software/
+access-protected                           https://arc-1838.preview.arcade.software/
+access-protected                           https://arc-1926.preview.arcade.software/
+access-protected                           https://arc-1933.preview.arcade.software/
+access-protected                           https://arc-1867.preview.arcade.software/
+access-protected                           https://arc-1948.preview.arcade.software/
+access-protected                           https://arc-1961.preview.arcade.software/
+access-protected                           https://arc-1999.preview.arcade.software/
+access-protected                           https://arc-2017-fix-active-step-resetting.preview.arcade.software/
+access-protected                           https://arc-2021.preview.arcade.software/
+access-protected                           https://arc-2049-build-autoplay-with-timer.preview.arcade.software/
+access-protected                           https://arc-2048.preview.arcade.software/
+access-protected                           https://arc-2053.preview.arcade.software/
+access-protected                           https://arc-2069.preview.arcade.software/
+access-protected                           https://arc-2107.preview.arcade.software/
+access-protected                           https://arc-2433-button-placeholder-texts.preview.arcade.software/
+access-protected                           https://arc-2299.preview.arcade.software/
+access-protected                           https://arc-2456.preview.arcade.software/
+access-protected                           https://arc-2486.preview.arcade.software/
+access-protected                           https://arc-2538.preview.arcade.software/
+access-protected                           https://arc-2539.preview.arcade.software/
+access-protected                           https://arc-2528.preview.arcade.software/
+access-protected                           https://arc-2545.preview.arcade.software/
+access-protected                           https://arc-2548-hotspot-labels-edit-issue.preview.arcade.software/
+access-protected                           https://arc-2522-missing-work.preview.arcade.software/
+access-protected                           https://arc-2793.preview.arcade.software/
+access-protected                           https://arc-2819.preview.arcade.software/
+access-protected                           https://arc-2882.preview.arcade.software/
+access-protected                           https://arc-2985.preview.arcade.software/
+access-protected                           https://arc-2963.preview.arcade.software/
+access-protected                           https://arc-2884.preview.arcade.software/
+access-protected                           https://arc-3083.preview.arcade.software/
+access-protected                           https://arc-3105.preview.arcade.software/
+access-protected                           https://arc-3108-turn-off-captions-toggle.preview.arcade.software/
+access-protected                           https://arc-3130.preview.arcade.software/
+access-protected                           https://arc-3137-viewer-subtitles.preview.arcade.software/
+access-protected                           https://arc-3113.preview.arcade.software/
+access-protected                           https://arc-3169.preview.arcade.software/
+access-protected                           https://arc-3176.preview.arcade.software/
+access-protected                           https://arc-3183.preview.arcade.software/
+access-protected                           https://arc-3193.preview.arcade.software/
+access-protected                           https://arc-3207.preview.arcade.software/
+access-protected                           https://arc-3208-fix-api-deploy.preview.arcade.software/
+access-protected                           https://arc-3209.preview.arcade.software/
+access-protected                           https://arc-3219.preview.arcade.software/
+access-protected                           https://arc-3214.preview.arcade.software/
+access-protected                           https://arc-3216.preview.arcade.software/
+access-protected                           https://arc-3233.preview.arcade.software/
+access-protected                           https://arc-3251.preview.arcade.software/
+access-protected                           https://arc-753-migrate-old-ctas.preview.arcade.software/
+access-protected                           https://arc-3265.preview.arcade.software/
+access-protected                           https://arc-3261.preview.arcade.software/
+access-protected                           https://collapsible-folders.preview.arcade.software/
+access-protected                           https://e2e-seed-user.preview.arcade.software/
+access-protected                           https://fix-preview-auth-safari.preview.arcade.software/
+access-protected                           https://enhance-import-arcade.preview.arcade.software/
+access-protected                           https://fix-public-button-text-color.preview.arcade.software/
+access-protected                           https://flow-builder-j6v359eb7.preview.arcade.software/
+access-protected                           https://flow-builder-mx4jbsdq6-arcadehq.preview.arcade.software/
+access-protected                           https://git-arc-42.preview.arcade.software/
+access-protected                           https://legacy-start-overlay-fix.preview.arcade.software/
+access-protected                           https://hotspot-hover-transition-fix.preview.arcade.software/
+thin-response-excluded                     https://demo.arcade.software/
+access-protected                           https://main.preview.arcade.software/
+access-protected                           https://helpbutton.preview.arcade.software/
+no-dns                                     https://next.arcade.software/
+no-dns                                     https://new.arcade.software/
+access-protected                           https://markdown-support-touchups.preview.arcade.software/
+access-protected                           https://mux-insights.preview.arcade.software/
+no-dns                                     https://preprod.arcade.software/
+access-protected                           https://new-resources-section.preview.arcade.software/
+access-protected                           https://pan-and-zoom-css.preview.arcade.software/
+access-protected                           https://onboarding-copy-update.preview.arcade.software/
+access-protected                           https://preprod.preview.arcade.software/
+prod-excluded                              https://prod.preview.arcade.software/
+access-protected                           https://rollout-multiple-buttons.preview.arcade.software/
+access-protected                           https://staging.preview.arcade.software/
+no-dns                                     https://preview.arcade.software/
+access-protected                           https://staging.arcade.software/
+no-dns                                     https://new.banana.dev/
+access-protected                           https://ui-touchups.preview.arcade.software/
+no-dns                                     https://api-dev.banana.dev/
+json-api-only                              https://app.stage.beam.cloud/
+no-dns                                     https://apps.stage.beam.cloud/
+access-protected                           https://try.arcade.software/
+no-dns                                     https://data.stage.beam.cloud/
+access-protected                           https://api.stage.beam.cloud/
+no-dns                                     https://goodbye.stage.beam.cloud/
+no-dns                                     https://grafana.stage.beam.cloud/
+thin-response-excluded                     https://console.beam.cloud/
+no-dns                                     https://hello.stage.beam.cloud/
+no-dns                                     https://images.stage.beam.cloud/
+prod-excluded                              https://prod.beam.cloud/
+no-dns                                     https://run.stage.beam.cloud/
+no-dns                                     https://spawner.stage.beam.cloud/
+no-dns                                     https://svc.stage.beam.cloud/
+no-dns                                     https://test.botsonic.com/
+not-an-app                                 https://api-dev.captions.ai/
+no-dns                                     https://api.dev.captions.ai/
+redirect-to-prod                           https://stage.beam.cloud/
+no-dns                                     https://test.chai.ml/
+wildcard-dns-suppressed                    https://demo.chateverywhere.com/
+wildcard-dns-suppressed                    https://test.chateverywhere.com/
+no-dns                                     https://api.beta.clipchamp.com/
+no-dns                                     https://api.test.clipchamp.com/
+no-dns                                     https://app.demo.clipchamp.com/
+no-dns                                     https://app.dev.clipchamp.com/
+redirected-external                        https://app.beta.clipchamp.com/
+redirected-external                        https://app.test.clipchamp.com/
+access-protected                           https://avadevtools.test.clipchamp.com/
+access-protected                           https://beta.clipchamp.com/
+no-dns                                     https://bilibili.beta.clipchamp.com/
+no-dns                                     https://bilibili.test.clipchamp.com/
+no-dns                                     https://clipdrop.test.clipchamp.com/
+access-protected                           https://content.beta.clipchamp.com/
+access-protected                           https://content.dev.clipchamp.com/
+no-dns                                     https://dev.clipchamp.com/
+no-dns                                     https://login.test.clipchamp.com/
+no-dns                                     https://next.clipchamp.com/
+no-dns                                     https://plugins.beta.clipchamp.com/
+no-dns                                     https://plugins.test.clipchamp.com/
+access-protected                           https://content.test.clipchamp.com/
+no-dns                                     https://staging.clipchamp.com/
+access-protected                           https://preview.clipchamp.com/
+no-dns                                     https://staging.test-excel.clipchamp.com/
+no-dns                                     https://test.clipdrop.clipchamp.com/
+access-protected                           https://test.clipchamp.com/
+redirected-external                        https://test.content-portal.clipchamp.com/
+no-dns                                     https://util.beta.clipchamp.com/
+no-dns                                     https://util.test.clipchamp.com/
+redirected-external                        https://watch.beta.clipchamp.com/
+no-dns                                     https://argocd.staging.api.video/
+no-dns                                     https://www.api.beta.clipchamp.com/
+no-dns                                     https://www.api.test.clipchamp.com/
+no-dns                                     https://www.test.clipchamp.com/
+candidate-open-app-no-test-signal          https://platform.stage.beam.cloud/
+redirect-to-prod                           https://auth.stage.beam.cloud/
+no-dns                                     https://demo.deapi.ai/
+no-dns                                     https://dev.deapi.ai/
+no-dns                                     https://www.portal.deepmotion.com/
+no-dns                                     https://smtp.staging.api.video/
+redirected-external                        https://watch.test.clipchamp.com/
+thin-response-excluded                     https://portal.deepmotion.com/
+no-dns                                     https://beta.staging.dreamstudio.ai/
+no-dns                                     https://next.dreamstudio.ai/
+no-dns                                     https://test.dreamstudio.ai/
+no-dns                                     https://weave-gitops.staging.api.video/
+redirected-external                        https://alpha.dreamstudio.ai/
+no-dns                                     https://merlin.stg.dubverse.ai/
+prod-excluded                              https://merlin.prod.dubverse.ai/
+redirected-external                        https://beta.dreamstudio.ai/
+redirected-external                        https://beta2.dreamstudio.ai/
+http-error-excluded                        https://try.dubverse.ai/
+no-dns                                     https://staging.dubverse.ai/
+http-error-excluded                        https://webapp.dubverse.ai/
+thin-response-excluded                     https://staging.deepmotion.com/
+json-api-only                              https://dev1.essential.ai/
+json-api-only                              https://dev2.essential.ai/
+no-dns                                     https://staging-api.arcade.software/
+no-dns                                     https://test.flexclip.com/
+http-error-excluded                        https://staging.essential.ai/
+no-dns                                     https://api-dev.video-uat.fotor.com/
+no-dns                                     https://app-dev.video-uat.fotor.com/
+access-protected                           https://staging.headshotpro.com/
+no-dns                                     https://next.florafauna.ai/
+not-an-app                                 https://dev.api-bgremover-origin.icons8.com/
+not-an-app                                 https://dev.api-creator.icons8.com/
+not-an-app                                 https://dev.api-faceswapper-origin.icons8.com/
+not-an-app                                 https://dev.api-illustrations.icons8.com/
+json-api-only                              https://test.content-repo.clipchamp.com/
+not-an-app                                 https://dev.api-music.icons8.com/
+http-error-excluded                        https://dev.api-pichon-cloud.icons8.com/
+not-an-app                                 https://dev.api-photos.icons8.com/
+no-dns                                     https://dev.api-threedio.icons8.com/
+not-an-app                                 https://dev.api-pichon.icons8.com/
+no-dns                                     https://dev.threedio.icons8.com/
+not-an-app                                 https://dev.api-upscaler-origin.icons8.com/
+no-dns                                     https://mf-config.stage.icons8.com/
+no-dns                                     https://mf-backend.stage.icons8.com/
+json-api-only                              https://dev.sp.icons8.com/
+no-dns                                     https://mf-footer.stage.icons8.com/
+no-dns                                     https://mf-shell.stage.icons8.com/
+no-dns                                     https://mf-header.stage.icons8.com/
+no-dns                                     https://stage.k8s.icons8.com/
+no-dns                                     https://test.auto-stage.icons8.com/
+thin-response-excluded                     https://demo.imagga.com/
+http-error-excluded                        https://dev.aibutler.api.imbue.com/
+no-dns                                     https://test.selfhost.imbue.com/
+no-dns                                     https://api-engine.dev.az.inworld.ai/
+no-dns                                     https://api-studio.dev.az.inworld.ai/
+prod-excluded                              https://prod.aibutler.api.imbue.com/
+no-dns                                     https://api.dev.az.inworld.ai/
+no-dns                                     https://api.dev.inworld.ai/
+no-dns                                     https://demucs.stage.dubverse.ai/
+no-dns                                     https://arcade.dev.inworld.ai/
+no-dns                                     https://arcade.stage.inworld.ai/
+no-dns                                     https://preview.dubverse.ai/
+no-dns                                     https://arcade2.dev.inworld.ai/
+no-dns                                     https://assets.dev.inworld.ai/
+no-dns                                     https://beta.docs.inworld.ai/
+no-dns                                     https://api-dev.essential.ai/
+no-dns                                     https://api-staging.essential.ai/
+no-dns                                     https://bucket-static.dev.inworld.ai/
+access-protected                           https://billing.dev.inworld.ai/
+no-dns                                     https://chat.dev.inworld.ai/
+no-dns                                     https://data-pipeline-interaction-log-v3-rest.dev.az.inworld.ai/
+no-dns                                     https://chat-next.dev.inworld.ai/
+access-protected                           https://billing.stage.inworld.ai/
+no-dns                                     https://dev.docs.inworld.ai/
+no-dns                                     https://dev.oc.inworld.ai/
+no-dns                                     https://emomodel.dev.inworld.ai/
+no-dns                                     https://envoy-proxy.dev.inworld.ai/
+no-dns                                     https://dev.inworld.ai/
+no-dns                                     https://knivesout-proxy-exp.dev.inworld.ai/
+no-dns                                     https://knivesout-proxy.dev2.inworld.ai/
+no-dns                                     https://knivesout-proxy.dev.inworld.ai/
+no-dns                                     https://knivesout-proxy.stage2.inworld.ai/
+no-dns                                     https://knivesout-proxy.stage.inworld.ai/
+no-dns                                     https://knivesout.dev.inworld.ai/
+no-dns                                     https://knivesout.dev2.inworld.ai/
+no-dns                                     https://knivesout.stage.inworld.ai/
+no-dns                                     https://knivesout.stage2.inworld.ai/
+no-dns                                     https://knivesout2.dev.inworld.ai/
+no-dns                                     https://knivesout2.dev2.inworld.ai/
+no-dns                                     https://api-engine.dev.inworld.ai/
+no-dns                                     https://api-studio.dev.inworld.ai/
+no-dns                                     https://api.stage.inworld.ai/
+no-dns                                     https://staging.audio.dubverse.ai/
+redirect-to-prod                           https://portal.inworld.ai/
+no-dns                                     https://preview.inworld.ai/
+redirect-to-prod                           https://portal.eu.inworld.ai/
+no-dns                                     https://preview.platform.dev.inworld.ai/
+prod-excluded                              https://prod.oc.inworld.ai/
+no-dns                                     https://rat.dev.inworld.ai/
+no-dns                                     https://realtime-webrtc.dev.inworld.ai/
+no-dns                                     https://preview.platform.inworld.ai/
+access-protected                           https://scim.dev.inworld.ai/
+no-dns                                     https://speech2gesture.dev.inworld.ai/
+access-protected                           https://scim.stage.inworld.ai/
+no-dns                                     https://stage.inworld.ai/
+no-dns                                     https://studio-test.dev.inworld.ai/
+no-dns                                     https://studio-test.stage.inworld.ai/
+no-dns                                     https://studio.dev.az.inworld.ai/
+no-dns                                     https://studio.dev2.inworld.ai/
+no-dns                                     https://studio.knivesout.dev.inworld.ai/
+no-dns                                     https://studio.knivesout.dev2.inworld.ai/
+no-dns                                     https://studio.knivesout.stage.inworld.ai/
+no-dns                                     https://studio.knivesout.stage2.inworld.ai/
+no-dns                                     https://studio.knivesout2.dev.inworld.ai/
+redirect-to-prod                           https://portal.in.inworld.ai/
+no-dns                                     https://studio.knivesout2.dev2.inworld.ai/
+no-dns                                     https://studio.stage2.inworld.ai/
+no-dns                                     https://studio2.dev.inworld.ai/
+no-dns                                     https://studio2.dev2.inworld.ai/
+no-dns                                     https://test-cert-new.dev.az.inworld.ai/
+no-dns                                     https://test-knivesout.stage.inworld.ai/
+no-dns                                     https://test.az.inworld.ai/
+no-dns                                     https://test.dev.oc.inworld.ai/
+no-dns                                     https://webrtc.dev.inworld.ai/
+no-dns                                     https://webrtc.stage.inworld.ai/
+no-dns                                     https://docs.stage.inworld.ai/
+no-dns                                     https://docs.dev.inworld.ai/
+no-dns                                     https://www.preview.inworld.ai/
+no-dns                                     https://demo.m.jianying.com/
+no-dns                                     https://platform.dev.inworld.ai/
+no-dns                                     https://0.dev.jina.ai/
+no-dns                                     https://platform.stage.inworld.ai/
+no-dns                                     https://staging.m.jianying.com/
+no-dns                                     https://api-test.chat.jina.ai/
+json-api-only                              https://api-stage.dev.jina.ai/
+no-dns                                     https://apps.dev.jina.ai/
+no-dns                                     https://apihubble2.staging.jina.ai/
+no-dns                                     https://artibanner.netlify.dev.jina.ai/
+not-an-app                                 https://apihubble.staging.jina.ai/
+no-dns                                     https://console.clip.jina.ai/
+no-dns                                     https://cas-console.dev.jina.ai/
+no-dns                                     https://congress-ai.netlify.dev.jina.ai/
+no-dns                                     https://demo-cas.dev.jina.ai/
+no-dns                                     https://dalle-flow.dev.jina.ai/
+no-dns                                     https://dev.jina.ai/
+no-dns                                     https://dev.wolf.jina.ai/
+no-dns                                     https://docsqa.dev.jina.ai/
+json-api-only                              https://api.dev.jina.ai/
+no-dns                                     https://ensemble.netlify.dev.jina.ai/
+no-dns                                     https://demo-cas-stage.dev.jina.ai/
+no-dns                                     https://hkg1.vpn.dev.jina.ai/
+no-dns                                     https://jev3.gae.dev.jina.ai/
+no-dns                                     https://jev3.gcp.dev.jina.ai/
+no-dns                                     https://hub.netlify.dev.jina.ai/
+no-dns                                     https://preview.netlify.dev.jina.ai/
+no-dns                                     https://internal.dev.jina.ai/
+no-dns                                     https://promptperfect.netlify.dev.jina.ai/
+no-dns                                     https://rationale.netlify.dev.jina.ai/
+no-dns                                     https://prefiew.netlify.dev.jina.ai/
+no-dns                                     https://sandbox.jina.ai/
+no-dns                                     https://scenex.netlify.dev.jina.ai/
+no-dns                                     https://registry.staging.jina.ai/
+no-dns                                     https://staging.sandbox.jina.ai/
+no-dns                                     https://registry2.staging.jina.ai/
+no-dns                                     https://staging.jina.ai/
+no-dns                                     https://preview.kittl.com/
+thin-response-excluded                     https://try.kits.ai/
+redirect-to-prod                           https://try.kittl.com/
+redirect-to-prod                           https://new.klap.app/
+no-dns                                     https://demo.koalaapi.com/
+no-dns                                     https://alpha.insight.lensa.ai/
+no-dns                                     https://staging.koalaapi.com/
+no-dns                                     https://backend.bi2.lensa.ai/
+prod-excluded                              https://bi.prod.lensa.ai/
+no-dns                                     https://analitik.testing.lensa.ai/
+prod-excluded                              https://prod.lensa.ai/
+no-dns                                     https://staging.lensa.ai/
+no-dns                                     https://test.lensa.ai/
+no-dns                                     https://testing.lensa.ai/
+not-an-app                                 https://api-stage.lensgo.ai/
+access-protected                           https://stage.lensgo.ai/
+no-dns                                     https://demo.litellm.ai/
+no-dns                                     https://www.demo.litellm.ai/
+no-dns                                     https://staging.litellm.ai/
+no-dns                                     https://portal.dev.inworld.ai/
+no-dns                                     https://studio.dev.inworld.ai/
+no-dns                                     https://studio.stage.inworld.ai/
+no-dns                                     https://www.preview-2025.dev.inworld.ai/
+no-dns                                     https://gpu.bj.dev.jina.ai/
+no-dns                                     https://staging.api.klap.app/
+
+Wrote: access-protected=105, candidate-open-app-no-test-signal=1, http-error-excluded=5, json-api-only=8, no-dns=193, not-an-app=12, prod-excluded=7, redirect-to-prod=9, redirected-external=8, thin-response-excluded=6, wildcard-dns-suppressed=2
+Results in audit-results/ct3a (findings.jsonl / findings.csv / summary.md)
