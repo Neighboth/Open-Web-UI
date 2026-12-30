@@ -1,0 +1,13 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+test.whizi.io,whizi.io,test,open-app-live-key-do-not-pay,false,200,test.whizi.io,ChatGPT Alternative: All in One AI Subscription | Whizi,,true,mailto:security@whizi.io; mailto:support@whizi.io,open app but a LIVE publishable key is present
+dev.whizi.io,whizi.io,dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging.whizi.io,whizi.io,staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+www.whizi.io,whizi.io,www,prod-excluded,false,200,whizi.io,ChatGPT Alternative: All in One AI Subscription | Whizi,,true,mailto:security@whizi.io; mailto:support@whizi.io,"prefix is a production name, not staging"
+test.openmodel.ai,openmodel.ai,test,no-dns,false,0,,,,false,,host did not resolve
+dev.openmodel.ai,openmodel.ai,dev,candidate-open-app-no-test-signal,false,200,dev.openmodel.ai,OpenModel — Multi-Model LLM API Gateway,,false,,"open app, but no test-environment signal in page source"
+staging.openmodel.ai,openmodel.ai,staging,candidate-open-app-no-test-signal,false,200,staging.openmodel.ai,OpenModel — Multi-Model LLM API Gateway,,false,,"open app, but no test-environment signal in page source"
+www.openmodel.ai,openmodel.ai,www,prod-excluded,false,200,www.openmodel.ai,OpenModel — Multi-Model LLM API Gateway,,false,,"prefix is a production name, not staging"
+test.runwayml.com,runwayml.com,test,no-dns,false,0,,,,false,mailto:security@runway.com,host did not resolve
+dev.runwayml.com,runwayml.com,dev,candidate-open-app-no-test-signal,false,200,dev.runwayml.com,"One API for AI Video, Image and Audio | Runway Dev",,false,mailto:security@runway.com,"open app, but no test-environment signal in page source"
+staging.runwayml.com,runwayml.com,staging,no-dns,false,0,,,,false,mailto:security@runway.com,host did not resolve
+www.runwayml.com,runwayml.com,www,prod-excluded,false,200,runway.com,,,false,mailto:security@runway.com,"prefix is a production name, not staging"
