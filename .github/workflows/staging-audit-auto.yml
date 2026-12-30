@@ -1,9 +1,8 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# ONE-SHOT branch workflow (round 10, wave 2 of the 50-root campaign):
-# wordlist scan of 76 NEW roots with expanded prefix list, commit results
-# back. Delete BEFORE merging to main. Push-triggered via paths filter.
+# ONE-SHOT branch workflow (round 10b): asset-scan re-check of the 12 open-app
+# candidates from wave 2. Delete BEFORE merging to main. Push-triggered.
 # ─────────────────────────────────────────────────────────────────────────────
-name: Staging Audit Auto (round10 one-shot)
+name: Staging Audit Auto (round10b asset-scan one-shot)
 
 on:
   push:
@@ -20,10 +19,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  wordlist-check:
-    name: Round-10 wordlist scan (76 new roots, expanded prefixes)
+  asset-check:
+    name: Round-10b asset scan (12 candidates)
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
 
@@ -35,7 +34,7 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Wordlist scan — wave 2 roots, expanded prefixes
+      - name: Asset scan — homepage + JS bundles of candidate hosts
         shell: bash
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
@@ -44,14 +43,15 @@ jobs:
           set +e
           python3 security-research/staging-audit/scanner/staging_audit.py \
             --mode wordlist \
-            --wordlist security-research/staging-audit/wordlist/subdomains-wave2.txt \
-            --targets security-research/staging-audit/targets/round10.txt \
-            --out-dir audit-results/round10 \
-            --workers 24 \
-            --timeout 6 \
+            --wordlist security-research/staging-audit/wordlist/manual6-candidates.txt \
+            --targets security-research/staging-audit/targets/manual6-candidates.txt \
+            --out-dir audit-results/manual6 \
+            --workers 5 \
+            --timeout 10 \
             --delay 0 \
-            --max-requests 40000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/round10-scan.log
+            --asset-scan 15 \
+            --max-requests 3000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/manual6-scan.log
           echo "scanner exit: ${PIPESTATUS[0]}"
 
       - name: Commit results back to branch
@@ -59,11 +59,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f audit-results/round10 audit-results/round10-scan.log || true
+          git add -f audit-results/manual6 audit-results/manual6-scan.log || true
           git status --short
           if git diff --cached --quiet; then
             echo "no results to commit"
             exit 0
           fi
-          git commit -m "round10: wordlist scan results wave 2 (automated)"
+          git commit -m "round10b: asset-scan results wave 2 (automated)"
           git push
