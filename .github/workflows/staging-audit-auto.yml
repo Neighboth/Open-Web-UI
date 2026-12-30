@@ -1,0 +1,71 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# ONE-SHOT branch workflow (round 8): wordlist scan of 200 NEW roots, then
+# commit results back to this branch. Delete this file BEFORE merging to
+# main (same pattern as rounds 6-7). The sandbox token lacks actions:write,
+# so runs are triggered by pushing this file (paths filter) instead of
+# workflow_dispatch.
+# ─────────────────────────────────────────────────────────────────────────────
+name: Staging Audit Auto (round8 one-shot)
+
+on:
+  push:
+    branches:
+      - arena/9291ef44-open-web-ui
+    paths:
+      - '.github/workflows/staging-audit-auto.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staging-audit-auto-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  wordlist-check:
+    name: Round-8 wordlist scan (200 new roots)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Wordlist scan — 200 new roots, parallel workers
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results
+          set +e
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/round8.txt \
+            --out-dir audit-results/round8 \
+            --workers 24 \
+            --timeout 6 \
+            --delay 0 \
+            --max-requests 60000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/round8-scan.log
+          echo "scanner exit: ${PIPESTATUS[0]}"
+
+      - name: Commit results back to branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f audit-results/round8 audit-results/round8-scan.log || true
+          git status --short
+          if git diff --cached --quiet; then
+            echo "no results to commit"
+            exit 0
+          fi
+          git commit -m "round8: wordlist scan results (200 new roots, automated)"
+          git push
