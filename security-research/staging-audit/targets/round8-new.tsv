@@ -1,0 +1,200 @@
+openai.com	OpenAI	A	lab	GPT models/via ChatGPT and API
+anthropic.com	Anthropic	A	lab	Claude models and API
+claude.ai	Claude	A	consumer-app	Claude consumer chat app
+mistral.ai	Mistral AI	A	lab	Mistral models and Le Chat
+cohere.com	Cohere	A	lab	Command models enterprise AI
+deepseek.com	DeepSeek	A	lab	DeepSeek V4/R1 chat and API
+perplexity.ai	Perplexity	A	search-chat	AI search with GPT/Claude/Gemini access
+x.ai	xAI	A	lab	Grok models and app
+meta.ai	Meta AI	A	consumer-app	Meta AI assistant
+nvidia.com	NVIDIA	A	infra	NIM inference and AI enterprise stack
+midjourney.com	Midjourney	A	image	Text-to-image generation web app
+stability.ai	Stability AI	A	image/lab	Stable Diffusion and Stable Audio
+blackforestlabs.ai	Black Forest Labs	A	image	FLUX image models
+suno.com	Suno	A	music	Text-to-music generation
+udio.com	Udio	A	music	Text-to-music generation
+elevenlabs.io	ElevenLabs	A	voice	TTS voice and music platform
+character.ai	Character.AI	A	companion	AI character chat
+replika.com	Replika	A	companion	AI companion chat
+cursor.com	Cursor	A	coding	AI code editor
+windsurf.com	Windsurf	A	coding	AI IDE (Codeium)
+replit.com	Replit	A	coding	AI app builder/cloud IDE
+sourcegraph.com	Sourcegraph	A	coding	Cody AI coding assistant
+augmentcode.com	Augment Code	A	coding	AI coding assistant
+tabnine.com	Tabnine	A	coding	AI code completion
+devin.ai	Cognition Devin	A	coding-agent	Autonomous coding agent
+lovable.dev	Lovable	A	app-builder	Prompt-to-app builder
+bolt.new	Bolt (StackBlitz)	A	app-builder	Prompt-to-app builder
+manus.im	Manus	A	agent	General AI agent
+scale.com	Scale AI	A	data	Data label/platform for AI
+palantir.com	Palantir	A	enterprise-ai	AIP enterprise AI platform
+harvey.ai	Harvey	A	legal	Legal AI assistant
+abridge.com	Abridge	A	health	Ambient medical scribing
+openevidence.com	OpenEvidence	A	health	Medical AI search for clinicians
+intercom.com	Intercom (Fin)	A	support	AI support agent Fin
+zendesk.com	Zendesk	A	support	AI agents support platform
+notion.com	Notion	A	workspace	Notion AI workspace
+canva.com	Canva	A	design	Magic Studio AI design
+figma.com	Figma	A	design	Figma AI design tools
+grammarly.com	Grammarly	A	writing	AI writing assistant
+quillbot.com	QuillBot	A	writing	Paraphrase and writing AI
+jasper.ai	Jasper	A	writing	Marketing AI writing
+descript.com	Descript	A	video-edit	AI video editing
+capcut.com	CapCut	A	video-edit	AI video editor (ByteDance)
+heygen.com	HeyGen	A	avatar-video	AI avatar video generation
+synthesia.io	Synthesia	A	avatar-video	AI avatar video platform
+lumalabs.ai	Luma AI	A	video-3d	Dream Machine video and 3D generation
+kling.ai	Kling	A	video	Kuaishou text-to-video
+wandb.com	Weights & Biases	A	ml-platform	ML experiment tracking
+langchain.com	LangChain	A	devtools	LangSmith/agent platform
+vapi.ai	Vapi	A	voice-agent	Voice agent platform
+retellai.com	Retell AI	A	voice-agent	Voice agent platform
+vercel.com	Vercel	A	dev-platform	AI SDK hosting platform
+clay.com	Clay	A	sales	AI sales automation
+apollo.io	Apollo.io	A	sales	Sales intelligence with AI
+duolingo.com	Duolingo	A	learning	AI language learning
+quizlet.com	Quizlet	A	learning	AI study platform
+khanacademy.org	Khan Academy	A	learning	Khanmigo AI tutor
+deepgram.com	Deepgram	A	speech	Speech-to-text API platform
+assemblyai.com	AssemblyAI	A	speech	Speech AI APIs
+speechify.com	Speechify	A	speech	Text-to-speech app
+fireworks.ai	Fireworks AI	A	gateway	LLM inference gateway
+groq.com	Groq	A	inference	Fast LPU inference API
+cerebras.ai	Cerebras	B	inference	Wafer-scale inference API
+sambanova.ai	SambaNova	B	inference	RDU inference cloud
+baseten.co	Baseten	B	inference	GPU model serving
+nebius.com	Nebius	B	gpu-cloud	GPU AI cloud
+lambda.ai	Lambda	B	gpu-cloud	GPU cloud and inference
+coreweave.com	CoreWeave	B	gpu-cloud	GPU cloud inference
+modal.com	Modal	B	serverless	Serverless GPU compute
+crusoe.ai	Crusoe	B	gpu-cloud	GPU cloud
+vast.ai	Vast.ai	B	gpu-marketplace	GPU marketplace
+runpod.io	RunPod	B	gpu-marketplace	GPU cloud platform
+e2b.dev	E2B	B	sandbox	AI agent sandbox infra
+zenmux.ai	ZenMux	B	gateway	LLM gateway/router
+unify.ai	Unify	B	gateway	LLM gateway
+ai21.com	AI21 Labs	B	lab	Jamba models enterprise AI
+aleph-alpha.com	Aleph Alpha	B	lab	European LLM provider
+inflection.ai	Inflection	B	lab/companion	Pi assistant
+moonshot.ai	Moonshot AI	B	lab	Kimi models
+minimax.io	MiniMax	B	lab	Hailuo/MiniMax models global site
+z.ai	Zhipu AI (Z.ai)	B	lab	GLM models international
+qwen.ai	Qwen (Alibaba)	B	lab	Qwen models chat/API
+stepfun.com	StepFun	B	lab	Step models China
+01.ai	01.AI	B	lab	Yi models
+baichuan-ai.com	Baichuan	B	lab	Baichuan models China
+doubao.com	Doubao (ByteDance)	B	consumer-app	Doubao AI assistant China
+skywork.ai	Skywork	B	agent	AI agent workspace China
+krater.ai	Krater	B	aggregator	500+ models all-in-one workspace
+mammouth.ai	Mammouth AI	B	aggregator	EU multi-model platform
+msty.ai	Msty	B	chat-client	Local+cloud model chat client
+t3.chat	T3 Chat	B	aggregator	Multi-model chat by Theo
+chatboxai.app	Chatbox AI	B	chat-client	Chat client BYOK/hosted
+magica.com	Magica (GalaxyAI)	B	agent	AI super-agent ex Galaxy.ai
+fellou.ai	Fellou	B	ai-browser	Agentic AI browser
+gamma.app	Gamma	B	presentations	AI presentations/docs
+otter.ai	Otter.ai	B	meeting	AI meeting notes
+fireflies.ai	Fireflies.ai	B	meeting	AI meeting assistant
+fathom.video	Fathom	B	meeting	AI meeting notes
+krisp.ai	Krisp	B	audio	AI noise cancellation
+exa.ai	Exa	B	search	AI search API
+consensus.app	Consensus	B	research	AI research search
+elicit.com	Elicit	B	research	AI research workflows
+scispace.com	SciSpace	B	research	AI research reading
+kagi.com	Kagi	B	search	AI search subscription
+chatpdf.com	ChatPDF	B	doc-chat	Chat with PDF
+humata.ai	Humata	B	doc-chat	Docs AI Q&A
+gptzero.me	GPTZero	B	detection	AI text detector
+originality.ai	Originality.ai	B	detection	Content/AI detector
+zerogpt.com	ZeroGPT	B	detection	AI detector
+writer.com	Writer	B	enterprise-writing	Enterprise generative AI
+anyword.com	Anyword	B	writing	AI copywriting
+wordtune.com	Wordtune	B	writing	AI writing/rewrite
+rytr.me	Rytr	B	writing	AI writing assistant
+frase.io	Frase	B	writing-seo	AI SEO content
+murf.ai	Murf	B	voice	AI voiceover TTS
+wellsaid.io	WellSaid	B	voice	Enterprise TTS voices
+cartesia.ai	Cartesia	B	voice	Real-time voice AI models
+aiva.ai	AIVA	B	music	AI music composition
+mubert.com	Mubert	B	music	Royalty-free AI music
+beatoven.ai	Beatoven	B	music	AI background music
+d-id.com	D-ID	B	avatar-video	Talking avatar video
+colossyan.com	Colossyan	B	avatar-video	AI avatar presenter videos
+invideo.io	InVideo	B	video	AI video generation
+fliki.ai	Fliki	B	video	Text-to-video
+pictory.ai	Pictory	B	video	Text-to-video
+hedra.com	Hedra	B	video	Character video generation
+tavus.io	Tavus	B	conversational-video	Conversational video AI
+viggle.ai	Viggle AI	B	video	Dance/motion video AI
+goenhance.ai	GoEnhance	B	video-enhance	Video enhancer AI
+topazlabs.com	Topaz Labs	B	image-enhance	Topaz AI image/video enhance
+letsenhance.io	LetsEnhance	B	image-enhance	Image upscaler AI
+kapwing.com	Kapwing	B	video-edit	Online video editor AI
+veed.io	VEED	B	video-edit	Video editor AI tools
+framer.com	Framer	B	site-builder	AI website builder
+webflow.com	Webflow	B	site-builder	AI site builder features
+continue.dev	Continue	B	coding	Open-source coding assistant
+cline.bot	Cline	B	coding	VS Code coding agent
+aider.chat	Aider	B	coding	Terminal coding agent
+qodo.ai	Qodo	B	coding	AI code review/testing
+zed.dev	Zed	B	coding-editor	AI code editor
+trae.ai	Trae	C	coding-ide	ByteDance AI IDE
+marscode.com	MarsCode	C	coding-ide	ByteDance AI coding
+pearai.com	PearAI	C	coding-editor	AI code editor
+codegpt.co	CodeGPT	C	coding	AI coding assistant
+voideditor.com	Void	C	coding-editor	Open-source AI editor
+sweep.dev	Sweep	C	coding-agent	AI coding agent
+bito.ai	Bito	C	coding	AI dev assistant
+coderabbit.ai	CodeRabbit	C	code-review	AI code reviews
+greptile.com	Greptile	C	code-review	AI codebase Q&A/reviews
+graphite.dev	Graphite	C	code-review	AI code review (Diamond)
+helicone.ai	Helicone	C	observability	LLM observability gateway
+langfuse.com	Langfuse	C	observability	LLM analytics/evals
+braintrust.dev	Braintrust	C	evals	LLM eval platform
+humanloop.com	Humanloop	C	evals	LLM evals/prompts
+arize.com	Arize AI	C	observability	LLMOps observability
+labelbox.com	LabelBox	C	data	Training data platform
+snorkel.ai	Snorkel AI	C	data	Data development platform
+gretel.ai	Gretel	C	synthetic-data	Synthetic data platform
+mostly.ai	Mostly AI	C	synthetic-data	Synthetic data platform
+surgeai.com	Surge AI	C	data	Data for frontier AI
+bentoml.com	BentoML	C	serving	Model serving infra
+pinecone.io	Pinecone	C	vector-db	Vector database
+weaviate.io	Weaviate	C	vector-db	Vector database
+qdrant.tech	Qdrant	C	vector-db	Vector database
+trychroma.com	Chroma	C	vector-db	Vector database
+milvus.io	Milvus (Zilliz)	C	vector-db	Vector database
+lindy.ai	Lindy	C	agent	AI employee agents
+gumloop.com	Gumloop	C	agent-automation	AI automation builder
+n8n.io	n8n	C	workflow	Workflow automation with AI
+bardeen.ai	Bardeen	C	automation	Browser automation AI
+dust.tt	Dust	C	enterprise-agent	Enterprise AI agents
+activepieces.com	Activepieces	C	workflow	Open-source automation
+crewai.com	CrewAI	C	agent-framework	Multi-agent framework
+langflow.org	Langflow	C	agent-builder	Visual agent builder
+flowiseai.com	Flowise	C	agent-builder	LLM app builder
+ragflow.io	RAGFlow	C	rag	RAG engine (open source)
+fastgpt.cn	FastGPT	C	rag-knowledge	Knowledge base AI China
+chatbase.co	Chatbase	C	chatbot	Custom chatbot builder
+customgpt.ai	CustomGPT	C	chatbot	Custom GPT chatbots
+crisp.chat	Crisp	C	support-chat	Sales/support chat AI
+tidio.com	Tidio	C	support-chat	Support chat with AI
+decagon.ai	Decagon	C	support-ai	AI support agents
+sierra.ai	Sierra	C	support-ai	AI support agent (B. Taylor)
+rasa.com	Rasa	C	support-ai	Conversational AI platform
+yellow.ai	Yellow.ai	C	support-ai	Enterprise conversational AI
+cognigy.com	Cognigy	C	support-ai	CX automation AI
+bland.ai	Bland AI	C	voice-agent	Phone voice agents
+synthflow.ai	Synthflow	C	voice-agent	Voice agent builder
+hyperbolic.xyz	Hyperbolic	C	gpu-cloud	Decentralized GPU cloud
+railway.app	Railway	C	dev-platform	Deploy platform AI apps
+supabase.com	Supabase	C	dev-platform-db	Postgres dev platform/AI
+glean.com	Glean	C	enterprise-search	Enterprise AI search
+linear.app	Linear	C	devtool-pm	Issue tracker with AI
+clickup.com	ClickUp	C	workspace	Workspace with AI
+retool.com	Retool	C	app-builder	AI app builder
+figure.ai	Figure AI	C	robotics	Humanoid robotics
+skild.ai	Skild AI	C	robotics	Robot foundation models
+insilico.com	Insilico Medicine	C	science-ai	Drug discovery AI
+janitorai.com	JanitorAI	C	companion	Character chat platform
+spellbook.legal	Spellbook	C	legal	AI contract review legal

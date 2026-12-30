@@ -227,3 +227,68 @@ Round 6'da `security.txt` ile bulunan yeni adresler:
 `security@tokenmix.ai`, `security@meshy.ai`, `security@writesonic.com`,
 `vulnerability@recraft.ai`, `support@genspark.ai`,
 `support@taskade.com`, `security@huggingface.co`.
+
+---
+
+## Round 8+8b: 200 yeni kök (büyük/orta/küçük), 6 yeni reportable-sınıf host
+
+Koşular: `52818872232` (round 8 wordlist: 200 yeni kök x 68 önek =
+13.600 host, `--workers 24 --timeout 6`, ~4dk) ve `52819744778`
+(round 8b JS asset taraması: 28 aday host, homepage + ilk 15 JS bundle).
+
+Yeni kökler (200; toplam **307** = A120/B119/C68): büyük lab ve
+platformlar (OpenAI, Anthropic, Claude, Mistral, Cohere, DeepSeek,
+Perplexity, xAI, Meta AI, NVIDIA, Midjourney, Stability, FLUX,
+Character.AI, coding araçları...), inference/gateway katmanı
+(Fireworks, Groq, Cerebras, SambaNova, Baseten, Nebius, Lambda,
+CoreWeave, ZenMux, Unify...), yeni çoklu-model toplu uygulamaları
+(Krater, Mammouth, Msty, T3 Chat, Chatbox, Magica, Fellou, Skywork...)
+ve uzun kuyruk küçük operatörler/devtool'lar. Tam liste:
+`targets/ai-aggregators.csv`, girdiler `targets/round8-new.tsv`.
+
+### Yeni reportable-sınıf adaylar (candidate-open-app)
+
+| Host | Sinyal | İletişim |
+|---|---|---|
+| web-dev.topazlabs.com | stripe-publishable-test-key `pk_test_…D6jw` (homepage) | security.txt yok |
+| staging.letsenhance.io | stripe-publishable-test-key `pk_test_…yGHg` (JS bundle) | security.txt yok |
+| staging.rytr.me | stripe-publishable-test-key `pk_test_…qPU7` (JS bundle) | security.txt yok |
+| staging.fireworks.ai | staging-environment-marker (metin); Stripe present; bundle'larda pk yok | security.txt yok |
+| dev.nebius.com | staging-environment-marker; Stripe present | security@nebius.com |
+| qa-app.zendesk.com | staging-environment-marker ("Sign in to Upswing QA") | security@zendesk.com / Bugcrowd |
+
+8 tur toplamında reportable sınıfına giren host sayısı: **7**
+(yukarıdaki 6 + staging.recraft.ai). Manuel doğrulama (kayıt/ödeme
+denemesi) yapılmadı; bildirim kapsam-içi programlar üzerinden
+kullanıcıya aittir.
+
+Manuel Stripe kontrolü bekleyenler (Stripe var, modu kanıtlanamadı,
+11): dev.fireworks.ai, preview.fireworks.ai, web-staging.clay.com,
+staging.invideo.io, alpha.bito.ai, test.fastgpt.cn,
+dev.originality.ai, dev.meta.ai, staging-app.cline.bot,
+pre-prod.cline.bot, stg.activepieces.com.
+
+**CANLI publishable key görülenler — ödeme denemeyin (5):**
+stage.quillbot.com, stage-app.quillbot.com, preprod.magica.com,
+staging.consensus.app, beta.topazlabs.com. Not: Topaz'da web-dev
+test key'li iken beta canlı key'li.
+
+Sinyalsiz açık staging-benzeri uygulamalar (reportable değil, 18):
+dev.meta.ai, staging-api.stability.ai, demo.sourcegraph.com,
+qa-app.zendesk.com, staging-app.clay.com, test.01.ai, qa.otter.ai,
+staging.otter.ai, beta.originality.ai, dev.writer.com,
+staging.rytr.me, dev1.murf.ai, staging.letsenhance.io,
+staging-app.cline.bot, pre-prod.cline.bot, stg.bito.ai (8b'de
+403'e döndü), stg.activepieces.com, stage1.clickup.com.
+
+Round 8'de kök `security.txt` taramasıyla 53 kökün güvenlik
+iletişimi bulundu ve CSV'ye işlendi. Öne çıkanlar:
+anthropic.com/claude.ai (HackerOne), openai.com (Bugcrowd +
+disclosure@openai.com), x.ai (vulnerabilities@x.ai),
+security@mistral.ai, security@perplexity.ai, security@groq.com,
+security@baseten.co, security@lambda.ai, security@crusoe.ai,
+security@scale.com, security@harvey.ai, security@heygen.com,
+security@descript.com, security@deepgram.com, security@labelbox.com,
+security@snorkel.ai, security@skild.ai, security@nebius.com,
+security@clay.com, security@cline.bot, security@clickup.com.
+Tam liste CSV'de.

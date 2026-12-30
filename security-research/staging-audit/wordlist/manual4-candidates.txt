@@ -1,0 +1,17 @@
+alpha
+beta
+demo
+dev
+dev1
+pre-prod
+preview
+qa
+qa-app
+stage1
+staging
+staging-api
+staging-app
+stg
+test
+web-dev
+web-staging
