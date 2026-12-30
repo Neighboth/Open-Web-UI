@@ -58,7 +58,7 @@ import uuid
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 MAX_BODY_BYTES = 256 * 1024
 PROD_PREFIXES = {"prod", "production", "live", "www", "app", "web", "api"}
