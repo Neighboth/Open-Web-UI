@@ -1,0 +1,71 @@
+# One-shot helper (round 6): parallel wordlist scan of ALL roots
+# (100+ host roots x 68 prefixes) with --workers 10. Results committed
+# back to this branch; removed after the run.
+name: Staging Audit Auto round 6 (one-shot)
+
+on:
+  push:
+    branches: [arena/45ec5a67-open-web-ui]
+    paths:
+      - ".github/workflows/staging-audit-auto.yml"
+      - "security-research/staging-audit/scanner/**"
+      - "security-research/staging-audit/targets/**"
+      - "security-research/staging-audit/wordlist/subdomains.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staging-audit-auto6-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    name: Round6 parallel wordlist (all roots)
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Round6 wordlist scan (workers=10, delay=0)
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/round6
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/round6.txt \
+            --out-dir audit-results/round6 \
+            --delay 0 --workers 10 --timeout 5 --max-requests 20000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/round6/run.log
+
+      - name: Commit result files back to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f audit-results/round6
+          if git diff --cached --quiet; then
+            echo "no result files to commit"
+          else
+            git commit -m "chore: round-6 parallel scan results [auto]"
+            git push origin HEAD:arena/45ec5a67-open-web-ui
+          fi
+
+      - name: Upload results artifact backup
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-audit-auto6-results
+          path: audit-results/round6/
+          if-no-files-found: ignore

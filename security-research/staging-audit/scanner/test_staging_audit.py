@@ -219,3 +219,27 @@ class TestPassiveCT(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestWorkersArg(unittest.TestCase):
+    def test_dry_run_list_accepts_workers(self):
+        import contextlib
+        import io
+        import os
+        import tempfile
+
+        from staging_audit import main as audit_main
+
+        with tempfile.TemporaryDirectory() as td:
+            wl = os.path.join(td, "wl.txt")
+            tg = os.path.join(td, "tg.txt")
+            open(wl, "w").write("dev\nstaging\n")
+            open(tg, "w").write("example.ai\n")
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
+                rc = audit_main(
+                    ["--wordlist", wl, "--targets", tg,
+                     "--dry-run-list", "--workers", "4"]
+                )
+            self.assertEqual(rc, 0)
+            self.assertIn("https://dev.example.ai/", buf.getvalue())
