@@ -1,0 +1,131 @@
+# One-shot helper (round 4): expanded targets (Tier-A2/B2), Tier-B CT,
+# Tier-B/C wordlist scans. Results committed back to this branch;
+# removed after the run. Durable manual workflow: staging-audit.yml.
+name: Staging Audit Auto round 4 (one-shot)
+
+on:
+  push:
+    branches: [arena/979fc6f8-open-web-ui]
+    paths:
+      - ".github/workflows/staging-audit-auto.yml"
+      - "security-research/staging-audit/scanner/**"
+      - "security-research/staging-audit/targets/**"
+      - "security-research/staging-audit/wordlist/subdomains.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staging-audit-auto4-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    name: Round4 expanded scans
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Tier-B passive CT check
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-b-ct
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-b.txt \
+            --out-dir audit-results/tier-b-ct \
+            --delay 1 --ct-timeout 30 --max-requests 2000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-b-ct/run.log
+
+      - name: Tier-A2 passive CT check
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-a2-ct
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-a2.txt \
+            --out-dir audit-results/tier-a2-ct \
+            --delay 1 --ct-timeout 30 --max-requests 2000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-a2-ct/run.log
+
+      - name: Tier-A2 wordlist check
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-a2-wordlist
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-a2.txt \
+            --out-dir audit-results/tier-a2-wordlist \
+            --delay 0.5 --timeout 5 --max-requests 5000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-a2-wordlist/run.log
+
+      - name: Tier-B wordlist check
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-b-wordlist
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-b.txt \
+            --out-dir audit-results/tier-b-wordlist \
+            --delay 0.5 --timeout 5 --max-requests 5000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-b-wordlist/run.log
+
+      - name: Tier-C wordlist check
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-c-wordlist
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-c.txt \
+            --out-dir audit-results/tier-c-wordlist \
+            --delay 0.5 --timeout 5 --max-requests 5000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-c-wordlist/run.log
+
+      - name: Commit result files back to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f audit-results
+          if git diff --cached --quiet; then
+            echo "no result files to commit"
+          else
+            git commit -m "chore: round-4 expanded scan results [auto]"
+            git push origin HEAD:arena/979fc6f8-open-web-ui
+          fi
+
+      - name: Upload results artifact backup
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-audit-auto4-results
+          path: audit-results/
+          if-no-files-found: ignore
