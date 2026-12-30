@@ -378,13 +378,13 @@ def filter_ct_candidates(hosts: set[str], root: str, prefixes: list[str]) -> lis
 
 def fetch_ct_hostnames(root: str, user_agent: str, timeout: float) -> set[str]:
     """Query crt.sh for %.root — the only network call in passive modes."""
-    url = f"https://crt.sh/?q={quote('%25.' + root)}&output=json"
+    url = f"https://crt.sh/?q={quote('%' + '.' + root)}&output=json"
     req = urllib.request.Request(
         url, headers={"User-Agent": user_agent, "Accept": "application/json"}
     )
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = resp.read(8 * 1024 * 1024)
+            body = resp.read(32 * 1024 * 1024)
     except Exception as e:  # crt.sh is slow/flaky; keep going with other roots
         print(f"# crt.sh lookup failed for {root}: {type(e).__name__}: {e}", file=sys.stderr)
         return set()

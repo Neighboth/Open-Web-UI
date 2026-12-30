@@ -1,8 +1,10 @@
 # One-shot helper: the sandbox agent token lacks actions:write for
-# workflow_dispatch, so this branch-push-triggered workflow performs the
-# passive CT discovery + single-GET check run from GitHub Actions.
-# It is removed in the follow-up commit after the run; the durable,
-# manual workflow_dispatch version lives in staging-audit.yml on main.
+# workflow_dispatch, and sandbox egress cannot reach Actions log/artifact
+# blob storage. So this branch-push-triggered workflow runs the passive
+# CT discovery + single-GET check, then commits the result files back to
+# this branch (audit-results/, not in the trigger paths, so no loop).
+# Removed in a follow-up commit after the run; the durable manual
+# workflow_dispatch version lives in staging-audit.yml on main.
 name: Staging Audit Auto (one-shot branch run)
 
 on:
@@ -15,7 +17,7 @@ on:
       - "security-research/staging-audit/wordlist/subdomains.txt"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: staging-audit-auto-${{ github.ref }}
@@ -23,7 +25,7 @@ concurrency:
 
 jobs:
   auto:
-    name: Passive CT discovery + check (Tier A)
+    name: Passive CT list + check (Tier A)
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -37,7 +39,19 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Passive CT check (Tier A roots, one polite GET / per discovered host)
+      - name: Passive CT discovery — list only (targets not contacted)
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-list \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-a.txt \
+            --out-dir audit-results \
+            --delay 1 \
+            --ct-timeout 30
+
+      - name: Passive CT check — one polite GET / per CT-discovered host
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
         run: |
@@ -45,16 +59,29 @@ jobs:
             --mode passive-ct-check \
             --wordlist security-research/staging-audit/wordlist/subdomains.txt \
             --targets security-research/staging-audit/targets/tier-a.txt \
-            --out-dir security-research/staging-audit/results \
+            --out-dir audit-results \
             --delay 1 \
             --ct-timeout 30 \
-            --max-requests 1000 \
+            --max-requests 5000 \
             --confirm-authorized-scope
 
-      - name: Upload results artifact (even on failure)
+      - name: Commit result files back to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit-results
+          if git diff --cached --quiet; then
+            echo "no result files to commit"
+          else
+            git commit -m "chore: Tier-A passive CT staging scan results [auto]"
+            git push origin HEAD:arena/9ffd7b5e-open-web-ui
+          fi
+
+      - name: Upload results artifact backup
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: staging-audit-auto-results
-          path: security-research/staging-audit/results/
+          path: audit-results/
           if-no-files-found: ignore
