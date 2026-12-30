@@ -1,2 +1,0 @@
-host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
-feedback.sandbox.typingmind.com,typingmind.com,sandbox,redirect-to-prod,false,200,custom.typingmind.com,TypingMind — An AI workspace for your team,,true,mailto:security@typingmind.com,redirects to custom.typingmind.com

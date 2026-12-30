@@ -86,3 +86,50 @@ CSV güncellendi. Diğer köklerde tarama anında yayımlanmış
    bulgu olarak değil, "bilgi sorusu" olarak ilerle.
 3. Tier-B kökleri aynı pasif yöntemle tara (özellikle
    `llmgateway.io`, `endless.app`).
+
+---
+
+## Round 2 (Tier-B + CT retry + Tier-A wordlist) ve Round 3 (JS asset taraması)
+
+Koşular: `52785049531` (Tier-B CT, CT-retry, Tier-A wordlist 22x68=1.496) ve
+`52788722680` (manual adaylara aynı-host JS bundle taraması, asset-scan=15).
+
+### Tier-B CT
+Tek host: `feedback.sandbox.typingmind.com` -> `custom.typingmind.com`'a
+redirect (prod sayıldı). Bonus: typingmind.com `security.txt`'i bulundu:
+`security@typingmind.com`.
+
+### CT retry (bearly / nano-gpt / neurohelper)
+`test.bearly.ai` -> `bearly.ai` redirect; `test-assets.dev.bearly.ai` 404.
+Bearly kapsamı ilk kez başarılı sorgulandı. `security.txt` doğrulamaları:
+bearly -> `support@bearly.ai`, nano-gpt -> `support@nano-gpt.com`.
+
+### Tier-A wordlist (1.496 aday)
+1.457 no-dns, 22 prod-excluded ve şu canlı cevaplar:
+
+| Host | Sınıf | Not |
+|---|---|---|
+| staging.abacus.ai | candidate-open-app-manual-stripe-check | 200, Stripe var, pk_test/pk_live yok |
+| preprod.abacus.ai | candidate-open-app-manual-stripe-check | aynı |
+| demo.abacus.ai | candidate-open-app-manual-stripe-check | aynı |
+| next.abacus.ai | candidate-open-app-manual-stripe-check | aynı |
+| stg.altrouter.ai | candidate-open-app-no-test-signal | 200 açık uygulama, Stripe sinyali yok |
+| preview.nano-gpt.com | access-protected | 401 kapılı |
+| beta.nano-gpt.com | json-api-only | 404 JSON |
+| api-staging.1min.ai | json-api-only | 200 JSON |
+| test.bearly.ai / beta.magai.co / new.writingmate.ai | redirect-to-prod | prod'a yönleniyor |
+| staging.1min.ai / dev.use.ai vb. | redirected-external | Cloudflare Access kapılı |
+| dev-app/stage-app.perspectiveai.xyz | thin-response-excluded | ince sayfa |
+
+### Round 3 asset taraması sonucu
+Abacus adayları + `www.abacus.ai` (apex karşılaştırması) aynı-host ilk 15
+JS bundle'ıyla tarandı: dördü de Stripe-present, hiçbiri `pk_test_`/`pk_live_`
+içermiyor ve prod ile birebir aynı başlık/davranışı gösteriyor. Yani
+staging/preprod/next/demo hostları prod frontend'in açık kopyaları;
+ödeme anahtarının modu statik asset'lerden kanıtlanamıyor (muhtemelen
+anahtar backend'den geliyor). Kart denemesi YAPILMADI. Bu hostlar için
+sorumlu sonraki adım: önce Abacus'a disclosure kanalı sorusu
+(security.txt bulunamadı), kapsam netleşmeden hesap/ödeme etkileşimi yok.
+
+`stg.altrouter.ai` de www ile aynı başlığı veren açık bir uygulama;
+test sinyali yok.

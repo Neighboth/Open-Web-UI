@@ -1,3 +1,0 @@
-host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
-test-assets.dev.bearly.ai,bearly.ai,dev,not-an-app,false,404,test-assets.dev.bearly.ai,Not Found,,false,mailto:support@bearly.ai,HTTP 404 / parked or default page
-test.bearly.ai,bearly.ai,test,redirect-to-prod,false,200,bearly.ai,"Bearly: Private AI with Claude, GPT, Gemini, and Grok",,false,mailto:support@bearly.ai,redirects to bearly.ai

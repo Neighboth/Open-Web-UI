@@ -1,9 +1,0 @@
-# bearly.ai: 2 staging-like host(s) in CT logs
-# nano-gpt.com: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for neurohelper.ai after 3 attempts: TimeoutError: The read operation timed out
-# neurohelper.ai: 0 staging-like host(s) in CT logs
-not-an-app                                 https://test-assets.dev.bearly.ai/
-redirect-to-prod                           https://test.bearly.ai/
-
-Wrote: not-an-app=1, redirect-to-prod=1
-Results in audit-results/ct-retry (findings.jsonl / findings.csv / summary.md)
