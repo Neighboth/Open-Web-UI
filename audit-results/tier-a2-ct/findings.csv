@@ -1,0 +1,2 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+preview.chathub.gg,chathub.gg,preview,not-an-app,false,404,preview.chathub.gg,,,false,,HTTP 404 / parked or default page

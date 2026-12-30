@@ -1,0 +1,31 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+beta.higgsfield.ai,higgsfield.ai,beta,no-dns,false,0,,,,false,https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro; mailto:security@higgsfield.ai,host did not resolve
+dev.higgsfield.ai,higgsfield.ai,dev,redirect-to-prod,false,200,open.higgsfield.ai,Open Higgsfield AI | Official Higgsfield API Platform,,false,https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro; mailto:security@higgsfield.ai,redirects to open.higgsfield.ai
+preview.higgsfield.ai,higgsfield.ai,preview,no-dns,false,0,,,,false,https://bugcrowd.com/engagements/higgsfield-ai-vdp-pro; mailto:security@higgsfield.ai,host did not resolve
+feedback.sandbox.typingmind.com,typingmind.com,sandbox,redirect-to-prod,false,200,custom.typingmind.com,TypingMind — An AI workspace for your team,,true,mailto:security@typingmind.com,redirects to custom.typingmind.com
+ap-southeast-1.prod.requesty.ai,requesty.ai,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+ap-southeast-1.staging.requesty.ai,requesty.ai,staging,not-an-app,false,404,ap-southeast-1.staging.requesty.ai,,,false,,HTTP 404 / parked or default page
+app.staging.requesty.ai,requesty.ai,staging,access-protected,false,401,app.staging.requesty.ai,,,false,,HTTP 401 or access gate present
+eu-central-1.prod.requesty.ai,requesty.ai,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+eu-central-1.staging.requesty.ai,requesty.ai,staging,not-an-app,false,404,eu-central-1.staging.requesty.ai,,,false,,HTTP 404 / parked or default page
+eu.staging.requesty.ai,requesty.ai,staging,not-an-app,false,404,eu.staging.requesty.ai,,,false,,HTTP 404 / parked or default page
+new.requesty.ai,requesty.ai,new,no-dns,false,0,,,,false,,host did not resolve
+prod.requesty.ai,requesty.ai,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+staging.requesty.ai,requesty.ai,staging,no-dns,false,0,,,,false,,host did not resolve
+us-east-1.prod.requesty.ai,requesty.ai,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+us-east-1.staging.requesty.ai,requesty.ai,staging,not-an-app,false,404,us-east-1.staging.requesty.ai,,,false,,HTTP 404 / parked or default page
+us.staging.requesty.ai,requesty.ai,staging,not-an-app,false,404,us.staging.requesty.ai,,,false,,HTTP 404 / parked or default page
+api.test.wavespeed.ai,wavespeed.ai,test,no-dns,false,0,,,,false,,host did not resolve
+test.wavespeed.ai,wavespeed.ai,test,no-dns,false,0,,,,false,,host did not resolve
+alpha.getmerlin.in,getmerlin.in,alpha,no-dns,false,0,,,,false,,host did not resolve
+beta.getmerlin.in,getmerlin.in,beta,no-dns,false,0,,,,false,,host did not resolve
+dev-app.getmerlin.in,getmerlin.in,dev-app,no-dns,false,0,,,,false,,host did not resolve
+session.staging.getmerlin.in,getmerlin.in,staging,no-dns,false,0,,,,false,,host did not resolve
+staging.getmerlin.in,getmerlin.in,staging,no-dns,false,0,,,,false,,host did not resolve
+beta.krea.ai,krea.ai,beta,no-dns,false,0,,,,false,,host did not resolve
+dev.api.krea.ai,krea.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.joe.krea.ai,krea.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.pinkfrog.krea.ai,krea.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+diego.dev.krea.ai,krea.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+preview.krea.ai,krea.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+demo.ideogram.ai,ideogram.ai,demo,not-an-app,false,404,demo.ideogram.ai,,,false,,HTTP 404 / parked or default page

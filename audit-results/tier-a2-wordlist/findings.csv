@@ -1,0 +1,341 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+dev.harpa.ai,harpa.ai,dev,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+dev1.harpa.ai,harpa.ai,dev1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+dev2.harpa.ai,harpa.ai,dev2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+test.harpa.ai,harpa.ai,test,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+testing.harpa.ai,harpa.ai,testing,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+test1.harpa.ai,harpa.ai,test1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+test2.harpa.ai,harpa.ai,test2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+qa.harpa.ai,harpa.ai,qa,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+qa1.harpa.ai,harpa.ai,qa1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+qa2.harpa.ai,harpa.ai,qa2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging.harpa.ai,harpa.ai,staging,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stage.harpa.ai,harpa.ai,stage,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stg.harpa.ai,harpa.ai,stg,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+preprod.harpa.ai,harpa.ai,preprod,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+pre.harpa.ai,harpa.ai,pre,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+prod.harpa.ai,harpa.ai,prod,prod-excluded,false,0,,,,false,mailto:security@harpa.ai,"prefix is a production name, not staging"
+preproduction.harpa.ai,harpa.ai,preproduction,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+preview.harpa.ai,harpa.ai,preview,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+prerelease.harpa.ai,harpa.ai,prerelease,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+sandbox.harpa.ai,harpa.ai,sandbox,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+demo.harpa.ai,harpa.ai,demo,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+app-dev.harpa.ai,harpa.ai,app-dev,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+web-dev.harpa.ai,harpa.ai,web-dev,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+app-test.harpa.ai,harpa.ai,app-test,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+web-test.harpa.ai,harpa.ai,web-test,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+app-staging.harpa.ai,harpa.ai,app-staging,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+web-staging.harpa.ai,harpa.ai,web-staging,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+beta.harpa.ai,harpa.ai,beta,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+alpha.harpa.ai,harpa.ai,alpha,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+uat.harpa.ai,harpa.ai,uat,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+next.harpa.ai,harpa.ai,next,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging-app.harpa.ai,harpa.ai,staging-app,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+poc.harpa.ai,harpa.ai,poc,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+dev3.harpa.ai,harpa.ai,dev3,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+test3.harpa.ai,harpa.ai,test3,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+qa3.harpa.ai,harpa.ai,qa3,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging1.harpa.ai,harpa.ai,staging1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging2.harpa.ai,harpa.ai,staging2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stage1.harpa.ai,harpa.ai,stage1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stage2.harpa.ai,harpa.ai,stage2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stg1.harpa.ai,harpa.ai,stg1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stg2.harpa.ai,harpa.ai,stg2,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+preprod1.harpa.ai,harpa.ai,preprod1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+preview1.harpa.ai,harpa.ai,preview1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+beta1.harpa.ai,harpa.ai,beta1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+alpha1.harpa.ai,harpa.ai,alpha1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+uat1.harpa.ai,harpa.ai,uat1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+sandbox1.harpa.ai,harpa.ai,sandbox1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+demo1.harpa.ai,harpa.ai,demo1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+poc1.harpa.ai,harpa.ai,poc1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+new.harpa.ai,harpa.ai,new,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+app-stage.harpa.ai,harpa.ai,app-stage,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+web-stage.harpa.ai,harpa.ai,web-stage,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+api-dev.harpa.ai,harpa.ai,api-dev,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+api-staging.harpa.ai,harpa.ai,api-staging,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+api-test.harpa.ai,harpa.ai,api-test,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+api-stage.harpa.ai,harpa.ai,api-stage,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+dev-app.harpa.ai,harpa.ai,dev-app,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+test-app.harpa.ai,harpa.ai,test-app,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+qa-app.harpa.ai,harpa.ai,qa-app,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+stage-app.harpa.ai,harpa.ai,stage-app,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging-web.harpa.ai,harpa.ai,staging-web,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+staging-api.harpa.ai,harpa.ai,staging-api,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+pre-prod.harpa.ai,harpa.ai,pre-prod,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+preproduction1.harpa.ai,harpa.ai,preproduction1,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+try-out.harpa.ai,harpa.ai,try-out,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+internal-dev.harpa.ai,harpa.ai,internal-dev,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+internal-staging.harpa.ai,harpa.ai,internal-staging,no-dns,false,0,,,,false,mailto:security@harpa.ai,host did not resolve
+dev.openmodel.ai,openmodel.ai,dev,candidate-open-app-no-test-signal,false,200,dev.openmodel.ai,OpenModel — Multi-Model LLM API Gateway,,false,,"open app, but no test-environment signal in page source"
+dev1.openmodel.ai,openmodel.ai,dev1,no-dns,false,0,,,,false,,host did not resolve
+dev2.openmodel.ai,openmodel.ai,dev2,no-dns,false,0,,,,false,,host did not resolve
+test.openmodel.ai,openmodel.ai,test,no-dns,false,0,,,,false,,host did not resolve
+testing.openmodel.ai,openmodel.ai,testing,no-dns,false,0,,,,false,,host did not resolve
+test1.openmodel.ai,openmodel.ai,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.openmodel.ai,openmodel.ai,test2,no-dns,false,0,,,,false,,host did not resolve
+qa.openmodel.ai,openmodel.ai,qa,no-dns,false,0,,,,false,,host did not resolve
+qa1.openmodel.ai,openmodel.ai,qa1,no-dns,false,0,,,,false,,host did not resolve
+qa2.openmodel.ai,openmodel.ai,qa2,no-dns,false,0,,,,false,,host did not resolve
+staging.openmodel.ai,openmodel.ai,staging,candidate-open-app-no-test-signal,false,200,staging.openmodel.ai,OpenModel — Multi-Model LLM API Gateway,,false,,"open app, but no test-environment signal in page source"
+stage.openmodel.ai,openmodel.ai,stage,no-dns,false,0,,,,false,,host did not resolve
+stg.openmodel.ai,openmodel.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+preprod.openmodel.ai,openmodel.ai,preprod,no-dns,false,0,,,,false,,host did not resolve
+pre.openmodel.ai,openmodel.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+prod.openmodel.ai,openmodel.ai,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+preproduction.openmodel.ai,openmodel.ai,preproduction,no-dns,false,0,,,,false,,host did not resolve
+preview.openmodel.ai,openmodel.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+prerelease.openmodel.ai,openmodel.ai,prerelease,no-dns,false,0,,,,false,,host did not resolve
+sandbox.openmodel.ai,openmodel.ai,sandbox,no-dns,false,0,,,,false,,host did not resolve
+demo.openmodel.ai,openmodel.ai,demo,no-dns,false,0,,,,false,,host did not resolve
+app-dev.openmodel.ai,openmodel.ai,app-dev,no-dns,false,0,,,,false,,host did not resolve
+web-dev.openmodel.ai,openmodel.ai,web-dev,no-dns,false,0,,,,false,,host did not resolve
+app-test.openmodel.ai,openmodel.ai,app-test,no-dns,false,0,,,,false,,host did not resolve
+web-test.openmodel.ai,openmodel.ai,web-test,no-dns,false,0,,,,false,,host did not resolve
+app-staging.openmodel.ai,openmodel.ai,app-staging,no-dns,false,0,,,,false,,host did not resolve
+web-staging.openmodel.ai,openmodel.ai,web-staging,no-dns,false,0,,,,false,,host did not resolve
+beta.openmodel.ai,openmodel.ai,beta,no-dns,false,0,,,,false,,host did not resolve
+alpha.openmodel.ai,openmodel.ai,alpha,no-dns,false,0,,,,false,,host did not resolve
+uat.openmodel.ai,openmodel.ai,uat,no-dns,false,0,,,,false,,host did not resolve
+next.openmodel.ai,openmodel.ai,next,no-dns,false,0,,,,false,,host did not resolve
+staging-app.openmodel.ai,openmodel.ai,staging-app,no-dns,false,0,,,,false,,host did not resolve
+poc.openmodel.ai,openmodel.ai,poc,no-dns,false,0,,,,false,,host did not resolve
+dev3.openmodel.ai,openmodel.ai,dev3,no-dns,false,0,,,,false,,host did not resolve
+test3.openmodel.ai,openmodel.ai,test3,no-dns,false,0,,,,false,,host did not resolve
+qa3.openmodel.ai,openmodel.ai,qa3,no-dns,false,0,,,,false,,host did not resolve
+staging1.openmodel.ai,openmodel.ai,staging1,no-dns,false,0,,,,false,,host did not resolve
+staging2.openmodel.ai,openmodel.ai,staging2,no-dns,false,0,,,,false,,host did not resolve
+stage1.openmodel.ai,openmodel.ai,stage1,no-dns,false,0,,,,false,,host did not resolve
+stage2.openmodel.ai,openmodel.ai,stage2,no-dns,false,0,,,,false,,host did not resolve
+stg1.openmodel.ai,openmodel.ai,stg1,no-dns,false,0,,,,false,,host did not resolve
+stg2.openmodel.ai,openmodel.ai,stg2,no-dns,false,0,,,,false,,host did not resolve
+preprod1.openmodel.ai,openmodel.ai,preprod1,no-dns,false,0,,,,false,,host did not resolve
+preview1.openmodel.ai,openmodel.ai,preview1,no-dns,false,0,,,,false,,host did not resolve
+beta1.openmodel.ai,openmodel.ai,beta1,no-dns,false,0,,,,false,,host did not resolve
+alpha1.openmodel.ai,openmodel.ai,alpha1,no-dns,false,0,,,,false,,host did not resolve
+uat1.openmodel.ai,openmodel.ai,uat1,no-dns,false,0,,,,false,,host did not resolve
+sandbox1.openmodel.ai,openmodel.ai,sandbox1,no-dns,false,0,,,,false,,host did not resolve
+demo1.openmodel.ai,openmodel.ai,demo1,no-dns,false,0,,,,false,,host did not resolve
+poc1.openmodel.ai,openmodel.ai,poc1,no-dns,false,0,,,,false,,host did not resolve
+new.openmodel.ai,openmodel.ai,new,no-dns,false,0,,,,false,,host did not resolve
+app-stage.openmodel.ai,openmodel.ai,app-stage,no-dns,false,0,,,,false,,host did not resolve
+web-stage.openmodel.ai,openmodel.ai,web-stage,no-dns,false,0,,,,false,,host did not resolve
+api-dev.openmodel.ai,openmodel.ai,api-dev,json-api-only,false,404,api-dev.openmodel.ai,,,false,,"JSON API response, not a web app"
+api-staging.openmodel.ai,openmodel.ai,api-staging,json-api-only,false,404,api-staging.openmodel.ai,,,false,,"JSON API response, not a web app"
+api-test.openmodel.ai,openmodel.ai,api-test,no-dns,false,0,,,,false,,host did not resolve
+api-stage.openmodel.ai,openmodel.ai,api-stage,no-dns,false,0,,,,false,,host did not resolve
+dev-app.openmodel.ai,openmodel.ai,dev-app,no-dns,false,0,,,,false,,host did not resolve
+test-app.openmodel.ai,openmodel.ai,test-app,no-dns,false,0,,,,false,,host did not resolve
+qa-app.openmodel.ai,openmodel.ai,qa-app,no-dns,false,0,,,,false,,host did not resolve
+stage-app.openmodel.ai,openmodel.ai,stage-app,no-dns,false,0,,,,false,,host did not resolve
+staging-web.openmodel.ai,openmodel.ai,staging-web,no-dns,false,0,,,,false,,host did not resolve
+staging-api.openmodel.ai,openmodel.ai,staging-api,no-dns,false,0,,,,false,,host did not resolve
+pre-prod.openmodel.ai,openmodel.ai,pre-prod,no-dns,false,0,,,,false,,host did not resolve
+preproduction1.openmodel.ai,openmodel.ai,preproduction1,no-dns,false,0,,,,false,,host did not resolve
+try-out.openmodel.ai,openmodel.ai,try-out,no-dns,false,0,,,,false,,host did not resolve
+internal-dev.openmodel.ai,openmodel.ai,internal-dev,no-dns,false,0,,,,false,,host did not resolve
+internal-staging.openmodel.ai,openmodel.ai,internal-staging,no-dns,false,0,,,,false,,host did not resolve
+dev.oneprovider.dev,oneprovider.dev,dev,no-dns,false,0,,,,false,,host did not resolve
+dev1.oneprovider.dev,oneprovider.dev,dev1,no-dns,false,0,,,,false,,host did not resolve
+dev2.oneprovider.dev,oneprovider.dev,dev2,no-dns,false,0,,,,false,,host did not resolve
+test.oneprovider.dev,oneprovider.dev,test,no-dns,false,0,,,,false,,host did not resolve
+testing.oneprovider.dev,oneprovider.dev,testing,no-dns,false,0,,,,false,,host did not resolve
+test1.oneprovider.dev,oneprovider.dev,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.oneprovider.dev,oneprovider.dev,test2,no-dns,false,0,,,,false,,host did not resolve
+qa.oneprovider.dev,oneprovider.dev,qa,no-dns,false,0,,,,false,,host did not resolve
+qa1.oneprovider.dev,oneprovider.dev,qa1,no-dns,false,0,,,,false,,host did not resolve
+qa2.oneprovider.dev,oneprovider.dev,qa2,no-dns,false,0,,,,false,,host did not resolve
+staging.oneprovider.dev,oneprovider.dev,staging,no-dns,false,0,,,,false,,host did not resolve
+stage.oneprovider.dev,oneprovider.dev,stage,no-dns,false,0,,,,false,,host did not resolve
+stg.oneprovider.dev,oneprovider.dev,stg,no-dns,false,0,,,,false,,host did not resolve
+preprod.oneprovider.dev,oneprovider.dev,preprod,no-dns,false,0,,,,false,,host did not resolve
+pre.oneprovider.dev,oneprovider.dev,pre,no-dns,false,0,,,,false,,host did not resolve
+prod.oneprovider.dev,oneprovider.dev,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+preproduction.oneprovider.dev,oneprovider.dev,preproduction,no-dns,false,0,,,,false,,host did not resolve
+preview.oneprovider.dev,oneprovider.dev,preview,no-dns,false,0,,,,false,,host did not resolve
+prerelease.oneprovider.dev,oneprovider.dev,prerelease,no-dns,false,0,,,,false,,host did not resolve
+sandbox.oneprovider.dev,oneprovider.dev,sandbox,no-dns,false,0,,,,false,,host did not resolve
+demo.oneprovider.dev,oneprovider.dev,demo,no-dns,false,0,,,,false,,host did not resolve
+app-dev.oneprovider.dev,oneprovider.dev,app-dev,no-dns,false,0,,,,false,,host did not resolve
+web-dev.oneprovider.dev,oneprovider.dev,web-dev,no-dns,false,0,,,,false,,host did not resolve
+app-test.oneprovider.dev,oneprovider.dev,app-test,no-dns,false,0,,,,false,,host did not resolve
+web-test.oneprovider.dev,oneprovider.dev,web-test,no-dns,false,0,,,,false,,host did not resolve
+app-staging.oneprovider.dev,oneprovider.dev,app-staging,no-dns,false,0,,,,false,,host did not resolve
+web-staging.oneprovider.dev,oneprovider.dev,web-staging,no-dns,false,0,,,,false,,host did not resolve
+beta.oneprovider.dev,oneprovider.dev,beta,no-dns,false,0,,,,false,,host did not resolve
+alpha.oneprovider.dev,oneprovider.dev,alpha,no-dns,false,0,,,,false,,host did not resolve
+uat.oneprovider.dev,oneprovider.dev,uat,no-dns,false,0,,,,false,,host did not resolve
+next.oneprovider.dev,oneprovider.dev,next,no-dns,false,0,,,,false,,host did not resolve
+staging-app.oneprovider.dev,oneprovider.dev,staging-app,no-dns,false,0,,,,false,,host did not resolve
+poc.oneprovider.dev,oneprovider.dev,poc,no-dns,false,0,,,,false,,host did not resolve
+dev3.oneprovider.dev,oneprovider.dev,dev3,no-dns,false,0,,,,false,,host did not resolve
+test3.oneprovider.dev,oneprovider.dev,test3,no-dns,false,0,,,,false,,host did not resolve
+qa3.oneprovider.dev,oneprovider.dev,qa3,no-dns,false,0,,,,false,,host did not resolve
+staging1.oneprovider.dev,oneprovider.dev,staging1,no-dns,false,0,,,,false,,host did not resolve
+staging2.oneprovider.dev,oneprovider.dev,staging2,no-dns,false,0,,,,false,,host did not resolve
+stage1.oneprovider.dev,oneprovider.dev,stage1,no-dns,false,0,,,,false,,host did not resolve
+stage2.oneprovider.dev,oneprovider.dev,stage2,no-dns,false,0,,,,false,,host did not resolve
+stg1.oneprovider.dev,oneprovider.dev,stg1,no-dns,false,0,,,,false,,host did not resolve
+stg2.oneprovider.dev,oneprovider.dev,stg2,no-dns,false,0,,,,false,,host did not resolve
+preprod1.oneprovider.dev,oneprovider.dev,preprod1,no-dns,false,0,,,,false,,host did not resolve
+preview1.oneprovider.dev,oneprovider.dev,preview1,no-dns,false,0,,,,false,,host did not resolve
+beta1.oneprovider.dev,oneprovider.dev,beta1,no-dns,false,0,,,,false,,host did not resolve
+alpha1.oneprovider.dev,oneprovider.dev,alpha1,no-dns,false,0,,,,false,,host did not resolve
+uat1.oneprovider.dev,oneprovider.dev,uat1,no-dns,false,0,,,,false,,host did not resolve
+sandbox1.oneprovider.dev,oneprovider.dev,sandbox1,no-dns,false,0,,,,false,,host did not resolve
+demo1.oneprovider.dev,oneprovider.dev,demo1,no-dns,false,0,,,,false,,host did not resolve
+poc1.oneprovider.dev,oneprovider.dev,poc1,no-dns,false,0,,,,false,,host did not resolve
+new.oneprovider.dev,oneprovider.dev,new,no-dns,false,0,,,,false,,host did not resolve
+app-stage.oneprovider.dev,oneprovider.dev,app-stage,no-dns,false,0,,,,false,,host did not resolve
+web-stage.oneprovider.dev,oneprovider.dev,web-stage,no-dns,false,0,,,,false,,host did not resolve
+api-dev.oneprovider.dev,oneprovider.dev,api-dev,no-dns,false,0,,,,false,,host did not resolve
+api-staging.oneprovider.dev,oneprovider.dev,api-staging,no-dns,false,0,,,,false,,host did not resolve
+api-test.oneprovider.dev,oneprovider.dev,api-test,no-dns,false,0,,,,false,,host did not resolve
+api-stage.oneprovider.dev,oneprovider.dev,api-stage,no-dns,false,0,,,,false,,host did not resolve
+dev-app.oneprovider.dev,oneprovider.dev,dev-app,no-dns,false,0,,,,false,,host did not resolve
+test-app.oneprovider.dev,oneprovider.dev,test-app,no-dns,false,0,,,,false,,host did not resolve
+qa-app.oneprovider.dev,oneprovider.dev,qa-app,no-dns,false,0,,,,false,,host did not resolve
+stage-app.oneprovider.dev,oneprovider.dev,stage-app,no-dns,false,0,,,,false,,host did not resolve
+staging-web.oneprovider.dev,oneprovider.dev,staging-web,no-dns,false,0,,,,false,,host did not resolve
+staging-api.oneprovider.dev,oneprovider.dev,staging-api,no-dns,false,0,,,,false,,host did not resolve
+pre-prod.oneprovider.dev,oneprovider.dev,pre-prod,no-dns,false,0,,,,false,,host did not resolve
+preproduction1.oneprovider.dev,oneprovider.dev,preproduction1,no-dns,false,0,,,,false,,host did not resolve
+try-out.oneprovider.dev,oneprovider.dev,try-out,no-dns,false,0,,,,false,,host did not resolve
+internal-dev.oneprovider.dev,oneprovider.dev,internal-dev,no-dns,false,0,,,,false,,host did not resolve
+internal-staging.oneprovider.dev,oneprovider.dev,internal-staging,no-dns,false,0,,,,false,,host did not resolve
+dev.whizi.io,whizi.io,dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+dev1.whizi.io,whizi.io,dev1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+dev2.whizi.io,whizi.io,dev2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+test.whizi.io,whizi.io,test,candidate-open-app-manual-stripe-check,false,200,test.whizi.io,ChatGPT Alternative: All in One AI Subscription | Whizi,,true,mailto:security@whizi.io; mailto:support@whizi.io,Stripe present but mode cannot be proven from page source
+testing.whizi.io,whizi.io,testing,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+test1.whizi.io,whizi.io,test1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+test2.whizi.io,whizi.io,test2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+qa.whizi.io,whizi.io,qa,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+qa1.whizi.io,whizi.io,qa1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+qa2.whizi.io,whizi.io,qa2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging.whizi.io,whizi.io,staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stage.whizi.io,whizi.io,stage,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stg.whizi.io,whizi.io,stg,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+preprod.whizi.io,whizi.io,preprod,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+pre.whizi.io,whizi.io,pre,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+prod.whizi.io,whizi.io,prod,prod-excluded,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,"prefix is a production name, not staging"
+preproduction.whizi.io,whizi.io,preproduction,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+preview.whizi.io,whizi.io,preview,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+prerelease.whizi.io,whizi.io,prerelease,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+sandbox.whizi.io,whizi.io,sandbox,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+demo.whizi.io,whizi.io,demo,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+app-dev.whizi.io,whizi.io,app-dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+web-dev.whizi.io,whizi.io,web-dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+app-test.whizi.io,whizi.io,app-test,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+web-test.whizi.io,whizi.io,web-test,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+app-staging.whizi.io,whizi.io,app-staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+web-staging.whizi.io,whizi.io,web-staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+beta.whizi.io,whizi.io,beta,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+alpha.whizi.io,whizi.io,alpha,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+uat.whizi.io,whizi.io,uat,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+next.whizi.io,whizi.io,next,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging-app.whizi.io,whizi.io,staging-app,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+poc.whizi.io,whizi.io,poc,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+dev3.whizi.io,whizi.io,dev3,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+test3.whizi.io,whizi.io,test3,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+qa3.whizi.io,whizi.io,qa3,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging1.whizi.io,whizi.io,staging1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging2.whizi.io,whizi.io,staging2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stage1.whizi.io,whizi.io,stage1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stage2.whizi.io,whizi.io,stage2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stg1.whizi.io,whizi.io,stg1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stg2.whizi.io,whizi.io,stg2,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+preprod1.whizi.io,whizi.io,preprod1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+preview1.whizi.io,whizi.io,preview1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+beta1.whizi.io,whizi.io,beta1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+alpha1.whizi.io,whizi.io,alpha1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+uat1.whizi.io,whizi.io,uat1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+sandbox1.whizi.io,whizi.io,sandbox1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+demo1.whizi.io,whizi.io,demo1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+poc1.whizi.io,whizi.io,poc1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+new.whizi.io,whizi.io,new,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+app-stage.whizi.io,whizi.io,app-stage,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+web-stage.whizi.io,whizi.io,web-stage,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+api-dev.whizi.io,whizi.io,api-dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+api-staging.whizi.io,whizi.io,api-staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+api-test.whizi.io,whizi.io,api-test,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+api-stage.whizi.io,whizi.io,api-stage,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+dev-app.whizi.io,whizi.io,dev-app,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+test-app.whizi.io,whizi.io,test-app,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+qa-app.whizi.io,whizi.io,qa-app,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+stage-app.whizi.io,whizi.io,stage-app,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging-web.whizi.io,whizi.io,staging-web,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+staging-api.whizi.io,whizi.io,staging-api,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+pre-prod.whizi.io,whizi.io,pre-prod,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+preproduction1.whizi.io,whizi.io,preproduction1,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+try-out.whizi.io,whizi.io,try-out,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+internal-dev.whizi.io,whizi.io,internal-dev,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+internal-staging.whizi.io,whizi.io,internal-staging,no-dns,false,0,,,,false,mailto:security@whizi.io; mailto:support@whizi.io,host did not resolve
+dev.chathub.gg,chathub.gg,dev,no-dns,false,0,,,,false,,host did not resolve
+dev1.chathub.gg,chathub.gg,dev1,no-dns,false,0,,,,false,,host did not resolve
+dev2.chathub.gg,chathub.gg,dev2,no-dns,false,0,,,,false,,host did not resolve
+test.chathub.gg,chathub.gg,test,no-dns,false,0,,,,false,,host did not resolve
+testing.chathub.gg,chathub.gg,testing,no-dns,false,0,,,,false,,host did not resolve
+test1.chathub.gg,chathub.gg,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.chathub.gg,chathub.gg,test2,no-dns,false,0,,,,false,,host did not resolve
+qa.chathub.gg,chathub.gg,qa,no-dns,false,0,,,,false,,host did not resolve
+qa1.chathub.gg,chathub.gg,qa1,no-dns,false,0,,,,false,,host did not resolve
+qa2.chathub.gg,chathub.gg,qa2,no-dns,false,0,,,,false,,host did not resolve
+staging.chathub.gg,chathub.gg,staging,no-dns,false,0,,,,false,,host did not resolve
+stage.chathub.gg,chathub.gg,stage,no-dns,false,0,,,,false,,host did not resolve
+stg.chathub.gg,chathub.gg,stg,no-dns,false,0,,,,false,,host did not resolve
+preprod.chathub.gg,chathub.gg,preprod,no-dns,false,0,,,,false,,host did not resolve
+pre.chathub.gg,chathub.gg,pre,no-dns,false,0,,,,false,,host did not resolve
+prod.chathub.gg,chathub.gg,prod,prod-excluded,false,0,,,,false,,"prefix is a production name, not staging"
+preproduction.chathub.gg,chathub.gg,preproduction,no-dns,false,0,,,,false,,host did not resolve
+preview.chathub.gg,chathub.gg,preview,not-an-app,false,404,preview.chathub.gg,,,false,,HTTP 404 / parked or default page
+prerelease.chathub.gg,chathub.gg,prerelease,no-dns,false,0,,,,false,,host did not resolve
+sandbox.chathub.gg,chathub.gg,sandbox,no-dns,false,0,,,,false,,host did not resolve
+demo.chathub.gg,chathub.gg,demo,no-dns,false,0,,,,false,,host did not resolve
+app-dev.chathub.gg,chathub.gg,app-dev,no-dns,false,0,,,,false,,host did not resolve
+web-dev.chathub.gg,chathub.gg,web-dev,no-dns,false,0,,,,false,,host did not resolve
+app-test.chathub.gg,chathub.gg,app-test,no-dns,false,0,,,,false,,host did not resolve
+web-test.chathub.gg,chathub.gg,web-test,no-dns,false,0,,,,false,,host did not resolve
+app-staging.chathub.gg,chathub.gg,app-staging,no-dns,false,0,,,,false,,host did not resolve
+web-staging.chathub.gg,chathub.gg,web-staging,no-dns,false,0,,,,false,,host did not resolve
+beta.chathub.gg,chathub.gg,beta,no-dns,false,0,,,,false,,host did not resolve
+alpha.chathub.gg,chathub.gg,alpha,no-dns,false,0,,,,false,,host did not resolve
+uat.chathub.gg,chathub.gg,uat,no-dns,false,0,,,,false,,host did not resolve
+next.chathub.gg,chathub.gg,next,no-dns,false,0,,,,false,,host did not resolve
+staging-app.chathub.gg,chathub.gg,staging-app,no-dns,false,0,,,,false,,host did not resolve
+poc.chathub.gg,chathub.gg,poc,no-dns,false,0,,,,false,,host did not resolve
+dev3.chathub.gg,chathub.gg,dev3,no-dns,false,0,,,,false,,host did not resolve
+test3.chathub.gg,chathub.gg,test3,no-dns,false,0,,,,false,,host did not resolve
+qa3.chathub.gg,chathub.gg,qa3,no-dns,false,0,,,,false,,host did not resolve
+staging1.chathub.gg,chathub.gg,staging1,no-dns,false,0,,,,false,,host did not resolve
+staging2.chathub.gg,chathub.gg,staging2,no-dns,false,0,,,,false,,host did not resolve
+stage1.chathub.gg,chathub.gg,stage1,no-dns,false,0,,,,false,,host did not resolve
+stage2.chathub.gg,chathub.gg,stage2,no-dns,false,0,,,,false,,host did not resolve
+stg1.chathub.gg,chathub.gg,stg1,no-dns,false,0,,,,false,,host did not resolve
+stg2.chathub.gg,chathub.gg,stg2,no-dns,false,0,,,,false,,host did not resolve
+preprod1.chathub.gg,chathub.gg,preprod1,no-dns,false,0,,,,false,,host did not resolve
+preview1.chathub.gg,chathub.gg,preview1,no-dns,false,0,,,,false,,host did not resolve
+beta1.chathub.gg,chathub.gg,beta1,no-dns,false,0,,,,false,,host did not resolve
+alpha1.chathub.gg,chathub.gg,alpha1,no-dns,false,0,,,,false,,host did not resolve
+uat1.chathub.gg,chathub.gg,uat1,no-dns,false,0,,,,false,,host did not resolve
+sandbox1.chathub.gg,chathub.gg,sandbox1,no-dns,false,0,,,,false,,host did not resolve
+demo1.chathub.gg,chathub.gg,demo1,no-dns,false,0,,,,false,,host did not resolve
+poc1.chathub.gg,chathub.gg,poc1,no-dns,false,0,,,,false,,host did not resolve
+new.chathub.gg,chathub.gg,new,no-dns,false,0,,,,false,,host did not resolve
+app-stage.chathub.gg,chathub.gg,app-stage,no-dns,false,0,,,,false,,host did not resolve
+web-stage.chathub.gg,chathub.gg,web-stage,no-dns,false,0,,,,false,,host did not resolve
+api-dev.chathub.gg,chathub.gg,api-dev,no-dns,false,0,,,,false,,host did not resolve
+api-staging.chathub.gg,chathub.gg,api-staging,no-dns,false,0,,,,false,,host did not resolve
+api-test.chathub.gg,chathub.gg,api-test,no-dns,false,0,,,,false,,host did not resolve
+api-stage.chathub.gg,chathub.gg,api-stage,no-dns,false,0,,,,false,,host did not resolve
+dev-app.chathub.gg,chathub.gg,dev-app,no-dns,false,0,,,,false,,host did not resolve
+test-app.chathub.gg,chathub.gg,test-app,no-dns,false,0,,,,false,,host did not resolve
+qa-app.chathub.gg,chathub.gg,qa-app,no-dns,false,0,,,,false,,host did not resolve
+stage-app.chathub.gg,chathub.gg,stage-app,no-dns,false,0,,,,false,,host did not resolve
+staging-web.chathub.gg,chathub.gg,staging-web,no-dns,false,0,,,,false,,host did not resolve
+staging-api.chathub.gg,chathub.gg,staging-api,no-dns,false,0,,,,false,,host did not resolve
+pre-prod.chathub.gg,chathub.gg,pre-prod,no-dns,false,0,,,,false,,host did not resolve
+preproduction1.chathub.gg,chathub.gg,preproduction1,no-dns,false,0,,,,false,,host did not resolve
+try-out.chathub.gg,chathub.gg,try-out,no-dns,false,0,,,,false,,host did not resolve
+internal-dev.chathub.gg,chathub.gg,internal-dev,no-dns,false,0,,,,false,,host did not resolve
+internal-staging.chathub.gg,chathub.gg,internal-staging,no-dns,false,0,,,,false,,host did not resolve

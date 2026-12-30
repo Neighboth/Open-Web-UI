@@ -1,0 +1,9 @@
+# harpa.ai: 0 staging-like host(s) in CT logs
+# openmodel.ai: 0 staging-like host(s) in CT logs
+# oneprovider.dev: 0 staging-like host(s) in CT logs
+# whizi.io: 0 staging-like host(s) in CT logs
+# chathub.gg: 1 staging-like host(s) in CT logs
+not-an-app                                 https://preview.chathub.gg/
+
+Wrote: not-an-app=1
+Results in audit-results/tier-a2-ct (findings.jsonl / findings.csv / summary.md)
