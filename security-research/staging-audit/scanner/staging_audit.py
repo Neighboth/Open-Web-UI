@@ -365,10 +365,21 @@ def is_staging_like(host: str, root: str, prefixes: set[str]) -> bool:
     return any(label in prefixes for label in left.split("."))
 
 
-def prefix_of(host: str, root: str) -> str:
+def prefix_of(host: str, root: str, prefixes: set[str] | None = None) -> str:
+    """First label left of root; prefer a staging-like label when given.
+
+    e.g. api.dev.example.com -> "api" by default, but "dev" when a
+    wordlist set is supplied (so classification does not mistake an
+    api.dev host for a production prefix).
+    """
     suffix = "." + root.lower()
     left = host.lower()[: -len(suffix)] if host.lower().endswith(suffix) else host
-    return left.split(".")[0]
+    labels = left.split(".")
+    if prefixes:
+        for label in labels:
+            if label in prefixes:
+                return label
+    return labels[0]
 
 
 def filter_ct_candidates(hosts: set[str], root: str, prefixes: list[str]) -> list[str]:
@@ -631,7 +642,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"# {root}: {len(found)} staging-like host(s) in CT logs", file=sys.stderr)
             time.sleep(args.delay)
             combos_by_root.append(
-                (root, [(prefix_of(h, root), h) for h in found])
+                (root, [(prefix_of(h, root, set(prefixes)), h) for h in found])
             )
         (args.out_dir / "ct-candidates.json").write_text(
             json.dumps(ct_map, indent=2, ensure_ascii=False), encoding="utf-8"
