@@ -1,0 +1,2 @@
+test-assets.dev.bearly.ai
+test.bearly.ai

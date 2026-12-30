@@ -1,0 +1,13 @@
+# endless.app: 0 staging-like host(s) in CT logs
+# llmgateway.io: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for higgsfield.ai after 3 attempts: TimeoutError: The read operation timed out
+# higgsfield.ai: 0 staging-like host(s) in CT logs
+# typingmind.com: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for requesty.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# requesty.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for wavespeed.ai after 3 attempts: TimeoutError: The read operation timed out
+# wavespeed.ai: 0 staging-like host(s) in CT logs
+redirect-to-prod                           https://feedback.sandbox.typingmind.com/
+
+Wrote: redirect-to-prod=1
+Results in audit-results/tier-b (findings.jsonl / findings.csv / summary.md)
