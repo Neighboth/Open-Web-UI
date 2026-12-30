@@ -157,3 +157,7 @@ mux.com
 florafauna.ai
 simplified.com
 kittl.com
+lightning.ai
+thinkingmachines.ai
+tensorzero.com
+shotstack.io
