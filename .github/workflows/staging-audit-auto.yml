@@ -1,9 +1,8 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# ONE-SHOT branch workflow (round 13 wave 4): (a) wordlist scan of 9 new
-# roots, (b) composite-prefix rescan of 220 campaign roots with no working
-# host yet. Commit results back. Delete BEFORE merging. Push-triggered.
+# ONE-SHOT branch workflow (round 12 CT-b): passive CT discovery + one GET /
+# per discovered host for the second 94 unhit roots. Delete BEFORE merging.
 # ─────────────────────────────────────────────────────────────────────────────
-name: Staging Audit Auto (round13 wave4 one-shot)
+name: Staging Audit Auto (round12 CT-b one-shot)
 
 on:
   push:
@@ -20,10 +19,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  wave4-scans:
-    name: Wave-4 scans (new roots + composite rescan)
+  ct-check:
+    name: CT check half B (94 roots)
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v5
 
@@ -35,7 +34,7 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Wave-4 scans — new roots + composite-prefix rescan
+      - name: Passive CT check — half B roots
         shell: bash
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
@@ -43,32 +42,28 @@ jobs:
           mkdir -p audit-results
           set +e
           python3 security-research/staging-audit/scanner/staging_audit.py \
-            --mode wordlist \
+            --mode passive-ct-check \
             --wordlist security-research/staging-audit/wordlist/subdomains-wave2.txt \
-            --targets security-research/staging-audit/targets/round13.txt \
-            --out-dir audit-results/round13 \
-            --workers 24 --timeout 6 --delay 0 --max-requests 10000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/round13-scan.log
-          echo "scan A exit: ${PIPESTATUS[0]}"
-          python3 security-research/staging-audit/scanner/staging_audit.py \
-            --mode wordlist \
-            --wordlist security-research/staging-audit/wordlist/subdomains-composite.txt \
-            --targets security-research/staging-audit/targets/campaign-unhit.txt \
-            --out-dir audit-results/round13b \
-            --workers 24 --timeout 6 --delay 0 --max-requests 30000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/round13b-scan.log
-          echo "scan B exit: ${PIPESTATUS[0]}"
+            --targets security-research/staging-audit/targets/ct-wave3b.txt \
+            --out-dir audit-results/ct3b \
+            --ct-timeout 25 \
+            --timeout 6 \
+            --workers 8 \
+            --delay 0 \
+            --max-requests 4000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/ct3b-scan.log
+          echo "scanner exit: ${PIPESTATUS[0]}"
 
       - name: Commit results back to branch
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f audit-results/round13 audit-results/round13b audit-results/round13-scan.log audit-results/round13b-scan.log || true
+          git add -f audit-results/ct3b audit-results/ct3b-scan.log || true
           git status --short
           if git diff --cached --quiet; then
             echo "no results to commit"
             exit 0
           fi
-          git commit -m "round13: wave-4 scan results (automated)"
+          git commit -m "round12: CT check half B results (automated)"
           git push
