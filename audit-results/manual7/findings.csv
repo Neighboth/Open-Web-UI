@@ -1,0 +1,100 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+console.argil.ai,argil.ai,console,no-dns,false,0,,,,false,,host did not resolve
+dev.argil.ai,argil.ai,dev,redirected-external,false,200,accounts.google.com,,,false,,redirects to external host accounts.google.com
+dev.whitelabel.argil.ai,argil.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.argil.ai,argil.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.argil.ai,argil.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.argil.ai,argil.ai,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.argil.ai,argil.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.argil.ai,argil.ai,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.argil.ai,argil.ai,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.argil.ai,argil.ai,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.argil.ai,argil.ai,try,candidate-open-app-no-test-signal,false,200,try.argil.ai,Argil.ai,,false,,"open app, but no test-environment signal in page source"
+console.beam.cloud,beam.cloud,console,candidate-open-app-manual-stripe-check,false,200,console.beam.cloud,Router,,true,,Stripe present but mode cannot be proven from page source
+dev.beam.cloud,beam.cloud,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.whitelabel.beam.cloud,beam.cloud,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.beam.cloud,beam.cloud,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.beam.cloud,beam.cloud,platform.stage,candidate-open-app-no-test-signal,false,200,platform.stage.beam.cloud,,,false,,"open app, but no test-environment signal in page source"
+portal.beam.cloud,beam.cloud,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.beam.cloud,beam.cloud,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.beam.cloud,beam.cloud,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.beam.cloud,beam.cloud,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.beam.cloud,beam.cloud,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.beam.cloud,beam.cloud,try,no-dns,false,0,,,,false,,host did not resolve
+console.clore.ai,clore.ai,console,no-dns,false,0,,,,false,,host did not resolve
+dev.clore.ai,clore.ai,dev,candidate-open-app-no-test-signal,false,200,dev.clore.ai,Introduction | dev.clore.ai,,false,,"open app, but no test-environment signal in page source"
+dev.whitelabel.clore.ai,clore.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.clore.ai,clore.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.clore.ai,clore.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.clore.ai,clore.ai,portal,candidate-open-app-no-test-signal,false,200,portal.clore.ai,CLORE.AI - Rent GPUs for AI/ML | Decentralized GPU Cloud,,false,,"open app, but no test-environment signal in page source"
+pre.clore.ai,clore.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.clore.ai,clore.ai,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.clore.ai,clore.ai,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.clore.ai,clore.ai,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.clore.ai,clore.ai,try,no-dns,false,0,,,,false,,host did not resolve
+console.dreamfaceapp.com,dreamfaceapp.com,console,no-dns,false,0,,,,false,,host did not resolve
+dev.dreamfaceapp.com,dreamfaceapp.com,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.whitelabel.dreamfaceapp.com,dreamfaceapp.com,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.dreamfaceapp.com,dreamfaceapp.com,internal,candidate-open-app-no-test-signal,false,200,internal.dreamfaceapp.com,Dreamface - Fast AI Video Generator at Your Fingertips,,false,,"open app, but no test-environment signal in page source"
+platform.stage.dreamfaceapp.com,dreamfaceapp.com,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.dreamfaceapp.com,dreamfaceapp.com,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.dreamfaceapp.com,dreamfaceapp.com,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.dreamfaceapp.com,dreamfaceapp.com,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.dreamfaceapp.com,dreamfaceapp.com,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.dreamfaceapp.com,dreamfaceapp.com,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.dreamfaceapp.com,dreamfaceapp.com,try,no-dns,false,0,,,,false,,host did not resolve
+console.eachlabs.ai,eachlabs.ai,console,redirect-to-prod,false,200,www.eachlabs.ai,Sign in | each::labs,,false,,redirects to www.eachlabs.ai
+dev.eachlabs.ai,eachlabs.ai,dev,candidate-open-app-no-test-signal,false,200,dev.eachlabs.ai,"AI orchestration for 600+ models, one API | each::labs",,false,,"open app, but no test-environment signal in page source"
+dev.whitelabel.eachlabs.ai,eachlabs.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.eachlabs.ai,eachlabs.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.eachlabs.ai,eachlabs.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.eachlabs.ai,eachlabs.ai,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.eachlabs.ai,eachlabs.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.eachlabs.ai,eachlabs.ai,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.eachlabs.ai,eachlabs.ai,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.eachlabs.ai,eachlabs.ai,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.eachlabs.ai,eachlabs.ai,try,no-dns,false,0,,,,false,,host did not resolve
+console.reka.ai,reka.ai,console,open-app-live-key-do-not-pay,false,200,console.reka.ai,Sign in — Reka Console,,true,,open app but a LIVE publishable key is present
+dev.reka.ai,reka.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.whitelabel.reka.ai,reka.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.reka.ai,reka.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.reka.ai,reka.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.reka.ai,reka.ai,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.reka.ai,reka.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.reka.ai,reka.ai,staging.creator,open-app-live-key-do-not-pay,false,200,staging.creator.reka.ai,Reka Clip,,false,,open app but a LIVE publishable key is present
+staging.space.reka.ai,reka.ai,staging.space,open-app-live-key-do-not-pay,false,200,staging.space.reka.ai,Space,,false,,open app but a LIVE publishable key is present
+staging.vision-platform.reka.ai,reka.ai,staging.vision-platform,candidate-open-app-no-test-signal,false,200,staging.vision-platform.reka.ai,"Reka Vision — Content Moderation, Review &amp; Verification",,false,,"open app, but no test-environment signal in page source"
+try.reka.ai,reka.ai,try,no-dns,false,0,,,,false,,host did not resolve
+console.upstage.ai,upstage.ai,console,candidate-open-app-no-test-signal,false,200,console.upstage.ai,Upstage Console,,false,,"open app, but no test-environment signal in page source"
+dev.upstage.ai,upstage.ai,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.whitelabel.upstage.ai,upstage.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.upstage.ai,upstage.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.upstage.ai,upstage.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.upstage.ai,upstage.ai,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.upstage.ai,upstage.ai,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.upstage.ai,upstage.ai,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.upstage.ai,upstage.ai,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.upstage.ai,upstage.ai,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.upstage.ai,upstage.ai,try,no-dns,false,0,,,,false,,host did not resolve
+console.vivago.ai,vivago.ai,console,no-dns,false,0,,,,false,,host did not resolve
+dev.vivago.ai,vivago.ai,dev,candidate-open-app,true,200,dev.vivago.ai,vivago AI Agent | Create AI Videos &amp; Images,,true,,open HTML app on a staging-like host; test-mode-text-near-stripe; staging-environment-marker
+dev.whitelabel.vivago.ai,vivago.ai,dev.whitelabel,no-dns,false,0,,,,false,,host did not resolve
+internal.vivago.ai,vivago.ai,internal,no-dns,false,0,,,,false,,host did not resolve
+platform.stage.vivago.ai,vivago.ai,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.vivago.ai,vivago.ai,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.vivago.ai,vivago.ai,pre,candidate-open-app-no-test-signal,false,200,pre.vivago.ai,AI Video &amp; Image Creation Tools | vivago.ai Free Trial,,false,,"open app, but no test-environment signal in page source"
+staging.creator.vivago.ai,vivago.ai,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.vivago.ai,vivago.ai,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.vivago.ai,vivago.ai,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.vivago.ai,vivago.ai,try,no-dns,false,0,,,,false,,host did not resolve
+console.wideo.co,wideo.co,console,no-dns,false,0,,,,false,,host did not resolve
+dev.wideo.co,wideo.co,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.whitelabel.wideo.co,wideo.co,dev.whitelabel,candidate-open-app-no-test-signal,false,200,dev.whitelabel.wideo.co,Mave (develepe),,false,,"open app, but no test-environment signal in page source"
+internal.wideo.co,wideo.co,internal,json-api-only,false,404,internal.wideo.co,,,false,,"JSON API response, not a web app"
+platform.stage.wideo.co,wideo.co,platform.stage,no-dns,false,0,,,,false,,host did not resolve
+portal.wideo.co,wideo.co,portal,no-dns,false,0,,,,false,,host did not resolve
+pre.wideo.co,wideo.co,pre,no-dns,false,0,,,,false,,host did not resolve
+staging.creator.wideo.co,wideo.co,staging.creator,no-dns,false,0,,,,false,,host did not resolve
+staging.space.wideo.co,wideo.co,staging.space,no-dns,false,0,,,,false,,host did not resolve
+staging.vision-platform.wideo.co,wideo.co,staging.vision-platform,no-dns,false,0,,,,false,,host did not resolve
+try.wideo.co,wideo.co,try,not-an-app,false,404,try.wideo.co,,,false,,HTTP 404 / parked or default page
