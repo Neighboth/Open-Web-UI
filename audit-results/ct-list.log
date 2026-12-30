@@ -9,3 +9,47 @@ Traceback (most recent call last):
     url = f"https://crt.sh/?q={quote('%' + '.' + root)}&output=json"
                                ^^^^^
 NameError: name 'quote' is not defined. Did you mean: 'quit'?
+# crt.sh lookup failed for askanymodel.xyz: HTTPError: HTTP Error 502: Bad Gateway
+# askanymodel.xyz: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for bearly.ai: HTTPError: HTTP Error 502: Bad Gateway
+# bearly.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for zemith.com: HTTPError: HTTP Error 502: Bad Gateway
+# zemith.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for overchat.ai: HTTPError: HTTP Error 502: Bad Gateway
+# overchat.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for magai.co: HTTPError: HTTP Error 502: Bad Gateway
+# magai.co: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for abacus.ai: HTTPError: HTTP Error 502: Bad Gateway
+# abacus.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for 1min.ai: HTTPError: HTTP Error 502: Bad Gateway
+# 1min.ai: 0 staging-like host(s) in CT logs
+# writingmate.ai: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for glbgpt.com: HTTPError: HTTP Error 502: Bad Gateway
+# glbgpt.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for monica.im: TimeoutError: The read operation timed out
+# monica.im: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for use.ai: TimeoutError: The read operation timed out
+# use.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for flux1.ai: HTTPError: HTTP Error 502: Bad Gateway
+# flux1.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for crazyrouter.com: HTTPError: HTTP Error 502: Bad Gateway
+# crazyrouter.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for martllm.com: HTTPError: HTTP Error 502: Bad Gateway
+# martllm.com: 0 staging-like host(s) in CT logs
+# keelrouter.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for wokey.ai: TimeoutError: The read operation timed out
+# wokey.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for altrouter.ai: TimeoutError: The read operation timed out
+# altrouter.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for easyai.com: HTTPError: HTTP Error 502: Bad Gateway
+# easyai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for nano-gpt.com: HTTPError: HTTP Error 502: Bad Gateway
+# nano-gpt.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for perspectiveai.xyz: HTTPError: HTTP Error 502: Bad Gateway
+# perspectiveai.xyz: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for mythos5.app: HTTPError: HTTP Error 502: Bad Gateway
+# mythos5.app: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for neurohelper.ai: HTTPError: HTTP Error 502: Bad Gateway
+# neurohelper.ai: 0 staging-like host(s) in CT logs
+https://new.writingmate.ai/  # writingmate.ai
+# 1 CT-discovered staging-like hosts (targets not contacted)

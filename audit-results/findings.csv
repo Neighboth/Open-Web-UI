@@ -1,0 +1,13 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+api.dev.zemith.com,zemith.com,api,prod-excluded,false,0,,,,false,mailto:security@zemith.com; mailto:contact@zemith.com,"prefix is a production name, not staging"
+dev.api.zemith.com,zemith.com,dev,no-dns,false,0,,,,false,mailto:security@zemith.com; mailto:contact@zemith.com,host did not resolve
+dev.zemith.com,zemith.com,dev,no-dns,false,0,,,,false,mailto:security@zemith.com; mailto:contact@zemith.com,host did not resolve
+staging.zemith.com,zemith.com,staging,no-dns,false,0,,,,false,mailto:security@zemith.com; mailto:contact@zemith.com,host did not resolve
+beta.magai.co,magai.co,beta,redirect-to-prod,false,200,app.magai.co,Magai · All your AI. In one place,,false,,redirects to app.magai.co
+dev.magai.co,magai.co,dev,no-dns,false,0,,,,false,,host did not resolve
+dev.proxy.magai.co,magai.co,dev,no-dns,false,0,,,,false,,host did not resolve
+app-staging.1min.ai,1min.ai,app-staging,redirected-external,false,200,hoantranit.cloudflareaccess.com,Sign in ・ Cloudflare Access,,false,,redirects to external host hoantranit.cloudflareaccess.com
+new.1min.ai,1min.ai,new,no-dns,false,0,,,,false,,host did not resolve
+staging.1min.ai,1min.ai,staging,redirected-external,false,200,hoantranit.cloudflareaccess.com,Sign in ・ Cloudflare Access,,false,,redirects to external host hoantranit.cloudflareaccess.com
+new.writingmate.ai,writingmate.ai,new,redirect-to-prod,false,200,writingmate.ai,"All-in-One AI App: ChatGPT, Claude &amp; Gemini | Writingmate",,false,,redirects to writingmate.ai
+dev.glbgpt.com,glbgpt.com,dev,no-dns,false,0,,,,false,,host did not resolve

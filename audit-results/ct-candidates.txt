@@ -1,0 +1,12 @@
+api.dev.zemith.com
+dev.api.zemith.com
+dev.zemith.com
+staging.zemith.com
+beta.magai.co
+dev.magai.co
+dev.proxy.magai.co
+app-staging.1min.ai
+new.1min.ai
+staging.1min.ai
+new.writingmate.ai
+dev.glbgpt.com
