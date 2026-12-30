@@ -268,3 +268,10 @@ myedit.online
 zmo.ai
 picwish.com
 apowersoft.com
+camb.ai
+avatarai.com
+invoke.ai
+apinebula.com
+acestudio.ai
+fish.audio
+doroapi.com
