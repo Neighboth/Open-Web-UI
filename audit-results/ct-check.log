@@ -1,48 +1,59 @@
-# crt.sh lookup failed for askanymodel.xyz: HTTPError: HTTP Error 502: Bad Gateway
 # askanymodel.xyz: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for bearly.ai: HTTPError: HTTP Error 502: Bad Gateway
+# crt.sh lookup failed for bearly.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
 # bearly.ai: 0 staging-like host(s) in CT logs
 # zemith.com: 4 staging-like host(s) in CT logs
 # overchat.ai: 0 staging-like host(s) in CT logs
 # magai.co: 3 staging-like host(s) in CT logs
-# crt.sh lookup failed for abacus.ai: TimeoutError: The read operation timed out
-# abacus.ai: 0 staging-like host(s) in CT logs
+# abacus.ai: 5 staging-like host(s) in CT logs
 # 1min.ai: 3 staging-like host(s) in CT logs
 # writingmate.ai: 1 staging-like host(s) in CT logs
 # glbgpt.com: 1 staging-like host(s) in CT logs
 # monica.im: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for use.ai: TimeoutError: The read operation timed out
-# use.ai: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for flux1.ai: HTTPError: HTTP Error 502: Bad Gateway
+# use.ai: 11 staging-like host(s) in CT logs
 # flux1.ai: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for crazyrouter.com: HTTPError: HTTP Error 502: Bad Gateway
 # crazyrouter.com: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for martllm.com: HTTPError: HTTP Error 502: Bad Gateway
 # martllm.com: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for keelrouter.com: HTTPError: HTTP Error 502: Bad Gateway
 # keelrouter.com: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for wokey.ai: HTTPError: HTTP Error 502: Bad Gateway
 # wokey.ai: 0 staging-like host(s) in CT logs
 # altrouter.ai: 0 staging-like host(s) in CT logs
 # easyai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for nano-gpt.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
 # nano-gpt.com: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for perspectiveai.xyz: TimeoutError: The read operation timed out
-# perspectiveai.xyz: 0 staging-like host(s) in CT logs
-# crt.sh lookup failed for mythos5.app: TimeoutError: The read operation timed out
+# perspectiveai.xyz: 3 staging-like host(s) in CT logs
 # mythos5.app: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for neurohelper.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
 # neurohelper.ai: 0 staging-like host(s) in CT logs
-prod-excluded                              https://api.dev.zemith.com/
+no-dns                                     https://api.dev.zemith.com/
 no-dns                                     https://dev.api.zemith.com/
 no-dns                                     https://dev.zemith.com/
 no-dns                                     https://staging.zemith.com/
 redirect-to-prod                           https://beta.magai.co/
 no-dns                                     https://dev.magai.co/
 no-dns                                     https://dev.proxy.magai.co/
+candidate-open-app-manual-stripe-check     https://demo.abacus.ai/
+no-dns                                     https://internal-dev.abacus.ai/
+no-dns                                     https://pa002.preview.abacus.ai/
+no-dns                                     https://pa011.preview.abacus.ai/
+no-dns                                     https://preview.abacus.ai/
 redirected-external                        https://app-staging.1min.ai/
 no-dns                                     https://new.1min.ai/
 redirected-external                        https://staging.1min.ai/
 redirect-to-prod                           https://new.writingmate.ai/
 no-dns                                     https://dev.glbgpt.com/
+access-protected                           https://agents.dev.use.ai/
+not-an-app                                 https://agents.staging.use.ai/
+thin-response-excluded                     https://api.dev.use.ai/
+thin-response-excluded                     https://api.staging.use.ai/
+http-error-excluded                        https://cdn.stage.use.ai/
+no-dns                                     https://cf.staging.use.ai/
+redirected-external                        https://dev.use.ai/
+no-dns                                     https://dev2.use.ai/
+prod-excluded                              https://prod.use.ai/
+no-dns                                     https://stage.use.ai/
+redirected-external                        https://staging.use.ai/
+thin-response-excluded                     https://dev-app.perspectiveai.xyz/
+no-dns                                     https://dev.core-api.perspectiveai.xyz/
+thin-response-excluded                     https://stage-app.perspectiveai.xyz/
 
-Wrote: no-dns=7, prod-excluded=1, redirect-to-prod=2, redirected-external=2
+Wrote: access-protected=1, candidate-open-app-manual-stripe-check=1, http-error-excluded=1, no-dns=16, not-an-app=1, prod-excluded=1, redirect-to-prod=2, redirected-external=4, thin-response-excluded=4
 Results in audit-results (findings.jsonl / findings.csv / summary.md)

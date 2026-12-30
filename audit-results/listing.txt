@@ -1,11 +1,11 @@
-total 40
-drwxr-xr-x  2 runner runner 4096 Dec 30 14:25 .
-drwxr-xr-x 13 runner runner 4096 Dec 30 14:25 ..
--rw-r--r--  1 runner runner  756 Dec 30 14:25 ct-candidates.json
--rw-r--r--  1 runner runner  200 Dec 30 14:25 ct-candidates.txt
--rw-r--r--  1 runner runner 2934 Dec 30 14:25 ct-check.log
--rw-r--r--  1 runner runner 3546 Dec 30 14:25 ct-list.log
--rw-r--r--  1 runner runner 1735 Dec 30 14:25 findings.csv
--rw-r--r--  1 runner runner 6652 Dec 30 14:25 findings.jsonl
--rw-r--r--  1 runner runner    0 Dec 30 14:25 listing.txt
--rw-r--r--  1 runner runner  482 Dec 30 14:25 summary.md
+total 56
+drwxr-xr-x  2 runner runner  4096 Dec 30 14:26 .
+drwxr-xr-x 13 runner runner  4096 Dec 30 14:26 ..
+-rw-r--r--  1 runner runner  1256 Dec 30 14:51 ct-candidates.json
+-rw-r--r--  1 runner runner   561 Dec 30 14:51 ct-candidates.txt
+-rw-r--r--  1 runner runner  3813 Dec 30 14:52 ct-check.log
+-rw-r--r--  1 runner runner  6416 Dec 30 14:39 ct-list.log
+-rw-r--r--  1 runner runner  3959 Dec 30 14:52 findings.csv
+-rw-r--r--  1 runner runner 16741 Dec 30 14:52 findings.jsonl
+-rw-r--r--  1 runner runner     0 Dec 30 14:52 listing.txt
+-rw-r--r--  1 runner runner   707 Dec 30 14:52 summary.md

@@ -13,7 +13,13 @@
     "dev.magai.co",
     "dev.proxy.magai.co"
   ],
-  "abacus.ai": [],
+  "abacus.ai": [
+    "demo.abacus.ai",
+    "internal-dev.abacus.ai",
+    "pa002.preview.abacus.ai",
+    "pa011.preview.abacus.ai",
+    "preview.abacus.ai"
+  ],
   "1min.ai": [
     "app-staging.1min.ai",
     "new.1min.ai",
@@ -26,7 +32,19 @@
     "dev.glbgpt.com"
   ],
   "monica.im": [],
-  "use.ai": [],
+  "use.ai": [
+    "agents.dev.use.ai",
+    "agents.staging.use.ai",
+    "api.dev.use.ai",
+    "api.staging.use.ai",
+    "cdn.stage.use.ai",
+    "cf.staging.use.ai",
+    "dev.use.ai",
+    "dev2.use.ai",
+    "prod.use.ai",
+    "stage.use.ai",
+    "staging.use.ai"
+  ],
   "flux1.ai": [],
   "crazyrouter.com": [],
   "martllm.com": [],
@@ -35,7 +53,11 @@
   "altrouter.ai": [],
   "easyai.com": [],
   "nano-gpt.com": [],
-  "perspectiveai.xyz": [],
+  "perspectiveai.xyz": [
+    "dev-app.perspectiveai.xyz",
+    "dev.core-api.perspectiveai.xyz",
+    "stage-app.perspectiveai.xyz"
+  ],
   "mythos5.app": [],
   "neurohelper.ai": []
 }
