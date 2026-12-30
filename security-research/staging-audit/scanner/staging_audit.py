@@ -58,7 +58,7 @@ import uuid
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 MAX_BODY_BYTES = 256 * 1024
 PROD_PREFIXES = {"prod", "production", "live", "www", "app", "web", "api"}
@@ -365,10 +365,21 @@ def is_staging_like(host: str, root: str, prefixes: set[str]) -> bool:
     return any(label in prefixes for label in left.split("."))
 
 
-def prefix_of(host: str, root: str) -> str:
+def prefix_of(host: str, root: str, prefixes: set[str] | None = None) -> str:
+    """First label left of root; prefer a staging-like label when given.
+
+    e.g. api.dev.example.com -> "api" by default, but "dev" when a
+    wordlist set is supplied (so classification does not mistake an
+    api.dev host for a production prefix).
+    """
     suffix = "." + root.lower()
     left = host.lower()[: -len(suffix)] if host.lower().endswith(suffix) else host
-    return left.split(".")[0]
+    labels = left.split(".")
+    if prefixes:
+        for label in labels:
+            if label in prefixes:
+                return label
+    return labels[0]
 
 
 def filter_ct_candidates(hosts: set[str], root: str, prefixes: list[str]) -> list[str]:
@@ -376,19 +387,34 @@ def filter_ct_candidates(hosts: set[str], root: str, prefixes: list[str]) -> lis
     return sorted(h for h in hosts if is_staging_like(h, root, wanted))
 
 
-def fetch_ct_hostnames(root: str, user_agent: str, timeout: float) -> set[str]:
-    """Query crt.sh for %.root — the only network call in passive modes."""
-    url = f"https://crt.sh/?q={quote('%25.' + root)}&output=json"
+def fetch_ct_hostnames(
+    root: str, user_agent: str, timeout: float, attempts: int = 3
+) -> set[str]:
+    """Query crt.sh for %.root — the only network call in passive modes.
+
+    crt.sh frequently answers 502 / times out under load, so retry with
+    backoff before giving up on a root.
+    """
+    url = f"https://crt.sh/?q={quote('%' + '.' + root)}&output=json"
     req = urllib.request.Request(
         url, headers={"User-Agent": user_agent, "Accept": "application/json"}
     )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            body = resp.read(8 * 1024 * 1024)
-    except Exception as e:  # crt.sh is slow/flaky; keep going with other roots
-        print(f"# crt.sh lookup failed for {root}: {type(e).__name__}: {e}", file=sys.stderr)
-        return set()
-    return parse_ct_hostnames(body.decode("utf-8", errors="ignore"), root)
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                body = resp.read(32 * 1024 * 1024)
+            return parse_ct_hostnames(body.decode("utf-8", errors="ignore"), root)
+        except Exception as e:  # crt.sh is slow/flaky; retry, then move on
+            last_error = e
+            if attempt < attempts:
+                time.sleep(min(30.0, 5.0 * 2 ** (attempt - 1)))
+    print(
+        f"# crt.sh lookup failed for {root} after {attempts} attempts: "
+        f"{type(last_error).__name__}: {last_error}",
+        file=sys.stderr,
+    )
+    return set()
 
 
 # --------------------------------------------------------------------------
@@ -616,7 +642,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"# {root}: {len(found)} staging-like host(s) in CT logs", file=sys.stderr)
             time.sleep(args.delay)
             combos_by_root.append(
-                (root, [(prefix_of(h, root), h) for h in found])
+                (root, [(prefix_of(h, root, set(prefixes)), h) for h in found])
             )
         (args.out_dir / "ct-candidates.json").write_text(
             json.dumps(ct_map, indent=2, ensure_ascii=False), encoding="utf-8"

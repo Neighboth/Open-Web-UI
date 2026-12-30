@@ -157,6 +157,44 @@ class TestPassiveCT(unittest.TestCase):
     def test_prefix_of(self):
         self.assertEqual(prefix_of("staging.example.ai", "example.ai"), "staging")
         self.assertEqual(prefix_of("api.staging.example.ai", "example.ai"), "api")
+        # With a wordlist, the staging-like label wins over "api"
+        self.assertEqual(
+            prefix_of("api.dev.example.ai", "example.ai", {"dev", "staging"}), "dev"
+        )
+
+    def test_fetch_ct_hostnames_builds_encoded_query(self):
+        # Regression test: quote must be imported and the crt.sh query must
+        # encode "%." exactly once (q decodes to "%.<root>").
+        import io
+        import json as _json
+        import urllib.parse as _up
+        import urllib.request as _ur
+
+        import staging_audit as sa
+
+        captured = {}
+
+        class FakeResp(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def fake_urlopen(req, timeout=None):
+            captured["url"] = req.full_url
+            payload = _json.dumps([{"name_value": "staging.example.ai"}]).encode()
+            return FakeResp(payload)
+
+        orig = _ur.urlopen
+        _ur.urlopen = fake_urlopen
+        try:
+            got = sa.fetch_ct_hostnames("example.ai", "UA", 5)
+        finally:
+            _ur.urlopen = orig
+        query = _up.parse_qs(_up.urlparse(captured["url"]).query)
+        self.assertEqual(query.get("q"), ["%.example.ai"])
+        self.assertEqual(got, {"staging.example.ai"})
 
 
 if __name__ == "__main__":

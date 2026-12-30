@@ -108,7 +108,7 @@ jobs:
             --mode passive-ct-list \
             --wordlist "${{ inputs.wordlist_file }}" \
             --targets "${{ inputs.targets_file }}" \
-            --out-dir security-research/staging-audit/results \
+            --out-dir audit-results \
             --delay 1
 
       - name: Passive CT check — one polite GET / per CT-discovered host
@@ -120,7 +120,7 @@ jobs:
             --mode passive-ct-check \
             --wordlist "${{ inputs.wordlist_file }}" \
             --targets "${{ inputs.targets_file }}" \
-            --out-dir security-research/staging-audit/results \
+            --out-dir audit-results \
             --delay "${{ inputs.delay_seconds }}" \
             --max-requests "${{ inputs.max_requests }}" \
             --confirm-authorized-scope
@@ -134,7 +134,7 @@ jobs:
             --mode wordlist \
             --wordlist "${{ inputs.wordlist_file }}" \
             --targets "${{ inputs.targets_file }}" \
-            --out-dir security-research/staging-audit/results \
+            --out-dir audit-results \
             --delay "${{ inputs.delay_seconds }}" \
             --max-requests "${{ inputs.max_requests }}" \
             --confirm-authorized-scope
@@ -144,5 +144,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: staging-audit-${{ inputs.mode }}
-          path: security-research/staging-audit/results/
+          path: audit-results/
           if-no-files-found: ignore
