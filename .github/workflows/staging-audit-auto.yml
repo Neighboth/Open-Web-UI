@@ -43,19 +43,22 @@ jobs:
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
         run: |
-          python3 security-research/staging-audit/scanner/staging_audit.py \
+          mkdir -p audit-results
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
             --mode passive-ct-list \
             --wordlist security-research/staging-audit/wordlist/subdomains.txt \
             --targets security-research/staging-audit/targets/tier-a.txt \
             --out-dir audit-results \
             --delay 1 \
-            --ct-timeout 30
+            --ct-timeout 30 2>&1 | tee audit-results/ct-list.log
 
       - name: Passive CT check — one polite GET / per CT-discovered host
+        if: success()
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
         run: |
-          python3 security-research/staging-audit/scanner/staging_audit.py \
+          mkdir -p audit-results
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
             --mode passive-ct-check \
             --wordlist security-research/staging-audit/wordlist/subdomains.txt \
             --targets security-research/staging-audit/targets/tier-a.txt \
@@ -63,7 +66,7 @@ jobs:
             --delay 1 \
             --ct-timeout 30 \
             --max-requests 5000 \
-            --confirm-authorized-scope
+            --confirm-authorized-scope 2>&1 | tee audit-results/ct-check.log
 
       - name: Commit result files back to this branch
         if: always()
