@@ -1,0 +1,88 @@
+# Tier-A Pasif CT Tarama Bulguları (GitHub Actions)
+
+Tarih: 2026-12-30 · Yöntem: crt.sh Certificate Transparency keşfi →
+staging-benzeri hostlara tek `GET /` (login/ödeme denenmedi, delay=1sn).
+Koşular: `52767736112` (12 host) ve retry'lı `52769683934` (31 host).
+Aşağıdaki tablo **final (retry) koşunun** `findings.csv` özetidir.
+
+## Sonuç: raporlanabilir aday yok
+
+31 CT hostundan hiçbiri "açık uygulama + güçlü test sinyali"
+(`pk_test_`, test-mode banner, staging işaretçisi) koşulunu sağlamadı.
+Sınıf dağılımı: `no-dns` 16, `redirected-external` 4, `thin-response-excluded` 4,
+`redirect-to-prod` 2, `access-protected` 1, `not-an-app` 1,
+`candidate-open-app-manual-stripe-check` 1, `http-error-excluded` 1,
+`prod-excluded` 1.
+
+## Host hosta döküm
+
+| Host | Sınıf | Not |
+|---|---|---|
+| demo.abacus.ai | **candidate-open-app-manual-stripe-check** | Açık uygulama, sayfa kaynağında Stripe var; `pk_test_`/`pk_live_` tespit edilmedi → mod kanıtlanamıyor. Otomatik bulgu DEĞİL. |
+| beta.magai.co | redirect-to-prod | `app.magai.co`'ya yönleniyor (production app) |
+| dev.magai.co, dev.proxy.magai.co | no-dns | CT'de sertifika var, DNS artık çözülmüyor |
+| staging.1min.ai, app-staging.1min.ai | redirected-external | Cloudflare Access girişine yönleniyor — **kapılı, doğru uygulama** |
+| new.1min.ai | no-dns | — |
+| dev.zemith.com, staging.zemith.com, dev.api.zemith.com, api.dev.zemith.com | no-dns | CT'de var, DNS ölü |
+| new.writingmate.ai | redirect-to-prod | Apex'e yönleniyor |
+| dev.glbgpt.com | no-dns | — |
+| agents.dev.use.ai | access-protected | HTTP 401 |
+| dev.use.ai, staging.use.ai | redirected-external | Cloudflare Access (`rubylab`) girişine — **kapılı** |
+| agents.staging.use.ai | not-an-app | HTTP 404 |
+| api.dev.use.ai, api.staging.use.ai | thin-response-excluded | 200 ama tanınabilir uygulama yok (API-benzeri) |
+| cdn.stage.use.ai | http-error-excluded | HTTP 522 |
+| cf.staging.use.ai, dev2.use.ai, stage.use.ai | no-dns | — |
+| prod.use.ai | prod-excluded | Production öneki, kapsam dışı |
+| internal-dev.abacus.ai, preview.abacus.ai, pa002.preview.abacus.ai, pa011.preview.abacus.ai | no-dns | Preview sertifikaları var, DNS ölü |
+| dev-app.perspectiveai.xyz, stage-app.perspectiveai.xyz | thin-response-excluded | 200 + "Perspective AI" başlığı var ama uygulama işaretçisi yok (splash/ince sayfa) — kriter gereği elendi |
+| dev.core-api.perspectiveai.xyz | no-dns | — |
+
+## Tek manuel-kontrol adayı: demo.abacus.ai
+
+- Durum: unauthenticated `GET /` 200, final host kendisi, Stripe
+  referansı sayfa kaynağında mevcut. Test anahtarı (`pk_test_`) ilk
+  HTML'de bulunamadı; canlı anahtar da yok → sınıflandırıcı bilerek
+  `reportable_candidate=False` bıraktı.
+- Bu bir **bulgu değildir**: `demo.*` bilinçli herkese açık bir demo
+  olabilir. Sonraki adım ancak şu sırayla olur:
+  1. Abacus için güncel disclosure kanalını doğrula (`abacus.ai`
+     kökünde taramada `security.txt` bulunamadı; `security.txt`'i ve
+     iletişim sayfasını tekrar kontrol et).
+  2. Kapsam/durum netleşmeden ödeme akışına dokunma, kayıt olma,
+     kart deneme. Önce "bu host bir demo/test ortamı mı, prod
+     verisi/anahtarı taşıyor mu?" sorusunu kanala sor.
+- İletişim durumu: Abacus için doğrulanmış security adresi bu pakette
+  **yok** (bkz. `targets/ai-aggregators.csv`).
+
+## Bonus: gerçek security adresi bulundu
+
+Tarayıcı köklerin `/.well-known/security.txt` dosyalarını topladı:
+**zemith.com → `security@zemith.com`** (+ `contact@zemith.com`).
+CSV güncellendi. Diğer köklerde tarama anında yayımlanmış
+`security.txt` bulunamadı (boş liste) — gönderim öncesi canlı kontrol şart.
+
+## Kapsam sınırları (dürüst notlar)
+
+- crt.sh kararsız: final koşuda 22 kökten 19'u başarılı sorgulandı;
+  `bearly.ai`, `nano-gpt.com`, `neurohelper.ai` 3 denemede de
+  502 verdi (önceki koşuda son ikisi başarılı sorgulanmıştı; bearly.ai
+  iki koşuda da başarısız → **bearly için CT kapsamı bilinmiyor**).
+- Yöntem yalnızca CT loglarında sertifikası olan hostları bulur;
+  wildcard sertifika arkasındaki staging hostlar görünmez.
+  Kör wordlist taraması bu yüzden hâlâ bir seçenek ama gürültüsü
+  yüksek (22×68 = 1.496 deneme) ve önerilmez.
+- `ct-list.log` dosyası eski koşuların traceback'lerini de içerir
+  (runner'da commit'li logun üzerine `-a` ile eklenmişti);
+  otoriter çıktılar `findings.csv/jsonl` + `summary.md`'dir.
+- Sandbox token'ı `actions:write`'a sahip olmadığı için koşular
+  branch-push tetiklemeli tek seferlik workflow ile yapıldı ve
+  sonuçlar branch'e commit'lendi; kalıcı manuel workflow
+  (`staging-audit.yml`) main'de UI'dan tetiklenebilir durumda.
+
+## Bir sonraki adım önerisi
+
+1. `bearly.ai` için CT'yi tekrar dene (tek kök, ucuz).
+2. `demo.abacus.ai` için disclosure kanalını doğrula; kanal yoksa
+   bulgu olarak değil, "bilgi sorusu" olarak ilerle.
+3. Tier-B kökleri aynı pasif yöntemle tara (özellikle
+   `llmgateway.io`, `endless.app`).
