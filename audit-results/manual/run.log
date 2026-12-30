@@ -1,0 +1,15 @@
+candidate-open-app-manual-stripe-check     https://staging.abacus.ai/
+candidate-open-app-manual-stripe-check     https://preprod.abacus.ai/
+candidate-open-app-manual-stripe-check     https://demo.abacus.ai/
+candidate-open-app-manual-stripe-check     https://next.abacus.ai/
+no-dns                                     https://stg.abacus.ai/
+prod-excluded                              https://www.abacus.ai/
+no-dns                                     https://staging.altrouter.ai/
+no-dns                                     https://preprod.altrouter.ai/
+no-dns                                     https://demo.altrouter.ai/
+no-dns                                     https://next.altrouter.ai/
+candidate-open-app-no-test-signal          https://stg.altrouter.ai/
+prod-excluded                              https://www.altrouter.ai/
+
+Wrote: candidate-open-app-manual-stripe-check=4, candidate-open-app-no-test-signal=1, no-dns=5, prod-excluded=2
+Results in audit-results/manual (findings.jsonl / findings.csv / summary.md)
