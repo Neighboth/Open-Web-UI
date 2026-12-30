@@ -683,7 +683,16 @@ def main(argv: list[str] | None = None) -> int:
         for prefix, host in root_prefixes:
             ips = resolve_ips(host)
             wildcard_match = bool(wildcard_ips) and ips == wildcard_ips
-            res = fetch_get(f"https://{host}/", ua, args.timeout)
+            if not ips:
+                # Does not resolve at all: skip the HTTP attempt entirely
+                # (matters for wordlist mode, where most guesses are NXDOMAIN).
+                res = FetchResult(
+                    status=0,
+                    final_url=f"https://{host}/",
+                    error="no DNS resolution",
+                )
+            else:
+                res = fetch_get(f"https://{host}/", ua, args.timeout)
             classification, reportable, reasons = classify_response(
                 prefix=prefix,
                 candidate_host=host,

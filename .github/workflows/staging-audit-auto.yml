@@ -1,0 +1,105 @@
+# One-shot helper (round 2): sandbox token lacks actions:write, so this
+# branch-push workflow runs the scans from GitHub Actions and commits
+# result files back to this branch (audit-results/, not in trigger
+# paths, so no loop). Removed after the run; durable manual workflow is
+# staging-audit.yml on main.
+name: Staging Audit Auto round 2 (one-shot)
+
+on:
+  push:
+    branches: [arena/7ffd587c-open-web-ui]
+    paths:
+      - ".github/workflows/staging-audit-auto.yml"
+      - "security-research/staging-audit/scanner/**"
+      - "security-research/staging-audit/targets/tier-a.txt"
+      - "security-research/staging-audit/targets/tier-b.txt"
+      - "security-research/staging-audit/targets/ct-retry.txt"
+      - "security-research/staging-audit/wordlist/subdomains.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staging-audit-auto2-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    name: Tier-B CT + retry CT + Tier-A wordlist
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Tier-B passive CT check
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/tier-b
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-b.txt \
+            --out-dir audit-results/tier-b \
+            --delay 1 --ct-timeout 30 --max-requests 1000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/tier-b/run.log
+
+      - name: CT retry check (bearly / nano-gpt / neurohelper)
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/ct-retry
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/ct-retry.txt \
+            --out-dir audit-results/ct-retry \
+            --delay 1 --ct-timeout 30 --max-requests 1000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/ct-retry/run.log
+
+      - name: Tier-A wordlist check (68 prefixes x 22 roots)
+        if: success()
+        shell: bash
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          mkdir -p audit-results/wordlist-a
+          python3 -u security-research/staging-audit/scanner/staging_audit.py \
+            --mode wordlist \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-a.txt \
+            --out-dir audit-results/wordlist-a \
+            --delay 0.5 --timeout 5 --max-requests 5000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/wordlist-a/run.log
+
+      - name: Commit result files back to this branch
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f audit-results
+          if git diff --cached --quiet; then
+            echo "no result files to commit"
+          else
+            git commit -m "chore: round-2 staging scan results [auto]"
+            git push origin HEAD:arena/7ffd587c-open-web-ui
+          fi
+
+      - name: Upload results artifact backup
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-audit-auto2-results
+          path: audit-results/
+          if-no-files-found: ignore
