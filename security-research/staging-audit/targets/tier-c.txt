@@ -1,0 +1,7 @@
+# Tier C roots (all)
+openrouter.ai
+fal.ai
+together.ai
+replicate.com
+poe.com
+runwayml.com

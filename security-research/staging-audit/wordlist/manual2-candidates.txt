@@ -1,0 +1,5 @@
+# Round-4 manual candidate prefixes (+ www apex comparison)
+test
+dev
+staging
+www

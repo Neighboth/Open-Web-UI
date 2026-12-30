@@ -133,3 +133,48 @@ sorumlu sonraki adım: önce Abacus'a disclosure kanalı sorusu
 
 `stg.altrouter.ai` de www ile aynı başlığı veren açık bir uygulama;
 test sinyali yok.
+
+---
+
+## Round 4 + 5: genişletilmiş liste, Tier-B/C, 10 açık host
+
+Koşular: `52801859446` (Tier-B CT + Tier-A2 CT/wordlist + Tier-B wordlist +
+Tier-C wordlist) ve `52806269571` (Tier-C CT + manual2 asset taraması).
+Yeni kökler (SearXNG `search.pixrouter.com` + web araması ile doğrulandı):
+HARPA, OpenModel, OneProvider, Whizi, ChatHub (Tier-A2); Sider, Merlin,
+MaxAI, Krea, Ideogram, app.nz (Tier-B2). Toplam kök: 45 (A27/B12/C6).
+
+### Kümülatif açık (çalışan) staging/dev hostları: 10
+
+Tanım: staging/dev/preprod/test/next/demo/stg etiketli, unauthenticated
+200 ile gerçek uygulama başlığı sunan hostlar. 401/JSON/redirect/ince
+cevaplar sayılmadı. **Hiçbiri test modu (pk_test) kanıtlı değil.**
+
+| # | Host | Sınıf | Dürüst not |
+|---|---|---|---|
+| 1 | staging.abacus.ai | manual-stripe-check | Stripe var, pk_test/pk_live yok; prod www ile aynı başlık |
+| 2 | preprod.abacus.ai | manual-stripe-check | aynı deployment |
+| 3 | demo.abacus.ai | manual-stripe-check | aynı deployment |
+| 4 | next.abacus.ai | manual-stripe-check | aynı deployment |
+| 5 | test.whizi.io | **open-app-live-key-do-not-pay** | JS bundle'larında canlı pk_live_ bulundu — test hostu prod build sunuyor, ÖDEME YAPMA |
+| 6 | dev.openmodel.ai | open-app-no-test-signal | prod ile aynı başlık |
+| 7 | staging.openmodel.ai | open-app-no-test-signal | prod ile aynı başlık |
+| 8 | stg.altrouter.ai | open-app-no-test-signal | prod ile aynı başlık |
+| 9 | dev.runwayml.com | open-app-no-test-signal | Runway Dev portalı — bilinçli herkese açık geliştirici portalı olma ihtimali yüksek |
+| 10 | docs.dev.runwayml.com | open-app-no-test-signal | Runway Dev API dokümantasyonu — bilinçli herkese açık doküman |
+
+Yani "10 host" var ama bağımsız deployment sayısı daha az: Abacus'un
+4 hostu tek frontend, Runway ikilisi kasıtlı herkese açık portal/doküman.
+
+### Diğer kayda değer sonuçlar
+- Tier-C CT (291 host): fal.ai `alpha.*` iç altyapı isimleri (metrics,
+  prometheus, nomad...) ve Poe'nun çalışan-başına `*.dev.poe.com`
+  sertifikaları çoğunlukla ölü/404; Together `staging/qa` hostları 403
+  kapılı; Runway `api/app/cdn/webhooks.stage` 401/403 kapılı — büyük
+  vendor'larda staging düzgün kapatılmış.
+- Tier-B wordlist: 71 wildcard-DNS ve 64 JSON cevabı elendi (gürültü
+  örnekleri); açık uygulama çıkmadı.
+- Yeni bulunan `security.txt` adresleri: `security@whizi.io`,
+  `security@runway.com` (CSV güncellendi).
+- Tüm turlar toplamında `candidate-open-app` (pk_test kanıtlı,
+  reportable) sayısı: **0**.

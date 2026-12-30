@@ -1,5 +1,4 @@
-# Tier A roots: small AI wrappers / resellers / aggregators (see ai-aggregators.csv)
-# One domain per line. Generated from the Tier=A rows of ai-aggregators.csv.
+# Tier A roots (all)
 askanymodel.xyz
 bearly.ai
 zemith.com
@@ -22,3 +21,8 @@ nano-gpt.com
 perspectiveai.xyz
 mythos5.app
 neurohelper.ai
+harpa.ai
+openmodel.ai
+oneprovider.dev
+whizi.io
+chathub.gg

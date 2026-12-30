@@ -1,7 +1,13 @@
-# Tier B roots from ai-aggregators.csv
+# Tier B roots (all)
 endless.app
 llmgateway.io
 higgsfield.ai
 typingmind.com
 requesty.ai
 wavespeed.ai
+sider.ai
+getmerlin.in
+maxai.co
+krea.ai
+ideogram.ai
+app.nz

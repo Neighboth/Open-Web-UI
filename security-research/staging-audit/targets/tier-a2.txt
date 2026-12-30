@@ -1,0 +1,6 @@
+# New Tier A roots added in round 4
+harpa.ai
+openmodel.ai
+oneprovider.dev
+whizi.io
+chathub.gg
