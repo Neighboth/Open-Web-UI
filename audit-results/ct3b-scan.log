@@ -1,0 +1,433 @@
+# lobehub.com: 2 staging-like host(s) in CT logs
+# looka.com: 42 staging-like host(s) in CT logs
+# loudly.com: 0 staging-like host(s) in CT logs
+# lovo.ai: 8 staging-like host(s) in CT logs
+# ltx.studio: 7 staging-like host(s) in CT logs
+# lumen5.com: 0 staging-like host(s) in CT logs
+# magichour.ai: 13 staging-like host(s) in CT logs
+# crt.sh lookup failed for magnific.ai after 3 attempts: TimeoutError: The read operation timed out
+# magnific.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for maxim.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# maxim.ai: 0 staging-like host(s) in CT logs
+# meitu.com: 5 staging-like host(s) in CT logs
+# modelslab.com: 0 staging-like host(s) in CT logs
+# moleapi.com: 1 staging-like host(s) in CT logs
+# moonvalley.ai: 3 staging-like host(s) in CT logs
+# crt.sh lookup failed for morphed.app after 3 attempts: TimeoutError: The read operation timed out
+# morphed.app: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for movavi.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# movavi.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for mux.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# mux.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for myanima.ai after 3 attempts: TimeoutError: The read operation timed out
+# myanima.ai: 0 staging-like host(s) in CT logs
+# neural.love: 0 staging-like host(s) in CT logs
+# nomic.ai: 2 staging-like host(s) in CT logs
+# novelai.net: 3 staging-like host(s) in CT logs
+# openart.ai: 4 staging-like host(s) in CT logs
+# crt.sh lookup failed for opus.pro after 3 attempts: TimeoutError: The read operation timed out
+# opus.pro: 0 staging-like host(s) in CT logs
+# packyapi.com: 0 staging-like host(s) in CT logs
+# paradot.ai: 0 staging-like host(s) in CT logs
+# parasail.ai: 0 staging-like host(s) in CT logs
+# perchance.org: 0 staging-like host(s) in CT logs
+# photoroom.com: 1 staging-like host(s) in CT logs
+# piapi.ai: 0 staging-like host(s) in CT logs
+# picsart.com: 14 staging-like host(s) in CT logs
+# picso.ai: 3 staging-like host(s) in CT logs
+# crt.sh lookup failed for pixelcut.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# pixelcut.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for pixelied.com after 3 attempts: TimeoutError: The read operation timed out
+# pixelied.com: 0 staging-like host(s) in CT logs
+# playgroundai.com: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for poixe.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# poixe.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for poloapi.top after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# poloapi.top: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for poly.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# poly.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for polybuzz.ai after 3 attempts: TimeoutError: The read operation timed out
+# polybuzz.ai: 0 staging-like host(s) in CT logs
+# poolside.ai: 1 staging-like host(s) in CT logs
+# presearch.com: 0 staging-like host(s) in CT logs
+# proaiapi.tech: 0 staging-like host(s) in CT logs
+# qfgapi.com: 0 staging-like host(s) in CT logs
+# qianmodao.com: 0 staging-like host(s) in CT logs
+# reface.ai: 2 staging-like host(s) in CT logs
+# reflection.ai: 3 staging-like host(s) in CT logs
+# reka.ai: 27 staging-like host(s) in CT logs
+# crt.sh lookup failed for remaker.ai after 3 attempts: TimeoutError: The read operation timed out
+# remaker.ai: 0 staging-like host(s) in CT logs
+# remini.ai: 40 staging-like host(s) in CT logs
+# crt.sh lookup failed for remove.bg after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# remove.bg: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for renderforest.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# renderforest.com: 0 staging-like host(s) in CT logs
+# runapi.co: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for scaleway.com after 3 attempts: TimeoutError: The read operation timed out
+# scaleway.com: 0 staging-like host(s) in CT logs
+# segmind.com: 2 staging-like host(s) in CT logs
+# sensetime.com: 8 staging-like host(s) in CT logs
+# crt.sh lookup failed for sesame.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# sesame.com: 0 staging-like host(s) in CT logs
+# simplified.com: 5 staging-like host(s) in CT logs
+# skyreels.ai: 0 staging-like host(s) in CT logs
+# sourcery.ai: 3 staging-like host(s) in CT logs
+# crt.sh lookup failed for sssaicode.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# sssaicode.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for starryai.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# starryai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for stockimg.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# stockimg.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for submagic.co after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# submagic.co: 0 staging-like host(s) in CT logs
+# subrouter.ai: 0 staging-like host(s) in CT logs
+# tailorbrands.com: 0 staging-like host(s) in CT logs
+# talkie-ai.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for tella.tv after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# tella.tv: 0 staging-like host(s) in CT logs
+# tiangong.cn: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for token5u.cn after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# token5u.cn: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for tokenriver.cn after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# tokenriver.cn: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for treerouter.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# treerouter.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for truefoundry.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# truefoundry.com: 0 staging-like host(s) in CT logs
+# unsloth.ai: 0 staging-like host(s) in CT logs
+# upstage.ai: 8 staging-like host(s) in CT logs
+# vidau.ai: 4 staging-like host(s) in CT logs
+# videoscribe.co: 2 staging-like host(s) in CT logs
+# visla.us: 4 staging-like host(s) in CT logs
+# crt.sh lookup failed for vistacreate.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# vistacreate.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for vizard.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# vizard.ai: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for vizcom.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# vizcom.com: 0 staging-like host(s) in CT logs
+# voicemaker.in: 0 staging-like host(s) in CT logs
+# voyageai.com: 16 staging-like host(s) in CT logs
+# vozo.ai: 0 staging-like host(s) in CT logs
+# vultr.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for vyond.com after 3 attempts: TimeoutError: The read operation timed out
+# vyond.com: 0 staging-like host(s) in CT logs
+# watermarkremover.io: 0 staging-like host(s) in CT logs
+# weavy.ai: 56 staging-like host(s) in CT logs
+# weelinking.com: 2 staging-like host(s) in CT logs
+# wideo.co: 9 staging-like host(s) in CT logs
+# wombo.art: 0 staging-like host(s) in CT logs
+# wondershare.com: 0 staging-like host(s) in CT logs
+# worldlabs.ai: 1 staging-like host(s) in CT logs
+# crt.sh lookup failed for youdao.com after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# youdao.com: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for youpai.de after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# youpai.de: 0 staging-like host(s) in CT logs
+# crt.sh lookup failed for yunwu.ai after 3 attempts: HTTPError: HTTP Error 502: Bad Gateway
+# yunwu.ai: 0 staging-like host(s) in CT logs
+# zhiyuanapis.top: 0 staging-like host(s) in CT logs
+no-dns                                     https://admin-ionos.dev.looka.com/
+wildcard-dns-suppressed                    https://landing.dev.lobehub.com/
+no-dns                                     https://admin.dev.looka.com/
+not-an-app                                 https://assets.dev.looka.com/
+wildcard-dns-suppressed                    https://app-dev.lobehub.com/
+thin-response-excluded                     https://brandguidelines.dev.looka.com/
+no-dns                                     https://graphql-ionos.dev.looka.com/
+http-error-excluded                        https://gqlsloc.dev.looka.com/
+http-error-excluded                        https://graphql-old.dev.looka.com/
+not-an-app                                 https://graphql.dev.looka.com/
+not-an-app                                 https://identity.dev.looka.com/
+no-dns                                     https://images.dev.looka.com/
+no-dns                                     https://admin-v2.dev.looka.com/
+no-dns                                     https://assets-v2.dev.looka.com/
+no-dns                                     https://brandguidelines-v2.dev.looka.com/
+http-error-excluded                        https://lambdas.dev.looka.com/
+no-dns                                     https://gqlsloc-v2.dev.looka.com/
+no-dns                                     https://dev.looka.com/
+no-dns                                     https://logojoy-identity.dev.looka.com/
+no-dns                                     https://logojoy-graphql.dev.looka.com/
+access-protected                           https://netlify.dev.looka.com/
+no-dns                                     https://graphql-v2.dev.looka.com/
+redirect-to-prod                           https://logojoy.dev.looka.com/
+no-dns                                     https://oauth.dev.looka.com/
+no-dns                                     https://identity-v2.dev.looka.com/
+not-an-app                                 https://proxy.dev.looka.com/
+http-error-excluded                        https://puppeteer.dev.looka.com/
+no-dns                                     https://rapid-graphql.dev.looka.com/
+not-an-app                                 https://symbols.dev.looka.com/
+no-dns                                     https://lambdas-v2.dev.looka.com/
+no-dns                                     https://test-logojoy.dev.looka.com/
+no-dns                                     https://whitelabel.dev.looka.com/
+not-an-app                                 https://websites.dev.looka.com/
+no-dns                                     https://ww2.logojoy.dev.looka.com/
+no-dns                                     https://www.logojoy-v2.dev.looka.com/
+no-dns                                     https://www.marketing.dev.looka.com/
+no-dns                                     https://www.test-logojoy.dev.looka.com/
+redirect-to-prod                           https://www.logojoy.dev.looka.com/
+no-dns                                     https://api-stage.lovo.ai/
+json-api-only                              https://dev.lovo.ai/
+json-api-only                              https://portal.lovo.ai/
+access-protected                           https://api-dev.lovo.ai/
+no-dns                                     https://test.lovo.ai/
+json-api-only                              https://staging.lovo.ai/
+json-api-only                              https://test1.lovo.ai/
+no-dns                                     https://test2.lovo.ai/
+not-an-app                                 https://cdn.app-dev.ltx.studio/
+thin-response-excluded                     https://app-dev.ltx.studio/
+not-an-app                                 https://dpl.app-dev.ltx.studio/
+no-dns                                     https://collab.app-dev.ltx.studio/
+no-dns                                     https://exp-test.app-dev.ltx.studio/
+no-dns                                     https://face-test.app-dev.ltx.studio/
+redirected-external                        https://staging.ltx.studio/
+redirected-external                        https://admin.staging.magichour.ai/
+redirected-external                        https://airbyte.staging.magichour.ai/
+redirected-external                        https://analytics.staging.magichour.ai/
+redirected-external                        https://api.staging.magichour.ai/
+no-dns                                     https://ffui.staging.magichour.ai/
+redirected-external                        https://blog.staging.magichour.ai/
+redirected-external                        https://mta-sts.staging.magichour.ai/
+redirected-external                        https://staging.magichour.ai/
+access-protected                           https://static.staging.magichour.ai/
+no-dns                                     https://tools.internal.staging.magichour.ai/
+no-dns                                     https://logojoy-v2.dev.looka.com/
+no-dns                                     https://marketing.dev.looka.com/
+no-dns                                     https://oauth-v2.dev.looka.com/
+not-an-app                                 https://t.staging.magichour.ai/
+no-dns                                     https://backend.meiyin.meitu.com/
+access-protected                           https://videos.staging.magichour.ai/
+no-dns                                     https://proxy-v2.dev.looka.com/
+no-dns                                     https://test.beautycam.data.meitu.com/
+no-dns                                     https://test.meitu.com/
+no-dns                                     https://test.moleapi.com/
+no-dns                                     https://puppeteer-v2.dev.looka.com/
+no-dns                                     https://staging.app.moonvalley.ai/
+no-dns                                     https://staging.moonvalley.ai/
+no-dns                                     https://api.staging.novelai.net/
+redirected-external                        https://tools.local.staging.magichour.ai/
+no-dns                                     https://pre.novelai.net/
+no-dns                                     https://dev.openart.ai/
+no-dns                                     https://symbols-v2.dev.looka.com/
+no-dns                                     https://preview.openart.ai/
+no-dns                                     https://test.openart.ai/
+redirected-external                        https://preview.novelai.net/
+thin-response-excluded                     https://api.test.meitu.com/
+no-dns                                     https://ai-api.dev.eu-north1.picsart.com/
+no-dns                                     https://ai-api.dev.us-east5.picsart.com/
+no-dns                                     https://ai-api.dev.us-central1.picsart.com/
+redirected-external                        https://testing.openart.ai/
+prod-excluded                              https://ai-api.prod.eu-north1-p.picsart.com/
+prod-excluded                              https://ai-api.prod.eu-north1.picsart.com/
+redirect-to-prod                           https://preview.nomic.ai/
+prod-excluded                              https://ai-api.prod.picsart.com/
+not-an-app                                 https://ai-api.dev.us-west1.picsart.com/
+prod-excluded                              https://ai-api.prod.us-east1.picsart.com/
+no-dns                                     https://ai-api.stage.eu-north1.picsart.com/
+no-dns                                     https://ai-api.stage.us-central1.picsart.com/
+no-dns                                     https://ai-api.stage.us-east5.picsart.com/
+no-dns                                     https://try.picsart.com/
+redirected-external                        https://demo.drive.nomic.ai/
+prod-excluded                              https://ai-api.prod.us-west1.picsart.com/
+not-an-app                                 https://ai-api.stage.us-west1.picsart.com/
+no-dns                                     https://stage.playgroundai.com/
+no-dns                                     https://test.studio.reface.ai/
+wildcard-dns-suppressed                    https://preview.picso.ai/
+no-dns                                     https://test1.reface.ai/
+http-error-excluded                        https://console.poolside.ai/
+no-dns                                     https://demo.reflection.ai/
+no-dns                                     https://preview.reflection.ai/
+no-dns                                     https://test.reflection.ai/
+no-dns                                     https://blue-finch.demo.reka.ai/
+wildcard-dns-suppressed                    https://dev.picso.ai/
+wildcard-dns-suppressed                    https://staging.picso.ai/
+json-api-only                              https://clerk.staging.reka.ai/
+no-dns                                     https://clerk.staging.vision.reka.ai/
+access-protected                           https://accounts.staging.reka.ai/
+redirect-to-prod                           https://corp.test.meitu.com/
+no-dns                                     https://demo.nexus.reka.ai/
+prod-excluded                              https://prod.app.int.reka.ai/
+prod-excluded                              https://prod.vision-mcp.reka.ai/
+redirected-external                        https://dev.wlam.demo.reka.ai/
+http-error-excluded                        https://purple-coati.demo.reka.ai/
+redirected-external                        https://admin.realtime.demo.reka.ai/
+no-dns                                     https://staging.app.reka.ai/
+http-error-excluded                        https://speech.demo.reka.ai/
+http-error-excluded                        https://realtime.demo.reka.ai/
+no-dns                                     https://staging.hub.reka.ai/
+no-dns                                     https://staging.infer.reka.ai/
+thin-response-excluded                     https://staging.inference.api.reka.ai/
+redirected-external                        https://staging.app.int.reka.ai/
+no-dns                                     https://staging.nexus.reka.ai/
+no-dns                                     https://staging.vision.reka.ai/
+no-dns                                     https://staging.vx.reka.ai/
+no-dns                                     https://starfish.demo.reka.ai/
+http-error-excluded                        https://teal-tarsier.demo.reka.ai/
+no-dns                                     https://new.remini.ai/
+redirected-external                        https://preproduction.a.android.api.remini.ai/
+access-protected                           https://staging.billing.reka.ai/
+no-dns                                     https://preproduction.a.web.api.remini.ai/
+redirected-external                        https://preproduction.a.ios.api.remini.ai/
+redirected-external                        https://preproduction.ai-docs.remini.ai/
+candidate-open-app-no-test-signal          https://staging.vision-platform.reka.ai/
+access-protected                           https://preproduction.assets.remini.ai/
+open-app-live-key-do-not-pay               https://staging.creator.reka.ai/
+redirected-external                        https://preproduction.api.remini.ai/
+json-api-only                              https://dev.billing.reka.ai/
+no-dns                                     https://preproduction.b.web.api.remini.ai/
+no-dns                                     https://preproduction.developer.remini.ai/
+open-app-live-key-do-not-pay               https://staging.space.reka.ai/
+redirected-external                        https://preproduction.app.remini.ai/
+access-protected                           https://preproduction.storage.remini.ai/
+redirected-external                        https://preproduction.b.android.api.remini.ai/
+redirected-external                        https://preproduction.backoffice.remini.ai/
+redirected-external                        https://preproduction.b.ios.api.remini.ai/
+redirected-external                        https://preproduction.remini.ai/
+no-dns                                     https://inference.staging.moonvalley.ai/
+redirected-external                        https://preproduction.web.remini.ai/
+redirect-to-prod                           https://preproduction.share.remini.ai/
+no-dns                                     https://staging.a.web.api.remini.ai/
+no-dns                                     https://staging-api.photoroom.com/
+redirected-external                        https://preproduction.yourplan.remini.ai/
+redirected-external                        https://preproduction.ws.remini.ai/
+no-dns                                     https://staging.b.web.api.remini.ai/
+redirected-external                        https://staging.a.android.api.remini.ai/
+no-dns                                     https://staging.developer.remini.ai/
+redirected-external                        https://staging.a.ios.api.remini.ai/
+no-dns                                     https://staging.features.remini.ai/
+no-dns                                     https://staging.new.remini.ai/
+no-dns                                     https://staging.old.remini.ai/
+no-dns                                     https://staging.scratch.remini.ai/
+redirected-external                        https://staging.api.remini.ai/
+redirected-external                        https://staging.ai-docs.remini.ai/
+redirected-external                        https://staging.app.remini.ai/
+access-protected                           https://staging.storage.remini.ai/
+redirected-external                        https://staging.b.android.api.remini.ai/
+redirected-external                        https://staging.b.ios.api.remini.ai/
+no-dns                                     https://test.notebook-k8s.segmind.com/
+access-protected                           https://webapp.remini.ai/
+no-dns                                     https://console.kscloud.sensetime.com/
+redirected-external                        https://staging.backoffice.remini.ai/
+no-dns                                     https://sensecode.admin.staging.sensetime.com/
+no-dns                                     https://sensecode.staging.sensetime.com/
+no-dns                                     https://staging.api.senseaudio.sensetime.com/
+redirected-external                        https://staging.remini.ai/
+no-dns                                     https://sensecode.api.staging.sensetime.com/
+no-dns                                     https://staging.platform.senseaudio.sensetime.com/
+no-dns                                     https://alpha.simplified.com/
+redirected-external                        https://staging.yourplan.remini.ai/
+redirected-external                        https://staging.web.remini.ai/
+no-dns                                     https://staging-web.simplified.com/
+redirect-to-prod                           https://staging.share.remini.ai/
+no-dns                                     https://staging.senseaudio.sensetime.com/
+no-dns                                     https://staging.simplified.com/
+no-dns                                     https://staging.sourcery.ai/
+no-dns                                     https://pre-prod.simplified.com/
+no-dns                                     https://auth.console.upstage.ai/
+not-an-app                                 https://stage.segmind.com/
+not-an-app                                 https://api.staging.sourcery.ai/
+no-dns                                     https://beta.upstage.ai/
+no-dns                                     https://dev.ocrdemo.upstage.ai/
+no-dns                                     https://status.console.upstage.ai/
+prod-excluded                              https://prod.ocrdemo.upstage.ai/
+no-dns                                     https://api-test.vidau.ai/
+no-dns                                     https://stg.vidau.ai/
+candidate-open-app-no-test-signal          https://console.upstage.ai/
+thin-response-excluded                     https://staging.siteimages.simplified.com/
+no-dns                                     https://test.vidau.ai/
+no-dns                                     https://alpha.visla.us/
+http-error-excluded                        https://ssgtm.sandbox.videoscribe.co/
+no-dns                                     https://demo.visla.us/
+no-dns                                     https://test.visla.us/
+thin-response-excluded                     https://sandbox.videoscribe.co/
+no-dns                                     https://dev.voyageai.com/
+redirect-to-prod                           https://beta.visla.us/
+http-error-excluded                        https://dev.dashboardbackend.voyageai.com/
+no-dns                                     https://grafana.staging.internal.voyageai.com/
+no-dns                                     https://grafana.staging2.internal.voyageai.com/
+prod-excluded                              https://grafana.prod.internal.voyageai.com/
+no-dns                                     https://prometheus-gcpmp.staging.internal.voyageai.com/
+http-error-excluded                        https://try.vidau.ai/
+prod-excluded                              https://prod.dashboardbackend.voyageai.com/
+no-dns                                     https://prometheus.staging.internal.voyageai.com/
+no-dns                                     https://prometheus.staging2.internal.voyageai.com/
+prod-excluded                              https://rabbitmq.prod.internal.voyageai.com/
+no-dns                                     https://rabbitmq.staging.internal.voyageai.com/
+prod-excluded                              https://prometheus.prod.internal.voyageai.com/
+no-dns                                     https://staging.voyageai.com/
+no-dns                                     https://rabbitmq.staging2.internal.voyageai.com/
+access-protected                           https://qa.dashboardbackend.voyageai.com/
+no-dns                                     https://staging2.voyageai.com/
+access-protected                           https://api.dev.weavy.ai/
+no-dns                                     https://dev.asger.weavy.ai/
+no-dns                                     https://dev.ben.weavy.ai/
+no-dns                                     https://dev.boris.weavy.ai/
+no-dns                                     https://dev.dor.weavy.ai/
+no-dns                                     https://dev.genco.weavy.ai/
+no-dns                                     https://dev.guy.weavy.ai/
+no-dns                                     https://dev.idan.weavy.ai/
+no-dns                                     https://dev.inbal.weavy.ai/
+redirected-external                        https://borislit-figma.dev.weavy.ai/
+redirected-external                        https://ddamry-figma.dev.weavy.ai/
+redirected-external                        https://andreypa-figma.dev.weavy.ai/
+no-dns                                     https://dev.itai.weavy.ai/
+no-dns                                     https://dev.jona.weavy.ai/
+no-dns                                     https://dev.jenny.weavy.ai/
+no-dns                                     https://dev.jonhu.weavy.ai/
+no-dns                                     https://dev.jonathanhuang.weavy.ai/
+no-dns                                     https://dev.omer.weavy.ai/
+no-dns                                     https://dev.lior.weavy.ai/
+no-dns                                     https://dev.michael.weavy.ai/
+no-dns                                     https://dev.ronit.weavy.ai/
+no-dns                                     https://dev.shay.weavy.ai/
+no-dns                                     https://dev.or.weavy.ai/
+no-dns                                     https://dev.shimi.weavy.ai/
+no-dns                                     https://dev.taylor.weavy.ai/
+no-dns                                     https://dev.yiwen.weavy.ai/
+no-dns                                     https://dev.yotam.weavy.ai/
+no-dns                                     https://dev3.weavy.ai/
+no-dns                                     https://dev2.weavy.ai/
+redirected-external                        https://endpoints.dev.weavy.ai/
+redirected-external                        https://dev.weavy.ai/
+redirected-external                        https://eliu-figma.dev.weavy.ai/
+json-api-only                              https://developer.api.dev.weavy.ai/
+redirected-external                        https://ewaller-figma.dev.weavy.ai/
+redirected-external                        https://gbernshtein.dev.weavy.ai/
+redirected-external                        https://figmatest.dev.weavy.ai/
+redirected-external                        https://glevi-figma.dev.weavy.ai/
+redirected-external                        https://gmeiri-figma.dev.weavy.ai/
+redirected-external                        https://imendel-figma.dev.weavy.ai/
+redirected-external                        https://inoam-figma.dev.weavy.ai/
+redirected-external                        https://hwang.dev.weavy.ai/
+redirected-external                        https://jalumot-figma.dev.weavy.ai/
+redirected-external                        https://jonathanhuang13.dev.weavy.ai/
+redirected-external                        https://jenny-chen.dev.weavy.ai/
+redirected-external                        https://jwildfigma.dev.weavy.ai/
+redirected-external                        https://klow-figma.dev.weavy.ai/
+redirected-external                        https://lpizman-figma.dev.weavy.ai/
+redirected-external                        https://rkhatib-figma.dev.weavy.ai/
+redirected-external                        https://odanon-figma.dev.weavy.ai/
+redirected-external                        https://omershlifka.dev.weavy.ai/
+redirected-external                        https://shaymalchi.dev.weavy.ai/
+redirected-external                        https://shimil.dev.weavy.ai/
+redirected-external                        https://spidey0304.dev.weavy.ai/
+redirected-external                        https://yhuangfigma.dev.weavy.ai/
+redirected-external                        https://yiwenlin-fig.dev.weavy.ai/
+no-dns                                     https://demo.weelinking.com/
+redirected-external                        https://ysteiger-fig.dev.weavy.ai/
+no-dns                                     https://dev.admin.wideo.co/
+not-an-app                                 https://dev.co-producer.wideo.co/
+no-dns                                     https://dev.wideo.co/
+not-an-app                                 https://dev.iacrea.wideo.co/
+no-dns                                     https://test.weelinking.com/
+no-dns                                     https://test.factory.sensetime.com/
+no-dns                                     https://www.try.wideo.co/
+not-an-app                                 https://try.wideo.co/
+access-protected                           https://generator.staff.dev.wideo.co/
+access-protected                           https://generator.dev.wideo.co/
+no-dns                                     https://gitlab.dev.sourcery.ai/
+candidate-open-app-no-test-signal          https://dev.whitelabel.wideo.co/
+no-dns                                     https://api-staging.worldlabs.ai/
+no-dns                                     https://demo.article.upstage.ai/
+no-dns                                     https://admin.console.upstage.ai/
+
+Wrote: access-protected=14, candidate-open-app-no-test-signal=3, http-error-excluded=12, json-api-only=7, no-dns=151, not-an-app=16, open-app-live-key-do-not-pay=2, prod-excluded=12, redirect-to-prod=7, redirected-external=67, thin-response-excluded=6, wildcard-dns-suppressed=5
+Results in audit-results/ct3b (findings.jsonl / findings.csv / summary.md)
