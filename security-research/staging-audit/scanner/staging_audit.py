@@ -264,7 +264,7 @@ class _RedirectRecorder(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def fetch_get(url: str, user_agent: str, timeout: float) -> FetchResult:
+def fetch_get(url: str, user_agent: str, timeout: float, max_bytes: int = MAX_BODY_BYTES) -> FetchResult:
     req = urllib.request.Request(
         url,
         headers={"User-Agent": user_agent, "Accept": "text/html,application/json,*/*"},
@@ -274,7 +274,7 @@ def fetch_get(url: str, user_agent: str, timeout: float) -> FetchResult:
     opener = urllib.request.build_opener(recorder)
     try:
         with opener.open(req, timeout=timeout) as resp:
-            body = resp.read(MAX_BODY_BYTES)
+            body = resp.read(max_bytes)
             text = body.decode("utf-8", errors="ignore")
             final = resp.geturl()
             return FetchResult(
@@ -416,6 +416,27 @@ def fetch_ct_hostnames(
     )
     return set()
 
+
+
+_SCRIPT_SRC_RE = re.compile(r"<script[^>]+src\s*=\s*[\"']?([^\s\"'<>]+)", re.I)
+
+
+def extract_asset_urls(text: str, host: str, limit: int) -> list[str]:
+    """Same-host <script src> URLs (public JS bundles) from homepage HTML."""
+    urls: list[str] = []
+    seen: set[str] = set()
+    for src in _SCRIPT_SRC_RE.findall(text or ""):
+        src = src.strip("\"'")
+        absolute = urllib.request.urljoin(f"https://{host}/", src)
+        parsed = urlparse(absolute)
+        if parsed.hostname != host or not parsed.path.endswith(".js"):
+            continue
+        if absolute not in seen:
+            seen.add(absolute)
+            urls.append(absolute)
+        if len(urls) >= limit:
+            break
+    return urls
 
 # --------------------------------------------------------------------------
 # Inputs
@@ -584,6 +605,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
     ap.add_argument("--timeout", type=float, default=8.0)
     ap.add_argument("--ct-timeout", type=float, default=30.0, help="crt.sh timeout")
+    ap.add_argument(
+        "--asset-scan", type=int, default=0,
+        help="also fetch up to N same-host JS bundles linked from the homepage and scan them for Stripe key signals (public static assets only)",
+    )
     ap.add_argument("--max-requests", type=int, default=500)
     ap.add_argument(
         "--mode",
@@ -693,6 +718,15 @@ def main(argv: list[str] | None = None) -> int:
                 )
             else:
                 res = fetch_get(f"https://{host}/", ua, args.timeout)
+            scan_text = res.text
+            if args.asset_scan > 0 and res.status == 200 and "html" in (res.content_type or ""):
+                parts = [scan_text]
+                for asset_url in extract_asset_urls(scan_text, host, args.asset_scan):
+                    asset = fetch_get(asset_url, ua, args.timeout, max_bytes=1024 * 1024)
+                    if asset.text:
+                        parts.append(asset.text[: 512 * 1024])
+                    time.sleep(args.delay)
+                scan_text = "\n".join(parts)
             classification, reportable, reasons = classify_response(
                 prefix=prefix,
                 candidate_host=host,
@@ -700,11 +734,11 @@ def main(argv: list[str] | None = None) -> int:
                 status=res.status,
                 final_host=res.final_host,
                 content_type=res.content_type,
-                text=res.text,
+                text=scan_text,
                 has_basic_auth_challenge=res.has_basic_auth_challenge,
                 wildcard_match=wildcard_match,
             )
-            sig = extract_signals(res.text) if res.text else Signals()
+            sig = extract_signals(scan_text) if scan_text else Signals()
             findings.append(
                 Finding(
                     prefix=prefix,

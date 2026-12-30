@@ -1,0 +1,3 @@
+# Roots with manual-check candidates from the round-2 wordlist run
+abacus.ai
+altrouter.ai
