@@ -50,7 +50,7 @@ jobs:
             --targets security-research/staging-audit/targets/tier-a.txt \
             --out-dir audit-results \
             --delay 1 \
-            --ct-timeout 30 2>&1 | tee audit-results/ct-list.log
+            --ct-timeout 30 2>&1 | tee -a audit-results/ct-list.log
 
       - name: Passive CT check — one polite GET / per CT-discovered host
         if: success()
@@ -73,7 +73,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add audit-results
+          ls -la audit-results > audit-results/listing.txt 2>&1 || true
+          git add -f audit-results
           if git diff --cached --quiet; then
             echo "no result files to commit"
           else
