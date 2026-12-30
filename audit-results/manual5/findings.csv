@@ -1,0 +1,155 @@
+host,root_domain,prefix,classification,reportable_candidate,http_status,final_host,title,stripe_test_key_masked,stripe_present,security_contacts_root,reasons
+beta.animoto.com,animoto.com,beta,no-dns,false,0,,,,false,,host did not resolve
+new.animoto.com,animoto.com,new,no-dns,false,0,,,,false,,host did not resolve
+next.animoto.com,animoto.com,next,no-dns,false,0,,,,false,,host did not resolve
+preview.animoto.com,animoto.com,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.animoto.com,animoto.com,qa,candidate-open-app-no-test-signal,false,200,qa.animoto.com,Free Video Maker | Create &amp; Edit Your Videos Easily - Animoto - Animoto,,false,,"open app, but no test-environment signal in page source"
+stage2.animoto.com,animoto.com,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.animoto.com,animoto.com,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.animoto.com,animoto.com,stg,no-dns,false,0,,,,false,,host did not resolve
+test.animoto.com,animoto.com,test,no-dns,false,0,,,,false,,host did not resolve
+test1.animoto.com,animoto.com,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.animoto.com,animoto.com,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.biteable.com,biteable.com,beta,no-dns,false,0,,,,false,,host did not resolve
+new.biteable.com,biteable.com,new,candidate-open-app-no-test-signal,false,200,new.biteable.com,Biteable - Online AI Video Maker &amp; Generator,,false,,"open app, but no test-environment signal in page source"
+next.biteable.com,biteable.com,next,no-dns,false,0,,,,false,,host did not resolve
+preview.biteable.com,biteable.com,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.biteable.com,biteable.com,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.biteable.com,biteable.com,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.biteable.com,biteable.com,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.biteable.com,biteable.com,stg,no-dns,false,0,,,,false,,host did not resolve
+test.biteable.com,biteable.com,test,no-dns,false,0,,,,false,,host did not resolve
+test1.biteable.com,biteable.com,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.biteable.com,biteable.com,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.convai.com,convai.com,beta,not-an-app,false,404,beta.convai.com,404 Not Found,,false,,HTTP 404 / parked or default page
+new.convai.com,convai.com,new,no-dns,false,0,,,,false,,host did not resolve
+next.convai.com,convai.com,next,no-dns,false,0,,,,false,,host did not resolve
+preview.convai.com,convai.com,preview,candidate-open-app-no-test-signal,false,200,preview.convai.com,Convai | Conversational AI for 3D Training and Physical Work,,false,,"open app, but no test-environment signal in page source"
+qa.convai.com,convai.com,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.convai.com,convai.com,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.convai.com,convai.com,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.convai.com,convai.com,stg,candidate-open-app-no-test-signal,false,200,stg.convai.com,Convai | Conversational AI for 3D Training and Physical Work,,false,,"open app, but no test-environment signal in page source"
+test.convai.com,convai.com,test,no-dns,false,0,,,,false,,host did not resolve
+test1.convai.com,convai.com,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.convai.com,convai.com,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.creatify.ai,creatify.ai,beta,no-dns,false,0,,,,false,,host did not resolve
+new.creatify.ai,creatify.ai,new,candidate-open-app-manual-stripe-check,false,200,new.creatify.ai,"AI Ads That Win | Creatify Max, the AI Ad Agent",,true,,Stripe present but mode cannot be proven from page source
+next.creatify.ai,creatify.ai,next,no-dns,false,0,,,,false,,host did not resolve
+preview.creatify.ai,creatify.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.creatify.ai,creatify.ai,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.creatify.ai,creatify.ai,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.creatify.ai,creatify.ai,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.creatify.ai,creatify.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+test.creatify.ai,creatify.ai,test,no-dns,false,0,,,,false,,host did not resolve
+test1.creatify.ai,creatify.ai,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.creatify.ai,creatify.ai,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.cyberlink.com,cyberlink.com,beta,no-dns,false,0,,,,false,,host did not resolve
+new.cyberlink.com,cyberlink.com,new,no-dns,false,0,,,,false,,host did not resolve
+next.cyberlink.com,cyberlink.com,next,no-dns,false,0,,,,false,,host did not resolve
+preview.cyberlink.com,cyberlink.com,preview,redirect-to-prod,false,200,www.cyberlink.com,"CyberLink: AI Video, Photo &amp; Marketing Content Creation",,false,,redirects to www.cyberlink.com
+qa.cyberlink.com,cyberlink.com,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.cyberlink.com,cyberlink.com,stage2,candidate-open-app-no-test-signal,false,200,stage2.cyberlink.com,CyberLink Home page,,false,,"open app, but no test-environment signal in page source"
+staging.cyberlink.com,cyberlink.com,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.cyberlink.com,cyberlink.com,stg,no-dns,false,0,,,,false,,host did not resolve
+test.cyberlink.com,cyberlink.com,test,no-dns,false,0,,,,false,,host did not resolve
+test1.cyberlink.com,cyberlink.com,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.cyberlink.com,cyberlink.com,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.duckduckgo.com,duckduckgo.com,beta,candidate-open-app-no-test-signal,false,200,beta.duckduckgo.com,DuckDuckGo - Protection. Privacy. Peace of mind.,,false,,"open app, but no test-environment signal in page source"
+new.duckduckgo.com,duckduckgo.com,new,no-dns,false,0,,,,false,,host did not resolve
+next.duckduckgo.com,duckduckgo.com,next,candidate-open-app-no-test-signal,false,200,next.duckduckgo.com,DuckDuckGo - Protection. Privacy. Peace of mind.,,false,,"open app, but no test-environment signal in page source"
+preview.duckduckgo.com,duckduckgo.com,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.duckduckgo.com,duckduckgo.com,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.duckduckgo.com,duckduckgo.com,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.duckduckgo.com,duckduckgo.com,staging,redirected-external,false,200,login.microsoftonline.com,Sign in to your account,,false,,redirects to external host login.microsoftonline.com
+stg.duckduckgo.com,duckduckgo.com,stg,no-dns,false,0,,,,false,,host did not resolve
+test.duckduckgo.com,duckduckgo.com,test,no-dns,false,0,,,,false,,host did not resolve
+test1.duckduckgo.com,duckduckgo.com,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.duckduckgo.com,duckduckgo.com,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.gmicloud.ai,gmicloud.ai,beta,no-dns,false,0,,,,false,,host did not resolve
+new.gmicloud.ai,gmicloud.ai,new,no-dns,false,0,,,,false,,host did not resolve
+next.gmicloud.ai,gmicloud.ai,next,no-dns,false,0,,,,false,,host did not resolve
+preview.gmicloud.ai,gmicloud.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.gmicloud.ai,gmicloud.ai,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.gmicloud.ai,gmicloud.ai,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.gmicloud.ai,gmicloud.ai,staging,candidate-open-app-no-test-signal,false,200,staging.gmicloud.ai,"AI Cloud for Compute, Inference &amp; Agents | GMI Cloud",,false,,"open app, but no test-environment signal in page source"
+stg.gmicloud.ai,gmicloud.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+test.gmicloud.ai,gmicloud.ai,test,no-dns,false,0,,,,false,,host did not resolve
+test1.gmicloud.ai,gmicloud.ai,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.gmicloud.ai,gmicloud.ai,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.lmsys.org,lmsys.org,beta,no-dns,false,0,,,,false,,host did not resolve
+new.lmsys.org,lmsys.org,new,no-dns,false,0,,,,false,,host did not resolve
+next.lmsys.org,lmsys.org,next,no-dns,false,0,,,,false,,host did not resolve
+preview.lmsys.org,lmsys.org,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.lmsys.org,lmsys.org,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.lmsys.org,lmsys.org,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.lmsys.org,lmsys.org,staging,candidate-open-app-no-test-signal,false,200,staging.lmsys.org,LMSYS Org,,false,,"open app, but no test-environment signal in page source"
+stg.lmsys.org,lmsys.org,stg,no-dns,false,0,,,,false,,host did not resolve
+test.lmsys.org,lmsys.org,test,no-dns,false,0,,,,false,,host did not resolve
+test1.lmsys.org,lmsys.org,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.lmsys.org,lmsys.org,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.mage.space,mage.space,beta,candidate-open-app-manual-stripe-check,false,200,beta.mage.space,Unlimited AI Image &amp; Video Generator — Free to Start | Mage,,true,,Stripe present but mode cannot be proven from page source
+new.mage.space,mage.space,new,no-dns,false,0,,,,false,,host did not resolve
+next.mage.space,mage.space,next,no-dns,false,0,,,,false,,host did not resolve
+preview.mage.space,mage.space,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.mage.space,mage.space,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.mage.space,mage.space,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.mage.space,mage.space,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.mage.space,mage.space,stg,no-dns,false,0,,,,false,,host did not resolve
+test.mage.space,mage.space,test,no-dns,false,0,,,,false,,host did not resolve
+test1.mage.space,mage.space,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.mage.space,mage.space,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.media.io,media.io,beta,candidate-open-app-no-test-signal,false,200,beta.media.io,"Media.io – The All-in-One AI Video, Image & Music Platform",,false,,"open app, but no test-environment signal in page source"
+new.media.io,media.io,new,no-dns,false,0,,,,false,,host did not resolve
+next.media.io,media.io,next,no-dns,false,0,,,,false,,host did not resolve
+preview.media.io,media.io,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.media.io,media.io,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.media.io,media.io,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.media.io,media.io,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.media.io,media.io,stg,no-dns,false,0,,,,false,,host did not resolve
+test.media.io,media.io,test,no-dns,false,0,,,,false,,host did not resolve
+test1.media.io,media.io,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.media.io,media.io,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.nomi.ai,nomi.ai,beta,candidate-open-app-no-test-signal,false,200,beta.nomi.ai,Sign In | Nomi.ai,,false,,"open app, but no test-environment signal in page source"
+new.nomi.ai,nomi.ai,new,no-dns,false,0,,,,false,,host did not resolve
+next.nomi.ai,nomi.ai,next,no-dns,false,0,,,,false,,host did not resolve
+preview.nomi.ai,nomi.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.nomi.ai,nomi.ai,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.nomi.ai,nomi.ai,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.nomi.ai,nomi.ai,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.nomi.ai,nomi.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+test.nomi.ai,nomi.ai,test,no-dns,false,0,,,,false,,host did not resolve
+test1.nomi.ai,nomi.ai,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.nomi.ai,nomi.ai,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.rask.ai,rask.ai,beta,no-dns,false,0,,,,false,,host did not resolve
+new.rask.ai,rask.ai,new,candidate-open-app-no-test-signal,false,200,new.rask.ai,AI Video Dubbing &amp; Localization You Control | Rask AI,,false,,"open app, but no test-environment signal in page source"
+next.rask.ai,rask.ai,next,no-dns,false,0,,,,false,,host did not resolve
+preview.rask.ai,rask.ai,preview,no-dns,false,0,,,,false,,host did not resolve
+qa.rask.ai,rask.ai,qa,no-dns,false,0,,,,false,,host did not resolve
+stage2.rask.ai,rask.ai,stage2,no-dns,false,0,,,,false,,host did not resolve
+staging.rask.ai,rask.ai,staging,no-dns,false,0,,,,false,,host did not resolve
+stg.rask.ai,rask.ai,stg,no-dns,false,0,,,,false,,host did not resolve
+test.rask.ai,rask.ai,test,access-protected,false,403,test.rask.ai,CNAME Cross-User Banned | Cloudflare,,false,,HTTP 403 or access gate present
+test1.rask.ai,rask.ai,test1,no-dns,false,0,,,,false,,host did not resolve
+test2.rask.ai,rask.ai,test2,no-dns,false,0,,,,false,,host did not resolve
+beta.sogni.ai,sogni.ai,beta,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+new.sogni.ai,sogni.ai,new,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+next.sogni.ai,sogni.ai,next,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+preview.sogni.ai,sogni.ai,preview,candidate-open-app-manual-stripe-check,false,200,preview.sogni.ai,Sogni Create | High-Performance Creative AI,,true,mailto:security@sogni.ai,Stripe present but mode cannot be proven from page source
+qa.sogni.ai,sogni.ai,qa,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+stage2.sogni.ai,sogni.ai,stage2,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+staging.sogni.ai,sogni.ai,staging,candidate-open-app-manual-stripe-check,false,200,staging.sogni.ai,Sogni AI — Free AI Image &amp; Video Generator | 200+ Creative Models,,true,mailto:security@sogni.ai,Stripe present but mode cannot be proven from page source
+stg.sogni.ai,sogni.ai,stg,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+test.sogni.ai,sogni.ai,test,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+test1.sogni.ai,sogni.ai,test1,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+test2.sogni.ai,sogni.ai,test2,no-dns,false,0,,,,false,mailto:security@sogni.ai,host did not resolve
+beta.vanceai.com,vanceai.com,beta,wildcard-dns-suppressed,false,502,beta.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+new.vanceai.com,vanceai.com,new,wildcard-dns-suppressed,false,502,new.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+next.vanceai.com,vanceai.com,next,wildcard-dns-suppressed,false,502,next.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+preview.vanceai.com,vanceai.com,preview,wildcard-dns-suppressed,false,502,preview.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+qa.vanceai.com,vanceai.com,qa,wildcard-dns-suppressed,false,502,qa.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+stage2.vanceai.com,vanceai.com,stage2,wildcard-dns-suppressed,false,502,stage2.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+staging.vanceai.com,vanceai.com,staging,wildcard-dns-suppressed,false,502,staging.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+stg.vanceai.com,vanceai.com,stg,wildcard-dns-suppressed,false,502,stg.vanceai.com,502 Bad Gateway,,false,,random nonexistent prefix also resolves to the same answer
+test.vanceai.com,vanceai.com,test,candidate-open-app,true,200,test.vanceai.com,"VanceAI | AI Photo Enhancement, Generation &amp; Editing Tools Provider",pk_test_…7vLu,true,,open HTML app on a staging-like host; stripe-publishable-test-key
+test1.vanceai.com,vanceai.com,test1,candidate-open-app-no-test-signal,false,200,test1.vanceai.com,"VanceAI | AI Photo Enhancement, Generation &amp; Editing Tools Provider",,false,,"open app, but no test-environment signal in page source"
+test2.vanceai.com,vanceai.com,test2,candidate-open-app,true,200,test2.vanceai.com,"VanceAI | AI Photo Enhancement, Generation &amp; Editing Tools Provider",pk_test_…7vLu,true,,open HTML app on a staging-like host; stripe-publishable-test-key
