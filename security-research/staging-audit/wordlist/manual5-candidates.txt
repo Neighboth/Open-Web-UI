@@ -1,0 +1,11 @@
+beta
+new
+next
+preview
+qa
+stage2
+staging
+stg
+test
+test1
+test2

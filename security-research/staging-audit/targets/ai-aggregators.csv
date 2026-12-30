@@ -306,3 +306,262 @@ skild.ai,Skild AI,C,robotics,Robot foundation models,mailto:security@skild.ai,ro
 insilico.com,Insilico Medicine,C,science-ai,Drug discovery AI,,,Round 8 scan (new domain)
 janitorai.com,JanitorAI,C,companion,Character chat platform,,,Round 8 scan (new domain)
 spellbook.legal,Spellbook,C,legal,AI contract review legal,,,Round 8 scan (new domain)
+talkie-ai.com,Talkie,C,companion-chat,MiniMax AI companion chat app,,,Round 9 scan — chat/video/image/API campaign wave 1
+polybuzz.ai,PolyBuzz,C,companion-chat,AI character chat platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+kindroid.ai,Kindroid,C,companion-chat,AI companion chat,mailto:hello@kindroid.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+nomi.ai,Nomi AI,C,companion-chat,AI companion with memory,,,Round 9 scan — chat/video/image/API campaign wave 1
+linky.ai,Linky AI,C,companion-chat,AI character chat,,,Round 9 scan — chat/video/image/API campaign wave 1
+chai.ml,CHAI,C,companion-chat,AI character chat app,,,Round 9 scan — chat/video/image/API campaign wave 1
+aidungeon.com,AI Dungeon,C,chat,Interactive AI text adventure chat,,,Round 9 scan — chat/video/image/API campaign wave 1
+novelai.net,NovelAI,C,chat,AI story and chat platform,mailto:security@anlatan.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+lmsys.org,LMSYS Chat Arena,B,chat-arena,Chatbot Arena model conversations,,,Round 9 scan — chat/video/image/API campaign wave 1
+lmarena.ai,LMArena,B,chat-arena,Model arena chat platform,mailto:security@arena.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+duckduckgo.com,DuckDuckGo AI Chat,A,chat,Private AI chat aggregator,,,Round 9 scan — chat/video/image/API campaign wave 1
+sensetime.com,SenseTime,A,lab-chat,SenseNova SenseChat China AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+iflytek.com,iFLYTEK,A,lab-chat,Spark AI China,,,Round 9 scan — chat/video/image/API campaign wave 1
+youdao.com,Youdao,B,chat,NetEase AI chat and translate China,,,Round 9 scan — chat/video/image/API campaign wave 1
+tiangong.cn,Tiangong AI (Kunlun),C,chat,Kunlun Wanwei AI chat China,,,Round 9 scan — chat/video/image/API campaign wave 1
+cici.com,Cici AI,B,chat,ByteDance overseas AI chat,,,Round 9 scan — chat/video/image/API campaign wave 1
+chateverywhere.com,ChatEverywhere,C,chat,Free multi-model chat web,,,Round 9 scan — chat/video/image/API campaign wave 1
+lobehub.com,LobeHub,C,chat-client,Hosted and open-source chat UI,,,Round 9 scan — chat/video/image/API campaign wave 1
+presearch.com,Presearch,C,chat-search,AI search chat,,,Round 9 scan — chat/video/image/API campaign wave 1
+sesame.com,Sesame AI,C,voice-chat,Conversational voice AI (CSM),mailto:security@sesame.com,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+adept.ai,Adept,B,lab,Agent foundation models,,,Round 9 scan — chat/video/image/API campaign wave 1
+reka.ai,Reka,B,lab,Multimodal models API,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): staging.creator.reka.ai + staging.space.reka.ai LIVE keys — do not pay; staging.vision-platform.reka.ai open.
+poolside.ai,Poolside,B,lab-api,Coding models API,mailto:security@poolside.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+imbue.com,Imbue,C,lab,Coding agents,,,Round 9 scan — chat/video/image/API campaign wave 1
+essential.ai,Essential AI,C,lab,Enterprise LLM platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+reflection.ai,Reflection AI,B,lab,Open-weight models lab,,,Round 9 scan — chat/video/image/API campaign wave 1
+upstage.ai,Upstage,B,lab-api,Solar models API,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): console.upstage.ai (CT-found).
+worldlabs.ai,World Labs,C,3d-gen,Generative world models,,,Round 9 scan — chat/video/image/API campaign wave 1
+litellm.ai,LiteLLM,B,api-gateway,OSS LLM gateway and proxy,,,Round 9 scan — chat/video/image/API campaign wave 1
+maxim.ai,Maxim AI (Bifrost),B,api-gateway,Bifrost gateway and evals,,,Round 9 scan — chat/video/image/API campaign wave 1
+truefoundry.com,TrueFoundry,B,api-gateway,Enterprise AI gateway,mailto:security@truefoundry.com,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+kilo.ai,Kilo,B,api-gateway,Kilo Gateway and coding agent,mailto:security@kilo.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+infermatic.ai,Infermatic,C,inference-api,LLM inference hosting,,,Round 9 scan — chat/video/image/API campaign wave 1
+inference.net,Inference.net,C,inference-api,Serverless inference API,,,Round 9 scan — chat/video/image/API campaign wave 1
+gmicloud.ai,GMI Cloud,C,inference-api,GPU inference cloud,,,Round 9 scan — chat/video/image/API campaign wave 1
+chutes.ai,Chutes,C,inference-api,Decentralized inference network,,,Round 9 scan — chat/video/image/API campaign wave 1
+friendli.ai,FriendliAI,C,inference-api,Serverless inference API,,,Round 9 scan — chat/video/image/API campaign wave 1
+beam.cloud,Beam,C,inference-infra,Serverless GPU platform,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): platform.stage.beam.cloud (CT-found).
+banana.dev,Banana.dev,C,inference-infra,GPU model hosting,,,Round 9 scan — chat/video/image/API campaign wave 1
+scaleway.com,Scaleway,C,inference-api,EU cloud generative APIs,,,Round 9 scan — chat/video/image/API campaign wave 1
+vultr.com,Vultr,C,inference-api,GPU cloud inference,,,Round 9 scan — chat/video/image/API campaign wave 1
+unsloth.ai,Unsloth,B,inference-api,Fine-tuning and inference platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+jina.ai,Jina AI,B,api,Reader embeddings rerank APIs,,,Round 9 scan — chat/video/image/API campaign wave 1
+voyageai.com,Voyage AI,C,api,Embedding models API,,,Round 9 scan — chat/video/image/API campaign wave 1
+nomic.ai,Nomic,C,api,Embedding models and Atlas,,,Round 9 scan — chat/video/image/API campaign wave 1
+clarifai.com,Clarifai,B,ai-api,Model platform API,,,Round 9 scan — chat/video/image/API campaign wave 1
+imagga.com,Imagga,C,image-api,Image recognition API,,,Round 9 scan — chat/video/image/API campaign wave 1
+piapi.ai,PiAPI,C,media-api,Image and video model APIs,,,Round 9 scan — chat/video/image/API campaign wave 1
+segmind.com,Segmind,C,media-api,Image and video generation APIs,,,Round 9 scan — chat/video/image/API campaign wave 1
+sogni.ai,Sogni AI,C,image-api,Decentralized image generation API,mailto:security@sogni.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): staging.sogni.ai manual-stripe-check.
+inworld.ai,Inworld AI,C,chat-api,Character engine API,mailto:security@inworld.ai; https://inworld.ai/api/security-report,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+convai.com,Convai,C,chat-api,3D character chat API,,,Round 9 scan — chat/video/image/API campaign wave 1
+poly.ai,PolyAI,B,voice-api,Voice agent platform API,,,Round 9 scan — chat/video/image/API campaign wave 1
+closeai.com,CloseAI,C,relay-api,HK AI API relay GPT Claude,,,Round 9 scan — chat/video/image/API campaign wave 1
+apiyi.com,APIYI,C,relay-api,CN AI API relay aggregator,,,Round 9 scan — chat/video/image/API campaign wave 1
+yunwu.ai,Yunwu API,C,relay-api,CN API relay platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+sssaicode.com,SSSAiCode,C,relay-api,CN API relay service,,,Round 9 scan — chat/video/image/API campaign wave 1
+haiper.ai,Haiper,B,video-gen,Text and image-to-video,,,Round 9 scan — chat/video/image/API campaign wave 1
+moonvalley.ai,Moonvalley,B,video-gen,Marey text-to-video,,,Round 9 scan — chat/video/image/API campaign wave 1
+ltx.studio,LTX Studio,B,video-gen,AI video creation studio,,,Round 9 scan — chat/video/image/API campaign wave 1
+genmo.ai,Genmo,C,video-gen,Mochi text-to-video,,,Round 9 scan — chat/video/image/API campaign wave 1
+magichour.ai,Magic Hour,C,video-gen,AI video and animation tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+domoai.com,DomoAI,C,video-gen,Video-to-video animation,,,Round 9 scan — chat/video/image/API campaign wave 1
+kaiber.ai,Kaiber,C,video-gen,AI animation video,,,Round 9 scan — chat/video/image/API campaign wave 1
+clipnova.io,ClipNova,C,video-gen,Long-form AI video generator,mailto:contact@clipnova.io,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+skyreels.ai,SkyReels,C,video-gen,Kunlun video model,,,Round 9 scan — chat/video/image/API campaign wave 1
+lensgo.ai,LensGo,C,video-gen,AI video and image creation,mailto:support@lovino.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+a2e.ai,A2E,C,video-gen,Lipsync and video AI tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+kreadoai.com,KreadoAI,C,avatar-video,AI avatar video generator,,,Round 9 scan — chat/video/image/API campaign wave 1
+creatify.ai,Creatify,C,video-gen,AI ad video generator,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): new.creatify.ai manual-stripe-check.
+vidau.ai,VidAU,C,video-gen,AI UGC video generator,,,Round 9 scan — chat/video/image/API campaign wave 1
+akool.com,Akool,C,avatar-video,Face swap and avatar video,mailto:tech@akool.com,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+anam.ai,Anam,C,avatar-video,Real-time avatar API,mailto:support@anam.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+elai.io,Elai,C,avatar-video,AI presenter videos,,,Round 9 scan — chat/video/image/API campaign wave 1
+deepbrain.io,DeepBrain AI,C,avatar-video,AI avatar synthesis video,,,Round 9 scan — chat/video/image/API campaign wave 1
+vozo.ai,Vozo,C,video-localization,Video translation and dubbing,,,Round 9 scan — chat/video/image/API campaign wave 1
+rask.ai,Rask AI,C,video-localization,Video localization AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+klap.app,Klap,C,video-clips,Shorts clipping AI,mailto:support@klap.app,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+opus.pro,Opus Clip,B,video-clips,Viral clips from long video,mailto:security@opus.pro,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+vizard.ai,Vizard,C,video-clips,Clip creation AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+submagic.co,Submagic,C,video-captions,Caption and clips editor,,,Round 9 scan — chat/video/image/API campaign wave 1
+captions.ai,Captions,B,video-captions,AI captions and video app,,,Round 9 scan — chat/video/image/API campaign wave 1
+clipchamp.com,Clipchamp,B,video-editor,Microsoft video editor AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+flexclip.com,FlexClip,C,video-editor,Online video maker AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+animoto.com,Animoto,C,video-editor,Video maker AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+lumen5.com,Lumen5,C,video-editor,Text-to-video maker,,,Round 9 scan — chat/video/image/API campaign wave 1
+renderforest.com,Renderforest,C,video-editor,Video maker and intro AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+biteable.com,Biteable,C,video-editor,Video maker templates,,,Round 9 scan — chat/video/image/API campaign wave 1
+vyond.com,Vyond,C,video-gen,Animated explainer videos,,,Round 9 scan — chat/video/image/API campaign wave 1
+wondershare.com,Wondershare,C,video-editor,Filmora and Media.io maker,,,Round 9 scan — chat/video/image/API campaign wave 1
+jianying.com,Jianying (CapCut CN),B,video-editor,ByteDance video editor China,,,Round 9 scan — chat/video/image/API campaign wave 1
+deepmotion.com,DeepMotion,C,motion-video,AI motion capture,,,Round 9 scan — chat/video/image/API campaign wave 1
+tella.tv,Tella,C,screen-video,AI screen recording demos,,,Round 9 scan — chat/video/image/API campaign wave 1
+arcade.software,Arcade,C,screen-video,AI product demo videos,,,Round 9 scan — chat/video/image/API campaign wave 1
+gling.ai,Gling,C,video-editor,AI raw-footage editor,,,Round 9 scan — chat/video/image/API campaign wave 1
+movavi.com,Movavi,C,video-editor,AI video and photo tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+cyberlink.com,CyberLink,C,image-video-tools,PhotoDirector and PowerDirector AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+openart.ai,OpenArt,B,image-gen,Image and video generation platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+magnific.ai,Magnific,B,image-enhance,AI upscaler and enhancer,,,Round 9 scan — chat/video/image/API campaign wave 1
+photoroom.com,Photoroom,B,image-editor,Product photo editor AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+remove.bg,Remove.bg,B,bg-removal,Background remover,,,Round 9 scan — chat/video/image/API campaign wave 1
+pixelcut.ai,Pixelcut,C,image-editor,AI photo editor,,,Round 9 scan — chat/video/image/API campaign wave 1
+cleanup.pictures,Cleanup.pictures,C,image-editor,Object remover AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+lexica.art,Lexica,C,image-gen,AI image search and generation,,,Round 9 scan — chat/video/image/API campaign wave 1
+vizcom.com,Vizcom,C,image-gen,Sketch-to-render AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+craiyon.com,Craiyon,C,image-gen,Free text-to-image,,,Round 9 scan — chat/video/image/API campaign wave 1
+wombo.art,Dream by WOMBO,C,image-gen,Text-to-image app platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+mage.space,Mage,C,image-gen,Text-to-image generation,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): beta.mage.space manual-stripe-check.
+getimg.ai,getimg.ai,C,image-gen,Image generation platform and API,mailto:security@getimg.ai,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+artbreeder.com,Artbreeder,C,image-gen,Collaborative image generation,,,Round 9 scan — chat/video/image/API campaign wave 1
+starryai.com,StarryAI,C,image-gen,Text-to-image app and web,mailto:ahmed@starryai.com,root security.txt (round 9-14 scans),Round 9 scan — chat/video/image/API campaign wave 1
+perchance.org,Perchance,C,image-gen,Free AI image generator,,,Round 9 scan — chat/video/image/API campaign wave 1
+deepart.io,DeepArt,C,image-gen,Painterly AI image generation,,,Round 9 scan — chat/video/image/API campaign wave 1
+dreamstudio.ai,DreamStudio,C,image-gen,Stability playground app,,,Round 9 scan — chat/video/image/API campaign wave 1
+playgroundai.com,Playground AI,C,image-gen,Text-to-image platform,,,Round 9 scan — chat/video/image/API campaign wave 1
+deepdreamgenerator.com,Deep Dream Generator,C,image-gen,AI art generator,,,Round 9 scan — chat/video/image/API campaign wave 1
+fotor.com,Fotor,B,image-editor,Photo editor AI tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+picsart.com,Picsart,A,image-editor,Photo and video editor AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+meitu.com,Meitu,B,image-editor,AI photo apps China,,,Round 9 scan — chat/video/image/API campaign wave 1
+remini.ai,Remini,B,image-enhance,Photo enhancer AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+lensa.ai,Lensa,C,image-editor,Photo editing AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+neural.love,Neural.love,C,image-enhance,Photo and video enhancer,,,Round 9 scan — chat/video/image/API campaign wave 1
+iloveimg.com,iLoveIMG,C,image-tools,Image utilities AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+icons8.com,Icons8,C,image-tools,AI image tools and icons,,,Round 9 scan — chat/video/image/API campaign wave 1
+vanceai.com,VanceAI,C,image-tools,Photo enhancer suite,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): test.vanceai.com + test2.vanceai.com (pk_test in JS bundles).
+media.io,Media.io,C,image-tools,Media tools AI (Wondershare),,,Round 9 scan — chat/video/image/API campaign wave 1
+hitpaw.com,HitPaw,C,image-tools,Photo enhancer AI tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+looka.com,Looka,C,logo-gen,AI logo generator,,,Round 9 scan — chat/video/image/API campaign wave 1
+tailorbrands.com,Tailor Brands,C,logo-gen,AI brand and logo builder,,,Round 9 scan — chat/video/image/API campaign wave 1
+brandmark.io,Brandmark,C,logo-gen,Logo generator AI,,,Round 9 scan — chat/video/image/API campaign wave 1
+reface.ai,Reface,C,face-video,Face swap photo and video app,,,Round 9 scan — chat/video/image/API campaign wave 1
+remaker.ai,Remaker,C,face-swap,AI face swap tools,,,Round 9 scan — chat/video/image/API campaign wave 1
+dreamfaceapp.com,DreamFace,C,avatar-image,Photo talking avatar,,,Round 9 scan — chat/video/image/API campaign wave 1 Campaign round9-14 working staging-like host(s): internal.dreamfaceapp.com (composite-prefix rescan).
+ifoto.ai,iFoto,C,image-editor,AI photo editor,,,Round 9 scan — chat/video/image/API campaign wave 1
+aixcoder.com,AIxCoder,C,coding-chat,CN AI coding assistant,,,Round 9 scan — chat/video/image/API campaign wave 1
+codestory.ai,CodeStory,C,coding-chat,Sidekick coding agent,,,Round 9 scan — chat/video/image/API campaign wave 1
+sourcery.ai,Sourcery,C,coding-chat,AI code review assistant,,,Round 9 scan — chat/video/image/API campaign wave 1
+proaiapi.tech,ProAI API,C,relay-api,CN AI API relay aggregator,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+poloapi.top,PoloAPI,C,relay-api,CN AI API relay Claude GPT,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+laozhang.ai,LaoZhang API,C,relay-api,CN unified API gateway 200+ models,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+treerouter.com,TreeRouter,C,relay-api,CN AI API relay router,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+runapi.co,RunAPI,C,relay-api,CN AI API relay platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+easyrouter.io,EasyRouter,C,relay-api,AI API relay router,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+poixe.com,Poixe AI,C,relay-api,AI API relay platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+packyapi.com,PackyCode,C,relay-api,CN API relay coding models,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+dddai.dev,dddAI,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+lingyaai.cn,LingYa API,C,relay-api,CN AI API relay platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+ikuncode.cc,IKunCode,C,relay-api,CN API relay coding focus,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+token5u.cn,Token5U API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+youpai.de,YouPai API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+qfgapi.com,Qingfengge API,C,relay-api,CN AI API relay platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+linksapi.cn,LinksAPI,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+yuanqiaoyun.com,Yuanqiao Cloud API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): console.yuanqiaoyun.com (candidate-open-app).
+247kan.com,247Kan API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+subrouter.ai,SubRouter,C,relay-api,API merchant routing platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+1pkapi.com,1pkAPI,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+qianmodao.com,Qianmodao API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+zhiyuanapis.top,Zhiyuan AI API,C,relay-api,CN AI API relay service,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+tokenriver.cn,TokenRiver,C,relay-api,CN AI API relay ultra-low price,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+moleapi.com,MoleAPI,C,relay-api,CN AI API relay free trial,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+koalaapi.com,KoalaAPI,C,relay-api,CN AI API relay budget,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+flowbar.com,FlowBar,C,relay-api,AI API relay top-up bonuses,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+weelinking.com,Weelinking,C,relay-api,AI API relay gateway,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+jiekou.ai,Jiekou AI,C,relay-api,CN AI API relay platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+highwayapi.ai,HighwayAPI,C,relay-api,CN direct-connect API relay,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+api2cn.com,Zhihui API,C,relay-api,CN AI API relay api2cn,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+paradot.ai,Paradot,C,companion-chat,AI companion chat WithFeeling,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+myanima.ai,Anima,C,companion-chat,AI friend/companion Labane,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+botsonic.com,Botsonic,C,chat-builder,Writesonic chatbot builder,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+morphed.app,Morphed,B,video-aggregator,Multi-model video generation platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+modular.com,Modular,B,inference-platform,MAX inference platform Mojo,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): console.modular.com manual-stripe-check.
+sakana.ai,Sakana AI,B,lab,Japanese AI lab models,mailto:infosec-central@sakana.ai,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): console.sakana.ai (candidate-open-app).
+liquid.ai,Liquid AI,B,lab-api,LFM foundation models API,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): console.liquid.ai carries LIVE key — do not pay.
+hume.ai,Hume AI,C,voice-api,EVI voice AI platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+modelslab.com,ModelsLab,C,media-api,AI model APIs image video,mailto:support@modelslab.com,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2
+muapi.ai,MuAPI,C,media-api,Image and video model APIs,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): dev.muapi.ai (candidate-open-app).
+deapi.ai,DeAPI,C,media-api,AI model hosting APIs,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+kie.ai,Kie AI,C,media-api,AI API platform models,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+api4ai.cloud,API4AI,C,image-api,Image AI APIs suite,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+parasail.ai,Parasail,C,inference-api,LLM inference hosting,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+astria.ai,Astria,C,image-api,Custom image generation API,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+cloudinary.com,Cloudinary,B,ai-api,Image cloud AI APIs,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+mux.com,Mux,B,video-api,Video infrastructure APIs AI,https://www.mux.com/security,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2
+api.video,Api.video,C,video-api,Video API platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+livekit.io,LiveKit,C,api,Voice and video agent infra,mailto:security@livekit.io,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2
+lovo.ai,Lovo,C,voice-gen,TTS voice generator AI,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+voicemaker.in,Voicemaker,C,voice-gen,Text to speech AI,https://voicemaker.in/contact,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2
+kits.ai,Kits AI,C,voice-music,AI voice and music tools,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+loudly.com,Loudly,C,music-gen,Royalty-free AI music,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+florafauna.ai,FLORA,B,canvas-gen,Node AI canvas video image audio,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+weavy.ai,Weavy,C,canvas-gen,Node-based AI creation canvas,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+immersity.ai,Immersity,C,3d-video,3D photo and video AI,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+visla.us,Visla,C,video-gen,AI video creation platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+hourone.ai,HourOne,C,avatar-video,AI avatar video generator,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+dubverse.ai,Dubverse,C,video-localization,AI dubbing localization,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+deepreel.ai,DeepReel,C,video-gen,AI video creation tools,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+avatarify.ai,Avatarify,C,avatar-video,AI avatar video app,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+wideo.co,Wideo,C,video-gen,Online video maker AI,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2 Campaign round9-14 working staging-like host(s): dev.whitelabel.wideo.co (CT-found).
+powtoon.com,Powtoon,C,video-gen,Animated explainer video maker,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+animaker.com,Animaker,C,video-gen,Animated video maker,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+doodly.com,Doodly,C,video-gen,Whiteboard animation maker,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+videoscribe.co,Videoscribe,C,video-gen,Whiteboard video maker,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+simplified.com,Simplified,B,design-tools,AI design video writing suite,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+designs.ai,Designs.ai,C,design-tools,AI design logo video tools,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+kittl.com,Kittl,B,design-tools,AI design platform,mailto:security@kittl.com,root security.txt (round 9-14 scans),Round 10 scan — 50-root chat/video/image/API campaign wave 2
+vistacreate.com,VistaCreate,C,design-tools,Design maker AI tools,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+pixelied.com,Pixelied,C,design-tools,Design automation AI,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+stockimg.ai,Stockimg AI,C,image-gen,AI image generation platform,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+photoai.com,PhotoAI,C,headshot-gen,AI headshot generator,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+headshotpro.com,HeadshotPro,C,headshot-gen,AI headshots generator,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+watermarkremover.io,WatermarkRemover,C,image-tools,AI watermark remover,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+magicstudio.com,MagicStudio,C,image-tools,AI image tools suite,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+picso.ai,Picso,C,image-gen,AI image generator app,,,Round 10 scan — 50-root chat/video/image/API campaign wave 2
+likeai520.cc,Like AI,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+apilo.chat,APILO,C,relay-api,CN AI API relay chat,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+bingyun.vip,Bingyun AI,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+5233ai.com,5233api,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+aiqji.cn,RelayOne,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+secure-skill.com,secure-skill,C,relay-api,CN token API relay,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+relyx.cc,Relyx (NewAPI),C,relay-api,CN NewAPI relay instance,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+vshiai.com,Vshi AI,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+code0.ai,Code0.ai,C,relay-api,CN coding API relay,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+diegeai.com,Die Ge AI,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+codew.com.cn,Jiuge AI,C,relay-api,CN coding API relay,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+bltcy.ai,Bltcy,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+cubence.com,Cubence,C,relay-api,CN AI API relay platform,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+right.codes,RightCode,C,relay-api,CN AI API relay service,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+openlux.ai,OpenLux,C,relay-api,CN API relay successor of YunWu,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+apifree.com,APIFree,C,relay-api,AI API relay platform,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+clore.ai,Clore.ai,C,gpu-marketplace,Decentralized GPU marketplace,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+eachlabs.ai,EachLabs,C,media-api,AI model API platform,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+lightning.ai,Lightning AI,B,inference-platform,AI cloud inference platform,mailto:security@lightning.ai,root security.txt (round 9-14 scans),Round 11 scan — 50-root chat/video/image/API campaign wave 3
+predibase.com,Predibase,C,inference-api,Fine-tuning and inference platform,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+thinkingmachines.ai,Thinking Machines,B,lab,Thinking Machines Lab models,mailto:security-reports@thinkingmachines.ai,root security.txt (round 9-14 scans),Round 11 scan — 50-root chat/video/image/API campaign wave 3
+tensorzero.com,TensorZero,B,api-gateway,LLM gateway and observability,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+konghq.com,Kong AI Gateway,C,api-gateway,AI gateway by Kong,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+shotstack.io,Shotstack,B,video-api,Video editing API,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+bannerbear.com,Bannerbear,C,image-api,Image generation API,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+yepic.ai,Yepic,C,avatar-video,AI avatar video generator,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+argil.ai,Argil,C,avatar-video,AI avatar video creator,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+vivago.ai,Vivago,C,video-gen,AI video generation platform,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3 Campaign round9-14 working staging-like host(s): dev.vivago.ai (candidate-open-app) + pre.vivago.ai.
+dreamlike.art,Dreamlike,C,image-gen,AI image generation,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+brandcrowd.com,BrandCrowd,C,logo-gen,Logo and design maker AI,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+desygner.com,Desygner,C,design-tools,Design maker AI tools,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+vecteezy.com,Vecteezy,C,image-tools,Stock and AI design tools,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+deepimage.ai,DeepImage,C,image-enhance,AI image enhancer,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+myedit.online,MyEdit,C,image-editor,CyberLink online photo editor,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+zmo.ai,ZMO.AI,C,image-gen,AI product photography generator,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+picwish.com,PicWish,C,bg-removal,Background remover AI tools,mailto:harryliuwx999@gmail.com,root security.txt (round 9-14 scans),Round 11 scan — 50-root chat/video/image/API campaign wave 3
+apowersoft.com,Apowersoft,C,image-tools,AI utilities suite,,,Round 11 scan — 50-root chat/video/image/API campaign wave 3
+decart.ai,Decart,B,video-gen,Real-time world and video models,,,Round 13 scan — 50-root campaign wave 4
+camb.ai,Camb.ai,C,video-localization,AI dubbing and localization,,,Round 13 scan — 50-root campaign wave 4
+avatarai.com,AvatarAI,C,headshot-gen,AI headshot generator,,,Round 13 scan — 50-root campaign wave 4
+invoke.ai,Invoke AI,C,image-gen,AI image generation platform,,,Round 13 scan — 50-root campaign wave 4
+volcengine.com,Volcengine,B,ai-api,ByteDance cloud AI APIs,,,Round 13 scan — 50-root campaign wave 4
+apinebula.com,APINebula,C,relay-api,CN AI API relay platform,,,Round 13 scan — 50-root campaign wave 4
+acestudio.ai,ACE Studio,C,music-gen,AI singing voice generation,,,Round 13 scan — 50-root campaign wave 4
+fish.audio,Fish Audio,C,voice-api,TTS voice API platform,,,Round 13 scan — 50-root campaign wave 4
+doroapi.com,DoroAPI,C,relay-api,CN AI API relay service,,,Round 13 scan — 50-root campaign wave 4

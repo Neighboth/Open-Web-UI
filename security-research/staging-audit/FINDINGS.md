@@ -292,3 +292,71 @@ security@descript.com, security@deepgram.com, security@labelbox.com,
 security@snorkel.ai, security@skild.ai, security@nebius.com,
 security@clay.com, security@cline.bot, security@clickup.com.
 Tam liste CSV'de.
+
+---
+
+## Round 9-14 kampanyası: chat/video/image/API odaklı, 50 kök hedefinde 34/50
+
+Kullanıcı hedefi: **tam 50 farklı kökten çalışan 50+ stage host**;
+kategoriler AI chat (öncelikli), AI video, AI image ve model
+API/gateway'leri. Not alma/pazarlama/destek gibi kategoriler bu
+kampanyada taranmadı. "Çalışan" = staging-benzeri hostta açık HTML
+uygulama (200); sınıflar: candidate-open-app (pk_test/marker) >
+manual-stripe-check > live-key > sinyal-yok. Kayıt/ödeme denenmedi.
+
+Dalgalar (toplam yeni kök 259, CSV toplamı 566):
+
+| Dalga | Koşu | Kapsam | Çalışan host | Yeni kök (kümülatif) |
+|---|---|---|---|---|
+| Round 9 | 52833692128 + asset 52834197758 | 137 kök x 68 önek | 18 | 14 (14/50) |
+| Round 10 | 52834437936 + asset 52834868295 | 76 kök x 97 önek (genişletilmiş) | 12 | 11 (25/50) |
+| Round 11 | 52835030775 | 37 kök (relay kuyruğu + medya/API) | 6 | 4 (29/50) |
+| Round 12 CT-a | 52835284598 | 94 kök pasif CT | 1 | 1 (30/50) |
+| Round 13 | 52842862341 | 9 kök + 220 köke bileşik önek taraması | 1 | 1 (31/50) |
+| Round 12 CT-b | 52843275653 | 94 kök pasif CT | 5 | 3 (34/50) |
+| Round 14 asset | 52850892321 | wave3+CT hostları bundle taraması | (yükseltme) | — |
+
+Ara toplam: **43 çalışan host / 34 farklı kök** (hedef 50 kök;
+kampanya sonraki dalgalarla sürecek).
+
+### Reportable-sınıfı yeni hostlar (candidate-open-app)
+
+| Host | Sinyal | İletişim |
+|---|---|---|
+| test.vanceai.com, test2.vanceai.com | stripe-publishable-test-key `pk_test_…7vLu` (JS bundle) | security.txt yok |
+| console.sakana.ai | staging-environment-marker + test-mode metni (Stripe present) | infosec-central@sakana.ai |
+| dev.muapi.ai | staging-environment-marker (Stripe bundle'da) | security.txt yok |
+| console.yuanqiaoyun.com | staging-environment-marker (Stripe bundle'da) | security.txt yok |
+| dev.vivago.ai | test-mode metni + staging-environment-marker; bundle'larda pk yok | security.txt yok |
+
+### Manuel Stripe kontrolü (4)
+new.creatify.ai, beta.mage.space, staging.sogni.ai
+(iletisim: security@sogni.ai), console.modular.com.
+
+### CANLI key — ödeme denemeyin (3 host / 2 kök)
+console.liquid.ai; staging.creator.reka.ai; staging.space.reka.ai.
+
+### Çalışan köklerin tamamı (34)
+Wave1: animoto.com (qa), biteable.com (new), convai.com (stg,
+preview), creatify.ai (new), cyberlink.com (stage2), duckduckgo.com
+(beta, next), gmicloud.ai (staging), lmsys.org (staging), mage.space
+(beta), media.io (beta), nomi.ai (beta), rask.ai (new), sogni.ai
+(staging), vanceai.com (test, test1, test2).
+Wave2: animaker.com (new), designs.ai (dev), hume.ai (dev),
+liquid.ai (console), magicstudio.com (staging), modular.com
+(console), muapi.ai (dev), photoai.com (new), powtoon.com (next,
+staging2), sakana.ai (console), yuanqiaoyun.com (console).
+Wave3: argil.ai (try), clore.ai (dev, portal), eachlabs.ai (dev),
+vivago.ai (dev, pre).
+CT: beam.cloud (platform.stage), reka.ai (staging.creator,
+staging.space, staging.vision-platform), upstage.ai (console),
+wideo.co (dev.whitelabel), dreamfaceapp.com (internal; bileşik
+önek taraması).
+
+Kaynaklar: apinav.net relay dizini, ComputeUnion CN relay tablosu
+(37 sağlayıcı), EggStriker relay dizini (ilk dalga), Overchat video
+listesi ve sağlayıcı karşılaştırmaları (byoklist/morphllm). CN relay
+kuyruğu (wave3) wordlist ile hiç host vermedi; CT yalnız çok seviyeli
+hostlarda ek kök buldu (beam, reka, wideo). Wordlist kataloğu bu
+kampanyada `subdomains-wave2.txt` (97 önek) ve bileşik önek
+listesiyle genişletildi.

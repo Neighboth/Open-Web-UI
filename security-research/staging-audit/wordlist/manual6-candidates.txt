@@ -1,0 +1,6 @@
+console
+dev
+new
+next
+staging
+staging2
