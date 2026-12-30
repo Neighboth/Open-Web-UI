@@ -178,3 +178,52 @@ Yani "10 host" var ama bağımsız deployment sayısı daha az: Abacus'un
   `security@runway.com` (CSV güncellendi).
 - Tüm turlar toplamında `candidate-open-app` (pk_test kanıtlı,
   reportable) sayısı: **0**.
+
+---
+
+## Round 6+7: 62 yeni kök, paralel tarama, ilk reportable-sınıf host
+
+Koşular: `52813368734` (round 6 wordlist: 107 kök x 68 önek = 7.276
+host, `--workers 10 --delay 0`, toplam 2dk28sn) ve `52814020346`
+(round 7 JS asset taraması). Tarayıcıya `--workers` seçeneği eklendi;
+sıralı varsayılan korundu, test sayısı 21.
+
+Yeni kökler (62): AIMLAPI, Novita, DeepInfra, AIHubMix, CometAPI,
+302.AI, TokenMix, Eden AI, DMXAPI (.com/.cn), SiliconFlow (.cn/.com),
+relay operatörleri (SunGe, Trump API, OCool, AirAI, RelayAI, CloseAI
+Asia, API2D, IAmAI, AIGC Pro, IPPeX, OhMyGPT, NCAI, NextAPI), Genspark,
+Flowith, Felo, ChatAI App, MultiChats, AllChat; Pollo, SeaArt,
+Leonardo, Recraft, ImagineArt, Clipdrop, NightCafe, TensorArt, Meshy,
+Tripo, PixVerse, Pika, Hailuo (hailuoai.video), Vidu, Dify, Coze,
+Relevance, Botpress, Voiceflow, Portkey, NotDiamond, DeepAI,
+Writesonic, Copy.ai, Resemble, Fello, You.com, Taskade, Civitai,
+Hugging Face, Freepik. Toplam kök: **107** (A58/B41/C8).
+
+### Yeni açık hostlar (round 6, asset taramasıyla doğrulandı)
+
+| Host | Sınıf | Not |
+|---|---|---|
+| staging.recraft.ai | **candidate-open-app (reportable)** | Açık staging uygulaması, Stripe present, "test-mode near Stripe" metin sinyali; homepage + ilk 15 JS bundle'da pk_test/pk_live yok. İletişim: vulnerability@recraft.ai |
+| dev.pika.art | manual-stripe-check | Stripe var, mod kanıtlanamadı (bundle'larda pk yok) |
+| stage.deepinfra.com | open-app-no-test-signal | prod başlığı |
+| stage2.deepinfra.com | open-app-no-test-signal | prod başlığı |
+| preview.aihubmix.com | open-app-no-test-signal | prod başlığı |
+| test.dmxapi.cn | open-app-no-test-signal | "API test bench" sayfası; kök wildcard-DNS'li ama bu host gerçek |
+| pre.seaart.ai | open-app-no-test-signal | prod başlığı |
+| beta.vidu.com | open-app-no-test-signal | prod başlığı |
+| new.copy.ai | open-app-no-test-signal | prod başlığı |
+
+6 tur toplamında reportable sınıfına giren host sayısı: **1
+(staging.recraft.ai)**. Manuel doğrulama (giriş/ödeme denemesi)
+tarayıcı tarafından yapılmadı; kapsam içi bir program üzerinden
+kullanıcının yapması gerekir.
+
+Düzgün kapalı örnekleri: AIMLAPI dev/staging Cloudflare Access
+arkasında; Novita dev 401; Leonardo dev 401 / staging 403; ImagineArt
+staging 401; NotDiamond staging 401; Writesonic staging/alpha 401;
+You.com staging 403.
+
+Round 6'da `security.txt` ile bulunan yeni adresler:
+`security@tokenmix.ai`, `security@meshy.ai`, `security@writesonic.com`,
+`vulnerability@recraft.ai`, `support@genspark.ai`,
+`support@taskade.com`, `security@huggingface.co`.

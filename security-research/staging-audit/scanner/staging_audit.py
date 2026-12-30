@@ -31,7 +31,8 @@ for an in-scope bug-bounty target are documented in ``../README.md``.
 Safety guards
 -------------
 * The run refuses to start without ``--confirm-authorized-scope``.
-* Requests are sequential (``--delay`` seconds apart, default 1.0s).
+* Requests are sequential by default (``--delay`` seconds apart, default
+  1.0s); ``--workers N`` opts into bounded parallelism on authorized scopes.
 * A ``--max-requests`` cap (default 500) prevents accidental mass runs.
 * Dry-run mode (``--dry-run-list``) prints the candidate URLs without
   performing any network request at all.
@@ -55,6 +56,7 @@ import time
 import urllib.error
 import urllib.request
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -603,6 +605,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--targets", required=True, type=Path)
     ap.add_argument("--out-dir", type=Path, default=Path("results"))
     ap.add_argument("--delay", type=float, default=1.0, help="seconds between requests")
+    ap.add_argument(
+        "--workers", type=int, default=1,
+        help="parallel check workers (1 = sequential with --delay between "
+        "requests); only use >1 on scopes authorized for that rate",
+    )
     ap.add_argument("--timeout", type=float, default=8.0)
     ap.add_argument("--ct-timeout", type=float, default=30.0, help="crt.sh timeout")
     ap.add_argument(
@@ -699,69 +706,89 @@ def main(argv: list[str] | None = None) -> int:
 
     findings: list[Finding] = []
     checked_at = datetime.now(timezone.utc).isoformat()
-    for root, root_prefixes in combos_by_root:
-        # Wildcard-DNS probe: a random prefix that must NOT exist.
+    workers = max(1, min(args.workers, 32))
+    per_check_delay = args.delay if workers == 1 else 0.0
+
+    def _root_info(root: str):
+        # Wildcard-DNS probe (random prefix that must NOT exist) +
+        # per-root security.txt contacts.
         probe_host = f"zzprobe{uuid.uuid4().hex[:10]}.{root}"
-        wildcard_ips = resolve_ips(probe_host)
-        contacts = fetch_security_contacts(root, ua, args.timeout)
-        time.sleep(args.delay)
-        for prefix, host in root_prefixes:
-            ips = resolve_ips(host)
-            wildcard_match = bool(wildcard_ips) and ips == wildcard_ips
-            if not ips:
-                # Does not resolve at all: skip the HTTP attempt entirely
-                # (matters for wordlist mode, where most guesses are NXDOMAIN).
-                res = FetchResult(
-                    status=0,
-                    final_url=f"https://{host}/",
-                    error="no DNS resolution",
-                )
-            else:
-                res = fetch_get(f"https://{host}/", ua, args.timeout)
-            scan_text = res.text
-            if args.asset_scan > 0 and res.status == 200 and "html" in (res.content_type or ""):
-                parts = [scan_text]
-                for asset_url in extract_asset_urls(scan_text, host, args.asset_scan):
-                    asset = fetch_get(asset_url, ua, args.timeout, max_bytes=1024 * 1024)
-                    if asset.text:
-                        parts.append(asset.text[: 512 * 1024])
-                    time.sleep(args.delay)
-                scan_text = "\n".join(parts)
-            classification, reportable, reasons = classify_response(
-                prefix=prefix,
-                candidate_host=host,
-                root_domain=root,
-                status=res.status,
-                final_host=res.final_host,
-                content_type=res.content_type,
-                text=scan_text,
-                has_basic_auth_challenge=res.has_basic_auth_challenge,
-                wildcard_match=wildcard_match,
+        info = (
+            resolve_ips(probe_host),
+            fetch_security_contacts(root, ua, args.timeout),
+        )
+        if per_check_delay:
+            time.sleep(per_check_delay)
+        return root, info
+
+    def _check_one(task):
+        root, prefix, host, wildcard_ips, contacts = task
+        ips = resolve_ips(host)
+        wildcard_match = bool(wildcard_ips) and ips == wildcard_ips
+        if not ips:
+            # Does not resolve at all: skip the HTTP attempt entirely
+            # (matters for wordlist mode, where most guesses are NXDOMAIN).
+            res = FetchResult(
+                status=0,
+                final_url=f"https://{host}/",
+                error="no DNS resolution",
             )
-            sig = extract_signals(scan_text) if scan_text else Signals()
-            findings.append(
-                Finding(
-                    prefix=prefix,
-                    root_domain=root,
-                    host=host,
-                    url=f"https://{host}/",
-                    classification=classification,
-                    reportable_candidate=reportable,
-                    reasons=reasons,
-                    http_status=res.status,
-                    final_host=res.final_host,
-                    content_type=res.content_type,
-                    title=_title_of(res.text),
-                    stripe_test_key_masked=sig.stripe_test_key_masked,
-                    stripe_live_key=sig.stripe_live_key,
-                    stripe_present=sig.stripe_present,
-                    security_contacts_root=contacts,
-                    error=res.error,
-                    checked_at=checked_at,
-                )
-            )
-            print(f"{classification:42} https://{host}/", flush=True)
-            time.sleep(args.delay)
+        else:
+            res = fetch_get(f"https://{host}/", ua, args.timeout)
+        scan_text = res.text
+        if args.asset_scan > 0 and res.status == 200 and "html" in (res.content_type or ""):
+            parts = [scan_text]
+            for asset_url in extract_asset_urls(scan_text, host, args.asset_scan):
+                asset = fetch_get(asset_url, ua, args.timeout, max_bytes=1024 * 1024)
+                if asset.text:
+                    parts.append(asset.text[: 512 * 1024])
+                if per_check_delay:
+                    time.sleep(per_check_delay)
+            scan_text = "\n".join(parts)
+        classification, reportable, reasons = classify_response(
+            prefix=prefix,
+            candidate_host=host,
+            root_domain=root,
+            status=res.status,
+            final_host=res.final_host,
+            content_type=res.content_type,
+            text=scan_text,
+            has_basic_auth_challenge=res.has_basic_auth_challenge,
+            wildcard_match=wildcard_match,
+        )
+        sig = extract_signals(scan_text) if scan_text else Signals()
+        finding = Finding(
+            prefix=prefix,
+            root_domain=root,
+            host=host,
+            url=f"https://{host}/",
+            classification=classification,
+            reportable_candidate=reportable,
+            reasons=reasons,
+            http_status=res.status,
+            final_host=res.final_host,
+            content_type=res.content_type,
+            title=_title_of(res.text),
+            stripe_test_key_masked=sig.stripe_test_key_masked,
+            stripe_live_key=sig.stripe_live_key,
+            stripe_present=sig.stripe_present,
+            security_contacts_root=contacts,
+            error=res.error,
+            checked_at=checked_at,
+        )
+        print(f"{classification:42} https://{host}/", flush=True)
+        if per_check_delay:
+            time.sleep(per_check_delay)
+        return finding
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        root_info = dict(pool.map(_root_info, [r for r, _ in combos_by_root]))
+        tasks = []
+        for root, root_prefixes in combos_by_root:
+            wildcard_ips, contacts = root_info[root]
+            for prefix, host in root_prefixes:
+                tasks.append((root, prefix, host, wildcard_ips, contacts))
+        findings = list(pool.map(_check_one, tasks))
 
     counts = write_outputs(findings, args.out_dir)
     print("\nWrote:", ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))

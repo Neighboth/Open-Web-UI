@@ -5,3 +5,5 @@ together.ai
 replicate.com
 poe.com
 runwayml.com
+huggingface.co
+freepik.com

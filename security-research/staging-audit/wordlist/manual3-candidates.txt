@@ -1,0 +1,11 @@
+# Round-7 asset-scan prefixes (+ www apex comparison)
+staging
+dev
+stage
+stage2
+preview
+test
+pre
+beta
+new
+www

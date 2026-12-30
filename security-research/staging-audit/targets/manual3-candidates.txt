@@ -1,0 +1,9 @@
+# Round-7 asset-scan roots (new open hosts from round 6)
+recraft.ai
+pika.art
+deepinfra.com
+aihubmix.com
+dmxapi.cn
+seaart.ai
+vidu.com
+copy.ai
