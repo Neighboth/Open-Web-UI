@@ -1,29 +1,29 @@
-# One-shot helper (round 6): parallel wordlist scan of ALL roots
-# (100+ host roots x 68 prefixes) with --workers 10. Results committed
-# back to this branch; removed after the run.
-name: Staging Audit Auto round 6 (one-shot)
+# One-shot helper (round 7): JS asset scan of round-6 new open hosts
+# (staging.recraft.ai reportable-class, dev.pika.art Stripe, plus the
+# no-test-signal hosts) to confirm Stripe mode from public bundles.
+# Results committed back; removed after the run.
+name: Staging Audit Auto round 7 (one-shot)
 
 on:
   push:
     branches: [arena/45ec5a67-open-web-ui]
     paths:
       - ".github/workflows/staging-audit-auto.yml"
-      - "security-research/staging-audit/scanner/**"
-      - "security-research/staging-audit/targets/**"
-      - "security-research/staging-audit/wordlist/subdomains.txt"
+      - "security-research/staging-audit/targets/manual3-candidates.txt"
+      - "security-research/staging-audit/wordlist/manual3-candidates.txt"
 
 permissions:
   contents: write
 
 concurrency:
-  group: staging-audit-auto6-${{ github.ref }}
+  group: staging-audit-auto7-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   auto:
-    name: Round6 parallel wordlist (all roots)
+    name: Manual3 asset scan
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
 
@@ -35,30 +35,30 @@ jobs:
         working-directory: security-research/staging-audit/scanner
         run: python3 -m unittest discover -v
 
-      - name: Round6 wordlist scan (workers=10, delay=0)
+      - name: Manual3 asset scan (Recraft/Pika/DeepInfra/AIHubMix/DMXAPI/SeaArt/Vidu/Copy.ai)
         shell: bash
         env:
           STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
         run: |
-          mkdir -p audit-results/round6
+          mkdir -p audit-results/manual3
           python3 -u security-research/staging-audit/scanner/staging_audit.py \
             --mode wordlist \
-            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
-            --targets security-research/staging-audit/targets/round6.txt \
-            --out-dir audit-results/round6 \
-            --delay 0 --workers 10 --timeout 5 --max-requests 20000 \
-            --confirm-authorized-scope 2>&1 | tee audit-results/round6/run.log
+            --wordlist security-research/staging-audit/wordlist/manual3-candidates.txt \
+            --targets security-research/staging-audit/targets/manual3-candidates.txt \
+            --out-dir audit-results/manual3 \
+            --delay 0 --workers 5 --timeout 10 --asset-scan 15 --max-requests 1000 \
+            --confirm-authorized-scope 2>&1 | tee audit-results/manual3/run.log
 
       - name: Commit result files back to this branch
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f audit-results/round6
+          git add -f audit-results/manual3
           if git diff --cached --quiet; then
             echo "no result files to commit"
           else
-            git commit -m "chore: round-6 parallel scan results [auto]"
+            git commit -m "chore: round-7 asset scan results [auto]"
             git push origin HEAD:arena/45ec5a67-open-web-ui
           fi
 
@@ -66,6 +66,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: staging-audit-auto6-results
-          path: audit-results/round6/
+          name: staging-audit-auto7-results
+          path: audit-results/manual3/
           if-no-files-found: ignore
