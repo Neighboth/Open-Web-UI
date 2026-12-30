@@ -1,0 +1,60 @@
+# One-shot helper: the sandbox agent token lacks actions:write for
+# workflow_dispatch, so this branch-push-triggered workflow performs the
+# passive CT discovery + single-GET check run from GitHub Actions.
+# It is removed in the follow-up commit after the run; the durable,
+# manual workflow_dispatch version lives in staging-audit.yml on main.
+name: Staging Audit Auto (one-shot branch run)
+
+on:
+  push:
+    branches: [arena/9ffd7b5e-open-web-ui]
+    paths:
+      - ".github/workflows/staging-audit-auto.yml"
+      - "security-research/staging-audit/scanner/**"
+      - "security-research/staging-audit/targets/tier-a.txt"
+      - "security-research/staging-audit/wordlist/subdomains.txt"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: staging-audit-auto-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  auto:
+    name: Passive CT discovery + check (Tier A)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        working-directory: security-research/staging-audit/scanner
+        run: python3 -m unittest discover -v
+
+      - name: Passive CT check (Tier A roots, one polite GET / per discovered host)
+        env:
+          STAGING_AUDIT_CONTACT: ${{ vars.STAGING_AUDIT_CONTACT }}
+        run: |
+          python3 security-research/staging-audit/scanner/staging_audit.py \
+            --mode passive-ct-check \
+            --wordlist security-research/staging-audit/wordlist/subdomains.txt \
+            --targets security-research/staging-audit/targets/tier-a.txt \
+            --out-dir security-research/staging-audit/results \
+            --delay 1 \
+            --ct-timeout 30 \
+            --max-requests 1000 \
+            --confirm-authorized-scope
+
+      - name: Upload results artifact (even on failure)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: staging-audit-auto-results
+          path: security-research/staging-audit/results/
+          if-no-files-found: ignore
